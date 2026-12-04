@@ -13,8 +13,8 @@
     <language>zh</language>
 
     
-    <pubDate>Sun, 29 Nov 2026 07:34:48 -0000</pubDate>
-    <lastBuildDate>Sun, 29 Nov 2026 07:34:48 -0000</lastBuildDate>
+    <pubDate>Fri, 04 Dec 2026 07:54:16 -0000</pubDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:54:16 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -30,6 +30,25 @@
     
 
     
+    
+    <item>
+      <title>20261127-20261204 周刊</title>
+      
+      
+        
+      <author>SWHL</author>
+        
+      
+      
+      
+      <description></description>
+      <link>https://swhl.github.io/main/weekly/20261127-20261204-weekly/</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://swhl.github.io/main/feed_rss_created.xml">SWHL</source>
+      
+      <guid isPermaLink="true">https://swhl.github.io/main/weekly/20261127-20261204-weekly/</guid>
+      
+    </item>
     
     <item>
       <title>20261120-20261127 周刊</title>
@@ -389,25 +408,6 @@
       <source url="https://swhl.github.io/main/feed_rss_created.xml">SWHL</source>
       
       <guid isPermaLink="true">https://swhl.github.io/main/blog/aicommits-codex-cli/</guid>
-      
-    </item>
-    
-    <item>
-      <title>20260806-20260813 周刊</title>
-      
-      
-        
-      <author>SWHL</author>
-        
-      
-      
-      
-      <description></description>
-      <link>https://swhl.github.io/main/weekly/20260806-20260813-weekly/</link>
-      <pubDate>Thu, 13 Aug 2026 00:00:00 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_created.xml">SWHL</source>
-      
-      <guid isPermaLink="true">https://swhl.github.io/main/weekly/20260806-20260813-weekly/</guid>
       
     </item>
     
