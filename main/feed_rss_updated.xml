@@ -13,8 +13,8 @@
     <language>zh</language>
 
     
-    <pubDate>Fri, 04 Dec 2026 07:54:16 -0000</pubDate>
-    <lastBuildDate>Fri, 04 Dec 2026 07:54:16 -0000</lastBuildDate>
+    <pubDate>Sat, 05 Dec 2026 06:11:02 -0000</pubDate>
+    <lastBuildDate>Sat, 05 Dec 2026 06:11:02 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -30,6 +30,25 @@
     
 
     
+    
+    <item>
+      <title>VSCode 中如何使用 Astral 的 ty 类型检查器</title>
+      
+      
+        
+      <author>SWHL</author>
+        
+      
+      
+      
+      <description></description>
+      <link>https://swhl.github.io/main/blog/vscode-use-astral-ty-type-checker/</link>
+      <pubDate>Sat, 05 Dec 2026 06:10:08 +0000</pubDate>
+      <source url="https://swhl.github.io/main/feed_rss_updated.xml">SWHL</source>
+      
+      <guid isPermaLink="true">https://swhl.github.io/main/blog/vscode-use-astral-ty-type-checker/</guid>
+      
+    </item>
     
     <item>
       <title>20261127-20261204 周刊</title>
@@ -389,25 +408,6 @@
       <source url="https://swhl.github.io/main/feed_rss_updated.xml">SWHL</source>
       
       <guid isPermaLink="true">https://swhl.github.io/main/weekly/20260827-20260904-weekly/</guid>
-      
-    </item>
-    
-    <item>
-      <title>如何构建自己的信息流闭环？</title>
-      
-      
-        
-      <author>SWHL</author>
-        
-      
-      
-      
-      <description>&lt;p&gt;记录一下自己是如何处理每天海量的信息的。&lt;/p&gt;</description>
-      <link>https://swhl.github.io/main/blog/how-to-build-your-own-closed-loop-information-flow/</link>
-      <pubDate>Sun, 30 Aug 2026 08:35:47 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_updated.xml">SWHL</source>
-      
-      <guid isPermaLink="true">https://swhl.github.io/main/blog/how-to-build-your-own-closed-loop-information-flow/</guid>
       
     </item>
     
