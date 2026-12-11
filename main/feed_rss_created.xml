@@ -13,8 +13,8 @@
     <language>zh</language>
 
     
-    <pubDate>Fri, 11 Dec 2026 23:13:08 -0000</pubDate>
-    <lastBuildDate>Fri, 11 Dec 2026 23:13:08 -0000</lastBuildDate>
+    <pubDate>Fri, 11 Dec 2026 23:21:38 -0000</pubDate>
+    <lastBuildDate>Fri, 11 Dec 2026 23:21:38 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -30,6 +30,25 @@
     
 
     
+    
+    <item>
+      <title>20261204-20261211 周刊</title>
+      
+      
+        
+      <author>SWHL</author>
+        
+      
+      
+      
+      <description></description>
+      <link>https://swhl.github.io/latest/main/weekly/20261204-20261211-weekly/</link>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://swhl.github.io/latest/main/feed_rss_created.xml">SWHL</source>
+      
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/weekly/20261204-20261211-weekly/</guid>
+      
+    </item>
     
     <item>
       <title>VSCode 中如何使用 Astral 的 ty 类型检查器</title>
@@ -397,25 +416,6 @@
       <source url="https://swhl.github.io/latest/main/feed_rss_created.xml">SWHL</source>
       
       <guid isPermaLink="true">https://swhl.github.io/latest/main/blog/vscode-remote-ssh-problem/</guid>
-      
-    </item>
-    
-    <item>
-      <title>20260814-20260821 周刊</title>
-      
-      
-        
-      <author>SWHL</author>
-        
-      
-      
-      
-      <description></description>
-      <link>https://swhl.github.io/latest/main/weekly/20260814-20260821-weekly/</link>
-      <pubDate>Fri, 21 Aug 2026 00:00:00 +0000</pubDate>
-      <source url="https://swhl.github.io/latest/main/feed_rss_created.xml">SWHL</source>
-      
-      <guid isPermaLink="true">https://swhl.github.io/latest/main/weekly/20260814-20260821-weekly/</guid>
       
     </item>
     

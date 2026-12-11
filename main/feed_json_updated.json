@@ -13,6 +13,21 @@
     "language": "zh",
     "items": [
         {
+            "id": "https://swhl.github.io/latest/main/weekly/20261204-20261211-weekly/",
+            "url": "https://swhl.github.io/latest/main/weekly/20261204-20261211-weekly/",
+            "title": "20261204-20261211 \u5468\u520a",
+            "content_html": "",
+            "image": null,
+            "date_modified": "2026-12-11T23:20:57+00:00",
+            "date_published": "2026-12-11T00:00:00+00:00",
+            "authors": [
+                {
+                    "name": "SWHL"
+                }
+            ],
+            "tags": null
+        },
+        {
             "id": "https://swhl.github.io/latest/main/blog/vscode-use-astral-ty-type-checker/",
             "url": "https://swhl.github.io/latest/main/blog/vscode-use-astral-ty-type-checker/",
             "title": "VSCode \u4e2d\u5982\u4f55\u4f7f\u7528 Astral \u7684 ty \u7c7b\u578b\u68c0\u67e5\u5668",
@@ -290,21 +305,6 @@
             "image": null,
             "date_modified": "2026-11-14T00:15:46+00:00",
             "date_published": "2026-11-14T00:00:00+00:00",
-            "authors": [
-                {
-                    "name": "SWHL"
-                }
-            ],
-            "tags": null
-        },
-        {
-            "id": "https://swhl.github.io/latest/main/weekly/20261031-20261107-weekly/",
-            "url": "https://swhl.github.io/latest/main/weekly/20261031-20261107-weekly/",
-            "title": "20261031-20261107 \u5468\u520a",
-            "content_html": "",
-            "image": null,
-            "date_modified": "2026-11-07T07:39:44+00:00",
-            "date_published": "2026-11-07T00:00:00+00:00",
             "authors": [
                 {
                     "name": "SWHL"
