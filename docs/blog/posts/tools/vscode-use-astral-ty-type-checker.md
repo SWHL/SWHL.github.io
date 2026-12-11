@@ -5,6 +5,7 @@ date:
 authors:
   - SWHL
 slug: vscode-use-astral-ty-type-checker
+image: https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/ec/13/ec13642b73bb5a6e939da2d63d87e8f6af3bb515e04391c93bec1b39f0b026e5.jpg
 categories:
   - 工具
 tags:

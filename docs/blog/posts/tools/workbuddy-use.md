@@ -5,6 +5,7 @@ date:
 authors:
   - SWHL
 slug: workbuddy-use
+image: https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/c1/f7/c1f75e382b175c775f00ec0f4ea0f5665083d298d73a23b1b75ca2d37b5b1cf8.png
 categories:
   - 工具
 tags:
