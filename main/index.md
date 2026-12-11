@@ -1,20 +1,34 @@
 ---
-title: "Index"
+title: "你好，我是 SWHL"
 canonical_url: "https://swhl.github.io/latest/main/"
 markdown_url: "https://swhl.github.io/latest/main/index.md"
 description: "我喜欢开源，喜欢 AI 技术，因为我认为开源和 AI 会为有需要的人带来方便和帮助，也会让这个世界变得更好。"
 ---
 
-# Index
+# 你好，我是 SWHL
 
 > Canonical URL: https://swhl.github.io/latest/main/
 > Markdown URL: https://swhl.github.io/latest/main/index.md
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Hey+there!+I'm+SWHL.){.no-radius}
+<div class="home-hero" markdown>
+
+<img src="https://github.com/SWHL.png" alt="SWHL 的 GitHub 头像" width="96" height="96" class="home-hero__avatar no-radius">
+
+<div class="home-hero__intro" markdown>
+
+**开源开发者 · AI / OCR 工具链维护者**
 
 我喜欢开源，喜欢 AI 技术，因为我认为开源和 AI 会为有需要的人带来方便和帮助，也会让这个世界变得更好。
 
 I like open source and AI technology because I think open source and AI will bring convenience and help to people in need, and will also make the world a better place.
+
+[GitHub](https://github.com/SWHL){.md-button .md-button--primary}
+[博客](blog/){.md-button}
+[周刊](weekly/){.md-button}
+
+</div>
+
+</div>
 
 ### 📝 相关信息
 
@@ -23,7 +37,62 @@ I like open source and AI technology because I think open source and AI will bri
 - 微信公众号：SWHL / RapidAI
 - 邮箱：liekkaskono@163.com
 
-### 🧑🏻‍💻 开源项目 ([more](https://github.com/SWHL?tab=repositories))
+### 🌟 精选项目
+
+<div class="grid cards" markdown>
+
+-   :material-text-recognition: **RapidOCR**
+
+    ---
+
+    多语言 OCR 工具包，覆盖 ONNX Runtime、OpenVINO、MNN、PaddlePaddle 等推理后端。
+
+    [GitHub](https://github.com/RapidAI/RapidOCR)
+
+-   :material-file-document-outline: **RapidDoc**
+
+    ---
+
+    一站式高性能 PDF 提取工具，支持输出 Markdown / JSON。
+
+    [GitHub](https://github.com/RapidAI/RapidDoc)
+
+-   :material-file-search: **RapidOCRPDF**
+
+    ---
+
+    基于 RapidOCR 实现的 PDF 文本内容提取工具。
+
+    [GitHub](https://github.com/RapidAI/RapidOCRPDF)
+
+-   :material-launch: **RapidVideOCRDesktop**
+
+    ---
+
+    PyQt 开发的视频硬字幕提取桌面客户端，一键生成 SRT 字幕。
+
+    [GitHub](https://github.com/SWHL/RapidVideOCRDesktop)
+
+-   :material-puzzle: **obsidian-code-fence-completer**
+
+    ---
+
+    Obsidian 插件，提供代码围栏语言建议、自动补全与模糊搜索。
+
+    [GitHub](https://github.com/SWHL/obsidian-code-fence-completer)
+
+-   :material-code-braces: **GitPaste**
+
+    ---
+
+    VSCode 插件，上传图片到 GitHub 并插入公开链接。
+
+    [GitHub](https://github.com/SWHL/GitPaste)
+
+</div>
+
+<details markdown="1">
+<summary>查看全部开源项目</summary>
 
 | 项目名称 | 简介 |
 | :--- | :--- |
@@ -78,6 +147,8 @@ I like open source and AI technology because I think open source and AI will bri
 | [SWHL.github.io](https://github.com/SWHL/SWHL.github.io) | 个人技术博客 / 文档站点源码 |
 | [pyecharts-showDynamicTrajectory](https://github.com/SWHL/pyecharts-showDynamicTrajectory) | pyecharts 动态轨迹可视化绘图示例 |
 
+</details>
+
 ### 🏆 获奖经历
 
 - 2026.10: [RapidOCR](https://github.com/RapidAI/RapidOCR) 获得 2026 上海开源软件应用创新大赛开源 AI 工具赛道三等奖 | [官方通告](https://www.oschina.net/os2026/winners)
@@ -97,7 +168,7 @@ I like open source and AI technology because I think open source and AI will bri
 通过支付宝或者微信给作者打赏，请写好备注。(Give me a reward through Alipay or WeChat.)
 
 <div align="left">
-    <img src="https://raw.githubusercontent.com/RapidAI/.github/ce6c21bf30935ad441376a29886c63d62392b354/assets/Sponsor.png" width="30%">
+    <img src="https://raw.githubusercontent.com/RapidAI/.github/ce6c21bf30935ad441376a29886c63d62392b354/assets/Sponsor.png" width="30%" alt="打赏二维码">
 </div>
 
 #### Buy me a Coffee
@@ -105,6 +176,6 @@ I like open source and AI technology because I think open source and AI will bri
 If you are not in mainland China, you can also support me through:
 
 <div align="left">
-  <a href='https://ko-fi.com/E4Y227ZR1P' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://storage.ko-fi.com/cdn/kofi5.png?v=6' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
+  <a href="https://ko-fi.com/E4Y227ZR1P" target="_blank" rel="noopener"><img height="36" style="border:0;height:36px;" src="https://storage.ko-fi.com/cdn/kofi5.png?v=6" alt="Buy Me a Coffee at ko-fi.com"></a>
 </div>
 

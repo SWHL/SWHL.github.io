@@ -13,8 +13,8 @@
     <language>zh</language>
 
     
-    <pubDate>Fri, 11 Dec 2026 03:08:05 -0000</pubDate>
-    <lastBuildDate>Fri, 11 Dec 2026 03:08:05 -0000</lastBuildDate>
+    <pubDate>Fri, 11 Dec 2026 03:36:45 -0000</pubDate>
+    <lastBuildDate>Fri, 11 Dec 2026 03:36:45 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -30,6 +30,90 @@
     
 
     
+    
+    <item>
+      <title>VSCode 中如何使用 Astral 的 ty 类型检查器</title>
+      
+      
+        
+      <author>SWHL</author>
+        
+      
+      
+      
+      <description></description>
+      <link>https://swhl.github.io/latest/main/blog/vscode-use-astral-ty-type-checker/</link>
+      <pubDate>Fri, 11 Dec 2026 03:35:55 +0000</pubDate>
+      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
+      
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/blog/vscode-use-astral-ty-type-checker/</guid>
+      
+      <enclosure url="https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/ec/13/ec13642b73bb5a6e939da2d63d87e8f6af3bb515e04391c93bec1b39f0b026e5.jpg" type="image/jpeg" length="86757" />
+      
+    </item>
+    
+    <item>
+      <title>WorkBuddy 初探</title>
+      
+      
+        
+      <author>SWHL</author>
+        
+      
+      
+      
+      <description></description>
+      <link>https://swhl.github.io/latest/main/blog/workbuddy-use/</link>
+      <pubDate>Fri, 11 Dec 2026 03:35:55 +0000</pubDate>
+      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
+      
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/blog/workbuddy-use/</guid>
+      
+      <enclosure url="https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/c1/f7/c1f75e382b175c775f00ec0f4ea0f5665083d298d73a23b1b75ca2d37b5b1cf8.png" type="image/png" length="198940" />
+      
+    </item>
+    
+    <item>
+      <title>20261120-20261127 周刊</title>
+      
+      
+        
+      <author>SWHL</author>
+        
+      
+      
+      
+      <description></description>
+      <link>https://swhl.github.io/latest/main/weekly/20261120-20261127-weekly/</link>
+      <pubDate>Fri, 11 Dec 2026 03:35:55 +0000</pubDate>
+      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
+      
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/weekly/20261120-20261127-weekly/</guid>
+      
+      <enclosure url="https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/c6/5c/c65c3c1ed864da1529e01c8c2d4a1a58267be1e89b62a60e9049299f6126af25.jpg" type="image/jpeg" length="341996" />
+      
+    </item>
+    
+    <item>
+      <title>20261127-20261204 周刊</title>
+      
+      
+        
+      <author>SWHL</author>
+        
+      
+      
+      
+      <description></description>
+      <link>https://swhl.github.io/latest/main/weekly/20261127-20261204-weekly/</link>
+      <pubDate>Fri, 11 Dec 2026 03:35:55 +0000</pubDate>
+      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
+      
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/weekly/20261127-20261204-weekly/</guid>
+      
+      <enclosure url="https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/dc/ac/dcac4dd7381343c0c4792a8fc79c42a2f9752a7cba250a5e9e6f4186c4419ff0.jpg" type="image/jpeg" length="126422" />
+      
+    </item>
     
     <item>
       <title>关于开源</title>
@@ -279,63 +363,6 @@
     </item>
     
     <item>
-      <title>VSCode 中如何使用 Astral 的 ty 类型检查器</title>
-      
-      
-        
-      <author>SWHL</author>
-        
-      
-      
-      
-      <description></description>
-      <link>https://swhl.github.io/latest/main/blog/vscode-use-astral-ty-type-checker/</link>
-      <pubDate>Sat, 05 Dec 2026 11:42:21 +0000</pubDate>
-      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
-      
-      <guid isPermaLink="true">https://swhl.github.io/latest/main/blog/vscode-use-astral-ty-type-checker/</guid>
-      
-    </item>
-    
-    <item>
-      <title>20261127-20261204 周刊</title>
-      
-      
-        
-      <author>SWHL</author>
-        
-      
-      
-      
-      <description></description>
-      <link>https://swhl.github.io/latest/main/weekly/20261127-20261204-weekly/</link>
-      <pubDate>Fri, 04 Dec 2026 07:53:34 +0000</pubDate>
-      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
-      
-      <guid isPermaLink="true">https://swhl.github.io/latest/main/weekly/20261127-20261204-weekly/</guid>
-      
-    </item>
-    
-    <item>
-      <title>20261120-20261127 周刊</title>
-      
-      
-        
-      <author>SWHL</author>
-        
-      
-      
-      
-      <description></description>
-      <link>https://swhl.github.io/latest/main/weekly/20261120-20261127-weekly/</link>
-      <pubDate>Fri, 27 Nov 2026 15:00:27 +0000</pubDate>
-      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
-      
-      <guid isPermaLink="true">https://swhl.github.io/latest/main/weekly/20261120-20261127-weekly/</guid>
-      
-    </item>
-    
-    <item>
       <title>20261115-20261122 周刊</title>
       
       
@@ -389,25 +416,6 @@
       <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
       
       <guid isPermaLink="true">https://swhl.github.io/latest/main/weekly/20261031-20261107-weekly/</guid>
-      
-    </item>
-    
-    <item>
-      <title>20261023-20261030 周刊</title>
-      
-      
-        
-      <author>SWHL</author>
-        
-      
-      
-      
-      <description></description>
-      <link>https://swhl.github.io/latest/main/weekly/20261023-20261030-weekly/</link>
-      <pubDate>Sun, 01 Nov 2026 09:45:18 +0000</pubDate>
-      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
-      
-      <guid isPermaLink="true">https://swhl.github.io/latest/main/weekly/20261023-20261030-weekly/</guid>
       
     </item>
     

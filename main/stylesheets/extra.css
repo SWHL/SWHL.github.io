@@ -235,3 +235,116 @@
   transform: translate(-50%, 0);
   opacity: 1;
 }
+
+/* 标题层级：默认 Material 标题过轻、对比度不足 */
+.md-typeset h1,
+.md-typeset h2 {
+  color: var(--md-default-fg-color);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.md-typeset h1 {
+  margin-top: 0;
+}
+
+/* 首页 Hero */
+.home-hero {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+  padding: 1.5rem;
+  border-radius: var(--base-border-radius);
+  background: var(--md-code-bg-color);
+}
+
+.home-hero__avatar {
+  flex: 0 0 auto;
+  width: 5.5rem;
+  height: 5.5rem;
+  border-radius: 50% !important;
+  box-shadow: 0 0.3rem 1rem rgba(0, 0, 0, 0.12) !important;
+}
+
+.home-hero__intro > :first-child {
+  margin-top: 0;
+}
+
+.home-hero__intro > :last-child {
+  margin-bottom: 0;
+}
+
+.home-hero .md-button {
+  margin: 0.4rem 0.4rem 0 0;
+}
+
+/* 长表格收起后，摘要更醒目 */
+.md-typeset details > summary {
+  font-weight: 600;
+}
+
+/* 列表页：加宽正文，压缩无效留白 */
+.md-content:has(.md-post--excerpt) .md-content__inner {
+  max-width: 68rem;
+}
+
+/* 列表页文章卡片化 */
+.md-typeset .md-post {
+  padding-bottom: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--md-default-fg-color--lightest);
+  transition: background-color 150ms;
+}
+
+.md-typeset .md-post:hover {
+  background: var(--md-code-bg-color);
+}
+
+.md-typeset .md-post__thumbnail {
+  display: block;
+  width: 100%;
+  max-width: 18rem;
+  margin: 0 0 1rem;
+}
+
+.md-typeset .md-post__thumbnail img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+/* 分类标签按语义着色 */
+.md-typeset .md-meta__link[href*="category/%E5%B7%A5%E5%85%B7"],
+.md-typeset .md-meta__link[href*="category/%E7%BC%96%E7%A8%8B"] {
+  background: #e3f2fd;
+  color: #1565c0;
+}
+
+.md-typeset .md-meta__link[href*="category/%E8%AE%BA%E6%96%87%E9%98%85%E8%AF%BB"] {
+  background: #f3e5f5;
+  color: #6a1b9a;
+}
+
+[data-md-color-scheme="slate"] .md-typeset .md-meta__link {
+  background: rgba(255, 255, 255, 0.08);
+  color: #9ecbff;
+}
+
+/* 文章页封面 */
+.md-content--post .post-cover {
+  display: block;
+  width: min(100%, 36rem);
+  margin: 1rem auto 1.5rem;
+}
+
+@media (max-width: 60em) {
+  .home-hero {
+    padding: 1rem;
+    gap: 1rem;
+  }
+
+  .home-hero__avatar {
+    width: 4rem;
+    height: 4rem;
+  }
+}
