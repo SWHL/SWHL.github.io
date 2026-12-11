@@ -1,14 +1,14 @@
 ---
-title: "SWHL"
-canonical_url: "https://swhl.github.io/main/"
-markdown_url: "https://swhl.github.io/main/index.md"
+title: "Index"
+canonical_url: "https://swhl.github.io/latest/main/"
+markdown_url: "https://swhl.github.io/latest/main/index.md"
 description: "我喜欢开源，喜欢 AI 技术，因为我认为开源和 AI 会为有需要的人带来方便和帮助，也会让这个世界变得更好。"
 ---
 
-# SWHL
+# Index
 
-> Canonical URL: https://swhl.github.io/main/
-> Markdown URL: https://swhl.github.io/main/index.md
+> Canonical URL: https://swhl.github.io/latest/main/
+> Markdown URL: https://swhl.github.io/latest/main/index.md
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Hey+there!+I'm+SWHL.){.no-radius}
 

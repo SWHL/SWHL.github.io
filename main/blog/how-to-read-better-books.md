@@ -1,14 +1,14 @@
 ---
 title: "如何阅读更好的书籍？"
-canonical_url: "https://swhl.github.io/main/blog/how-to-read-better-books/"
-markdown_url: "https://swhl.github.io/main/blog/how-to-read-better-books.md"
+canonical_url: "https://swhl.github.io/latest/main/blog/how-to-read-better-books/"
+markdown_url: "https://swhl.github.io/latest/main/blog/how-to-read-better-books.md"
 description: "原文：How to Read Better Books?"
 ---
 
 # 如何阅读更好的书籍？
 
-> Canonical URL: https://swhl.github.io/main/blog/how-to-read-better-books/
-> Markdown URL: https://swhl.github.io/main/blog/how-to-read-better-books.md
+> Canonical URL: https://swhl.github.io/latest/main/blog/how-to-read-better-books/
+> Markdown URL: https://swhl.github.io/latest/main/blog/how-to-read-better-books.md
 
 <!-- more -->
 

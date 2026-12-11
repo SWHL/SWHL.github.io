@@ -1,23 +1,18 @@
 ---
 title: "从 Alfred 转到 Raycast"
-canonical_url: "https://swhl.github.io/main/blog/from-alfred-to-raycast/"
-markdown_url: "https://swhl.github.io/main/blog/from-alfred-to-raycast.md"
+canonical_url: "https://swhl.github.io/latest/main/blog/from-alfred-to-raycast/"
+markdown_url: "https://swhl.github.io/latest/main/blog/from-alfred-to-raycast.md"
 description: "记录从 Alfred 转到 Raycast 的过程。"
 ---
 
 # 从 Alfred 转到 Raycast
 
-> Canonical URL: https://swhl.github.io/main/blog/from-alfred-to-raycast/
-> Markdown URL: https://swhl.github.io/main/blog/from-alfred-to-raycast.md
+> Canonical URL: https://swhl.github.io/latest/main/blog/from-alfred-to-raycast/
+> Markdown URL: https://swhl.github.io/latest/main/blog/from-alfred-to-raycast.md
 
 记录从 Alfred 转到 Raycast 的过程。
 
 <!-- more -->
-
-<figure markdown="span">
-  ![alt text](../../images/Alfred_vs_Raycast.png)
-  <figcaption> 配图来自 Google Gemini</figcaption>
-</figure>
 
 自己一直在使用 Alfred 作为快捷启动工具，替代系统原有的 Spotlight。对于我而言，免费版的 Alfred 凑活够用了。
 

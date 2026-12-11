@@ -1,14 +1,14 @@
 ---
 title: "谷歌浏览器插件推荐"
-canonical_url: "https://swhl.github.io/main/blog/chrome-browser-plugin/"
-markdown_url: "https://swhl.github.io/main/blog/chrome-browser-plugin.md"
+canonical_url: "https://swhl.github.io/latest/main/blog/chrome-browser-plugin/"
+markdown_url: "https://swhl.github.io/latest/main/blog/chrome-browser-plugin.md"
 description: "插件不在于多，而在于满足自己需求。要能分清是想要，还是需要。"
 ---
 
 # 谷歌浏览器插件推荐
 
-> Canonical URL: https://swhl.github.io/main/blog/chrome-browser-plugin/
-> Markdown URL: https://swhl.github.io/main/blog/chrome-browser-plugin.md
+> Canonical URL: https://swhl.github.io/latest/main/blog/chrome-browser-plugin/
+> Markdown URL: https://swhl.github.io/latest/main/blog/chrome-browser-plugin.md
 
 <!-- more -->
 

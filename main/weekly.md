@@ -1,13 +1,17 @@
 ---
-title: "Weekly"
-canonical_url: "https://swhl.github.io/main/weekly/"
-markdown_url: "https://swhl.github.io/main/weekly.md"
-description: "折腾 AI、OCR 与开源项目，记录工具、阅读和生活"
+title: "周刊"
+canonical_url: "https://swhl.github.io/latest/main/weekly/"
+markdown_url: "https://swhl.github.io/latest/main/weekly.md"
+description: "每周整理值得关注的动态、文章、工具与摘录。"
 ---
 
-# Weekly
+# 周刊
 
-> Canonical URL: https://swhl.github.io/main/weekly/
-> Markdown URL: https://swhl.github.io/main/weekly.md
+> Canonical URL: https://swhl.github.io/latest/main/weekly/
+> Markdown URL: https://swhl.github.io/latest/main/weekly.md
 
+每周整理值得关注的动态、文章、工具与摘录。
+
+- [按时间归档](archive/)
+- [按标签浏览](../tags/)
 

@@ -1,14 +1,14 @@
 ---
 title: "MkDocs Material 集成 Ask AI 教程"
-canonical_url: "https://swhl.github.io/main/blog/mkdocs-material-ask-ai-integration/"
-markdown_url: "https://swhl.github.io/main/blog/mkdocs-material-ask-ai-integration.md"
+canonical_url: "https://swhl.github.io/latest/main/blog/mkdocs-material-ask-ai-integration/"
+markdown_url: "https://swhl.github.io/latest/main/blog/mkdocs-material-ask-ai-integration.md"
 description: "官网：https://www.kapa.ai/"
 ---
 
 # MkDocs Material 集成 Ask AI 教程
 
-> Canonical URL: https://swhl.github.io/main/blog/mkdocs-material-ask-ai-integration/
-> Markdown URL: https://swhl.github.io/main/blog/mkdocs-material-ask-ai-integration.md
+> Canonical URL: https://swhl.github.io/latest/main/blog/mkdocs-material-ask-ai-integration/
+> Markdown URL: https://swhl.github.io/latest/main/blog/mkdocs-material-ask-ai-integration.md
 
 <!-- more -->
 

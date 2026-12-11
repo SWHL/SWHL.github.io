@@ -1,14 +1,14 @@
 ---
 title: "如何给 MkDocs Material 博客文章添加分享按钮？"
-canonical_url: "https://swhl.github.io/main/blog/add-share-buttons-to-mkdocs-material-blog/"
-markdown_url: "https://swhl.github.io/main/blog/add-share-buttons-to-mkdocs-material-blog.md"
+canonical_url: "https://swhl.github.io/latest/main/blog/add-share-buttons-to-mkdocs-material-blog/"
+markdown_url: "https://swhl.github.io/latest/main/blog/add-share-buttons-to-mkdocs-material-blog.md"
 description: "最近给博客文章页加了一组分享按钮，最终效果是放在文章元数据下方、评论区上方："
 ---
 
 # 如何给 MkDocs Material 博客文章添加分享按钮？
 
-> Canonical URL: https://swhl.github.io/main/blog/add-share-buttons-to-mkdocs-material-blog/
-> Markdown URL: https://swhl.github.io/main/blog/add-share-buttons-to-mkdocs-material-blog.md
+> Canonical URL: https://swhl.github.io/latest/main/blog/add-share-buttons-to-mkdocs-material-blog/
+> Markdown URL: https://swhl.github.io/latest/main/blog/add-share-buttons-to-mkdocs-material-blog.md
 
 最近给博客文章页加了一组分享按钮，最终效果是放在文章元数据下方、评论区上方：
 

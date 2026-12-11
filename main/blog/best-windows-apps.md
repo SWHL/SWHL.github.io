@@ -1,14 +1,14 @@
 ---
 title: "常用的 Windows 软件推荐"
-canonical_url: "https://swhl.github.io/main/blog/best-windows-apps/"
-markdown_url: "https://swhl.github.io/main/blog/best-windows-apps.md"
+canonical_url: "https://swhl.github.io/latest/main/blog/best-windows-apps/"
+markdown_url: "https://swhl.github.io/latest/main/blog/best-windows-apps.md"
 description: "推荐自己在 Windows 上常用的小软件"
 ---
 
 # 常用的 Windows 软件推荐
 
-> Canonical URL: https://swhl.github.io/main/blog/best-windows-apps/
-> Markdown URL: https://swhl.github.io/main/blog/best-windows-apps.md
+> Canonical URL: https://swhl.github.io/latest/main/blog/best-windows-apps/
+> Markdown URL: https://swhl.github.io/latest/main/blog/best-windows-apps.md
 
 推荐自己在 Windows 上常用的小软件
 

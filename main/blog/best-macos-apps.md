@@ -1,14 +1,14 @@
 ---
 title: "常用的 macOS 软件推荐"
-canonical_url: "https://swhl.github.io/main/blog/best-macos-apps/"
-markdown_url: "https://swhl.github.io/main/blog/best-macos-apps.md"
+canonical_url: "https://swhl.github.io/latest/main/blog/best-macos-apps/"
+markdown_url: "https://swhl.github.io/latest/main/blog/best-macos-apps.md"
 description: "推荐自己在 macOS 上常用的小软件"
 ---
 
 # 常用的 macOS 软件推荐
 
-> Canonical URL: https://swhl.github.io/main/blog/best-macos-apps/
-> Markdown URL: https://swhl.github.io/main/blog/best-macos-apps.md
+> Canonical URL: https://swhl.github.io/latest/main/blog/best-macos-apps/
+> Markdown URL: https://swhl.github.io/latest/main/blog/best-macos-apps.md
 
 推荐自己在 macOS 上常用的小软件
 

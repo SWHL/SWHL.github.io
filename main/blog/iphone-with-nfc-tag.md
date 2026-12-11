@@ -1,14 +1,14 @@
 ---
 title: "苹果手机与 NFC 贴纸"
-canonical_url: "https://swhl.github.io/main/blog/iphone-with-nfc-tag/"
-markdown_url: "https://swhl.github.io/main/blog/iphone-with-nfc-tag.md"
+canonical_url: "https://swhl.github.io/latest/main/blog/iphone-with-nfc-tag/"
+markdown_url: "https://swhl.github.io/latest/main/blog/iphone-with-nfc-tag.md"
 description: "无意中发现了 NFC 贴纸这个东西，感觉世界又变得有趣起来。自己平时在用手机 NFC 坐地铁和公交，用手环 NFC 开门，感觉 NFC 也就干这些了，因为终端都是固定的位置。"
 ---
 
 # 苹果手机与 NFC 贴纸
 
-> Canonical URL: https://swhl.github.io/main/blog/iphone-with-nfc-tag/
-> Markdown URL: https://swhl.github.io/main/blog/iphone-with-nfc-tag.md
+> Canonical URL: https://swhl.github.io/latest/main/blog/iphone-with-nfc-tag/
+> Markdown URL: https://swhl.github.io/latest/main/blog/iphone-with-nfc-tag.md
 
 <!-- more -->
 
@@ -18,7 +18,7 @@ description: "无意中发现了 NFC 贴纸这个东西，感觉世界又变得�
 
 但是 NFC 贴纸的出现就解决了这个问题。我们可以借助这个贴纸，来自定义命令做一系列复杂的事情。
 
-![](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-07-29_10-39-52-c00c0d07.png)
+![配图](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-07-29_10-39-52-c00c0d07.png)
 
 ## 使用
 
@@ -41,7 +41,7 @@ description: "无意中发现了 NFC 贴纸这个东西，感觉世界又变得�
 4. 将你的 Wi-Fi 名字（SSID）和密码填入，点击右上角的 OK
 5. NFC Tools 此时将会自动返回，在返回后的界面点击上方第三个「写」按钮，再将空白卡对准手机背面，直到手机提示「写入完成」
 
-![](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-07-29_21-11-53-7e4f235a.jpg)
+![配图](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-07-29_21-11-53-7e4f235a.jpg)
 
 目前仅能开着 NFC 功能的安卓手机碰一下，可以连接。苹果手机可以制作，但是不能通过碰一下连接 wifi。
 
@@ -51,11 +51,11 @@ description: "无意中发现了 NFC 贴纸这个东西，感觉世界又变得�
 
 打开每日推荐这个功能是网易云音乐官方提供的。通过快捷指令打开 APP，会自动跳过开屏广告，快速打开 APP。这个似乎绕过了 APP 的一系列广告。
 
-![](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-07-29_11-54-25-d2672f90.jpg)
+![配图](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-07-29_11-54-25-d2672f90.jpg)
 
 ### 碰一下自动发送短信给指定联系人（仅限苹果手机碰）
 
-![](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-07-29_21-17-05-65de28e7.jpg)
+![配图](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-07-29_21-17-05-65de28e7.jpg)
 
 ## 写在最后
 

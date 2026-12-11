@@ -1,14 +1,14 @@
 ---
 title: "aicommits 工具接入 Codex CLI 使用"
-canonical_url: "https://swhl.github.io/main/blog/aicommits-codex-cli/"
-markdown_url: "https://swhl.github.io/main/blog/aicommits-codex-cli.md"
+canonical_url: "https://swhl.github.io/latest/main/blog/aicommits-codex-cli/"
+markdown_url: "https://swhl.github.io/latest/main/blog/aicommits-codex-cli.md"
 description: "aicommits 是一款使用 AI 为你自动生成 git 提交信息的命令行工具。"
 ---
 
 # aicommits 工具接入 Codex CLI 使用
 
-> Canonical URL: https://swhl.github.io/main/blog/aicommits-codex-cli/
-> Markdown URL: https://swhl.github.io/main/blog/aicommits-codex-cli.md
+> Canonical URL: https://swhl.github.io/latest/main/blog/aicommits-codex-cli/
+> Markdown URL: https://swhl.github.io/latest/main/blog/aicommits-codex-cli.md
 
 <!-- more -->
 

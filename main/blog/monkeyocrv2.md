@@ -1,14 +1,14 @@
 ---
 title: "论文速读：MonkeyOCRv2"
-canonical_url: "https://swhl.github.io/main/blog/monkeyocrv2/"
-markdown_url: "https://swhl.github.io/main/blog/monkeyocrv2.md"
+canonical_url: "https://swhl.github.io/latest/main/blog/monkeyocrv2/"
+markdown_url: "https://swhl.github.io/latest/main/blog/monkeyocrv2.md"
 description: "论文地址：https://arxiv.org/abs/2607.11562"
 ---
 
 # 论文速读：MonkeyOCRv2
 
-> Canonical URL: https://swhl.github.io/main/blog/monkeyocrv2/
-> Markdown URL: https://swhl.github.io/main/blog/monkeyocrv2.md
+> Canonical URL: https://swhl.github.io/latest/main/blog/monkeyocrv2/
+> Markdown URL: https://swhl.github.io/latest/main/blog/monkeyocrv2.md
 
 <!-- more -->
 
@@ -31,7 +31,7 @@ description: "论文地址：https://arxiv.org/abs/2607.11562"
 
 这篇工作核心构建了一个文档类的数据集，并在此基础上训练了一个适配文档类图像的 encoder，并为此证明了这个 encoder 的通用性。
 
-![](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-07-27_11-49-39.jpg)
+![配图](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-07-27_11-49-39.jpg)
 
 ## 简要评价
 

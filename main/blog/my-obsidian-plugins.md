@@ -1,14 +1,14 @@
 ---
 title: "Obsidian自用插件汇总"
-canonical_url: "https://swhl.github.io/main/blog/my-obsidian-plugins/"
-markdown_url: "https://swhl.github.io/main/blog/my-obsidian-plugins.md"
+canonical_url: "https://swhl.github.io/latest/main/blog/my-obsidian-plugins/"
+markdown_url: "https://swhl.github.io/latest/main/blog/my-obsidian-plugins.md"
 description: "插件不在于多，而在于满足自己需求。要能分清是想要，还是需要。"
 ---
 
 # Obsidian自用插件汇总
 
-> Canonical URL: https://swhl.github.io/main/blog/my-obsidian-plugins/
-> Markdown URL: https://swhl.github.io/main/blog/my-obsidian-plugins.md
+> Canonical URL: https://swhl.github.io/latest/main/blog/my-obsidian-plugins/
+> Markdown URL: https://swhl.github.io/latest/main/blog/my-obsidian-plugins.md
 
 <!-- more -->
 

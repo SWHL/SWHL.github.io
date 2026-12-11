@@ -1,14 +1,14 @@
 ---
 title: "论文速读：OvisOCR2"
-canonical_url: "https://swhl.github.io/main/blog/ovisocr2/"
-markdown_url: "https://swhl.github.io/main/blog/ovisocr2.md"
+canonical_url: "https://swhl.github.io/latest/main/blog/ovisocr2/"
+markdown_url: "https://swhl.github.io/latest/main/blog/ovisocr2.md"
 description: "论文地址：https://arxiv.org/abs/2607.13639v1"
 ---
 
 # 论文速读：OvisOCR2
 
-> Canonical URL: https://swhl.github.io/main/blog/ovisocr2/
-> Markdown URL: https://swhl.github.io/main/blog/ovisocr2.md
+> Canonical URL: https://swhl.github.io/latest/main/blog/ovisocr2/
+> Markdown URL: https://swhl.github.io/latest/main/blog/ovisocr2.md
 
 <!-- more -->
 
@@ -64,7 +64,7 @@ Flame-OCR：https://github.com/anyforge/flame-ocr
 
 Flame-OCR 基于 OvisOCR2(Qwen3.5-0.8B) 模型，通过高质数据进行后训练，特别是扩充与增强训练，提升在发票，医疗，体检，金融文档，表格，公式，手写，古文的效果。该模型在保持较小体积并保持原有效果的同时，实现了强大的文档解析性能。
 
-![](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-07-31_09-17-39-a7428444.png)
+![配图](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-07-31_09-17-39-a7428444.png)
 
 从指标上来看，并没有什么优势，作者也没有公布具体训练所用数据，仅给出了模型。有些狗尾续貂了。
 

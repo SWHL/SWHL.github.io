@@ -1,14 +1,14 @@
 ---
 title: "mkdocs-material-format-convert:用于把 Material for MkDocs 扩展 Markdown 语法降级为更通用的 Markdown的小工具"
-canonical_url: "https://swhl.github.io/main/blog/mkdocs-material-format-convert/"
-markdown_url: "https://swhl.github.io/main/blog/mkdocs-material-format-convert.md"
+canonical_url: "https://swhl.github.io/latest/main/blog/mkdocs-material-format-convert/"
+markdown_url: "https://swhl.github.io/latest/main/blog/mkdocs-material-format-convert.md"
 description: "我经手的所有开源项目的文档站点基本都使用了 mkdocs-material 文档主题搭建，包括 RapidOCR, PaddleOCR, LabelConvert 和当前的博客站点等等。"
 ---
 
 # mkdocs-material-format-convert:用于把 Material for MkDocs 扩展 Markdown 语法降级为更通用的 Markdown的小工具
 
-> Canonical URL: https://swhl.github.io/main/blog/mkdocs-material-format-convert/
-> Markdown URL: https://swhl.github.io/main/blog/mkdocs-material-format-convert.md
+> Canonical URL: https://swhl.github.io/latest/main/blog/mkdocs-material-format-convert/
+> Markdown URL: https://swhl.github.io/latest/main/blog/mkdocs-material-format-convert.md
 
 <!-- more -->
 
@@ -16,7 +16,7 @@ description: "我经手的所有开源项目的文档站点基本都使用了 mk
 
 我经手的所有开源项目的文档站点基本都使用了 [mkdocs-material](https://squidfunk.github.io/mkdocs-material/) 文档主题搭建，包括 RapidOCR, PaddleOCR, LabelConvert 和当前的博客站点等等。
 
-![](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-07-15_21-36-22.jpg)
+![配图](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-07-15_21-36-22.jpg)
 
 选择这个文档主题经历了很多波折。之前我一直在寻觅各种文档主题，包括 Hugo, Hexo 和 Jekyll 框架。最后才发现了 mkdocs-material 这个主题。前面这 3 个框架下都有丰富的主题模板，最终效果看起来都很惊艳。
 
@@ -24,7 +24,7 @@ description: "我经手的所有开源项目的文档站点基本都使用了 mk
 
 虽然 mkdocs-material 作者在面临诸多难点难以解决时，新起了 [Zensical](https://zensical.org/) 项目。这个项目与 mkdocs-material 可以无缝迁移。但是考虑到新的项目插件支持并不完善，需要假以时日了。
 
-![](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-07-15_21-43-38.jpg)
+![配图](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-07-15_21-43-38.jpg)
 
 言归正传，我很多博客都是在 mkdocs-materail 主题框架写的，有很多这个框架特有的写法。这些写法并不是通用的 markdown 语法，但是我想将博客同步到其他平台上，例如 CSDN、知乎和公众号上，这些特殊写法就有些不兼容了。
 
@@ -38,7 +38,7 @@ description: "我经手的所有开源项目的文档站点基本都使用了 mk
 
 在线地址：https://swhl.github.io/mkdocs-material-format-convert/
 
-![](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-07-15_21-46-34.jpg)
+![配图](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-07-15_21-46-34.jpg)
 
 整个项目借助 Codex，仅使用 JavaScript + CSS + HTML 搭建而成。之所以选择这 3 个实现，是因为：
 

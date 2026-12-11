@@ -1,21 +1,21 @@
 ---
 title: "使用 Raycast 快速在 Obsidian 笔记中搜索笔记"
-canonical_url: "https://swhl.github.io/main/blog/raycast-with-obsidian/"
-markdown_url: "https://swhl.github.io/main/blog/raycast-with-obsidian.md"
+canonical_url: "https://swhl.github.io/latest/main/blog/raycast-with-obsidian/"
+markdown_url: "https://swhl.github.io/latest/main/blog/raycast-with-obsidian.md"
 description: "记录如何配置 Raycast 来快速其窗口中搜索 Obsidian 中的笔记。"
 ---
 
 # 使用 Raycast 快速在 Obsidian 笔记中搜索笔记
 
-> Canonical URL: https://swhl.github.io/main/blog/raycast-with-obsidian/
-> Markdown URL: https://swhl.github.io/main/blog/raycast-with-obsidian.md
+> Canonical URL: https://swhl.github.io/latest/main/blog/raycast-with-obsidian/
+> Markdown URL: https://swhl.github.io/latest/main/blog/raycast-with-obsidian.md
 
 记录如何配置 Raycast 来快速其窗口中搜索 Obsidian 中的笔记。
 
 <!-- more -->
 
 <figure markdown="span">
-  ![](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-30_14-53-36-0541bca4.png)
+  ![配图来自 Google Gemini](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-30_14-53-36-0541bca4.png)
   <figcaption> 配图来自 Google Gemini</figcaption>
 </figure>
 
@@ -25,21 +25,21 @@ description: "记录如何配置 Raycast 来快速其窗口中搜索 Obsidian �
 
 2026-08-31 update: 我已经提了 [[Obsidian] Add Exact Content Match Navigation](https://github.com/raycast/extensions/pull/30150)，在 Raycast > 2.1.2.0 版本中已经集成了。
 
-![](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-31_09-28-20-69f7c2b1.gif)
+![配图](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-31_09-28-20-69f7c2b1.gif)
 
 ## 配置和使用
 
 Step 1：Raycast 安装 Obsidian 插件：[Obsidian](https://www.raycast.com/marcjulian/obsidian)。
 
-![](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-30_14-54-29-f10d6beb.png)
+![配图](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-30_14-54-29-f10d6beb.png)
 
 Step 2: 按照下图来配置 Obsidian 插件。
 
-![](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-30_14-54-46-43235e7f.png)
+![配图](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-30_14-54-46-43235e7f.png)
 
 Step 3: 开始使用。
 
-![](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-30_14-55-01-1880a0a4.png)
+![配图](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-30_14-55-01-1880a0a4.png)
 
 ## 不足之处
 

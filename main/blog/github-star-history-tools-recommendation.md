@@ -1,14 +1,14 @@
 ---
 title: "Github Star History 趋势图工具推荐"
-canonical_url: "https://swhl.github.io/main/blog/github-star-history-tools-recommendation/"
-markdown_url: "https://swhl.github.io/main/blog/github-star-history-tools-recommendation.md"
+canonical_url: "https://swhl.github.io/latest/main/blog/github-star-history-tools-recommendation/"
+markdown_url: "https://swhl.github.io/latest/main/blog/github-star-history-tools-recommendation.md"
 description: "一直以来，在 RapidOCR 仓库中，用来显示 Github Star History 的都是 star-history 网站提供的趋势图。"
 ---
 
 # Github Star History 趋势图工具推荐
 
-> Canonical URL: https://swhl.github.io/main/blog/github-star-history-tools-recommendation/
-> Markdown URL: https://swhl.github.io/main/blog/github-star-history-tools-recommendation.md
+> Canonical URL: https://swhl.github.io/latest/main/blog/github-star-history-tools-recommendation/
+> Markdown URL: https://swhl.github.io/latest/main/blog/github-star-history-tools-recommendation.md
 
 <!-- more -->
 
@@ -18,7 +18,7 @@ description: "一直以来，在 RapidOCR 仓库中，用来显示 Github Star H
 
 但是前些时间，发现仓库 README 中 Star History 不显示了。自己追查了一下原因，看到 Star History 网站的公告：[GitHub Has Restricted Access to Star Data](https://www.star-history.com/blog/github-stargazer-api-restriction)
 
-![](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-04_09-20-55-de7d7e35.jpg)
+![配图](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-04_09-20-55-de7d7e35.jpg)
 
 Star History 网站给出了解决方案：提供一个令牌给它们，它们进行加密，等获取 Star 数据时，先读取令牌，再获取 Star 数据。具体文档可以参见：[How to embed the chart in your README](https://www.star-history.com/blog/how-to-use-github-star-history#how-to-embed-the-chart-in-your-readme)
 
@@ -31,11 +31,11 @@ Star History 网站给出了解决方案：提供一个令牌给它们，它们�
 
 使用这个项目产生的 Star History 趋势图：
 
-![](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-04_09-27-30-3e2e3fd2.jpg)
+![配图](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-04_09-27-30-3e2e3fd2.jpg)
 
 这个工具会生成一个名为 [**star-tracker-data**](https://github.com/RapidAI/RapidOCR/tree/star-tracker-data) 的分支，用于详细记录 Star 的变化，整体使用起来还是比较友好的。
 
-![](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-04_09-29-06-3f80ca1f.jpg)
+![配图](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-04_09-29-06-3f80ca1f.jpg)
 
 我用的 `star-tracker.yml` 如下：
 

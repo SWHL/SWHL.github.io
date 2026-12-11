@@ -1,14 +1,14 @@
 ---
 title: "我使用的 RSS 工具链"
-canonical_url: "https://swhl.github.io/main/blog/my-rss-tools/"
-markdown_url: "https://swhl.github.io/main/blog/my-rss-tools.md"
+canonical_url: "https://swhl.github.io/latest/main/blog/my-rss-tools/"
+markdown_url: "https://swhl.github.io/latest/main/blog/my-rss-tools.md"
 description: "记录我所使用的 RSS 工具链"
 ---
 
 # 我使用的 RSS 工具链
 
-> Canonical URL: https://swhl.github.io/main/blog/my-rss-tools/
-> Markdown URL: https://swhl.github.io/main/blog/my-rss-tools.md
+> Canonical URL: https://swhl.github.io/latest/main/blog/my-rss-tools/
+> Markdown URL: https://swhl.github.io/latest/main/blog/my-rss-tools.md
 
 记录我所使用的 RSS 工具链
 
@@ -18,7 +18,7 @@ description: "记录我所使用的 RSS 工具链"
 
 在国内要想正常使用一个简洁好用的 RSS 服务是一件不太容易的事情。
 
-在文章：[如何构建自己的信息流闭环？](./how_do_i_curate_infomation_flow.md) 中，我借助一些工具改革了自己获取信息的流程。
+在文章：[如何构建自己的信息流闭环？](../general/how_do_i_curate_infomation_flow.md) 中，我借助一些工具改革了自己获取信息的流程。
 
 经过一段时间的使用，逐渐积攒了一些心得。于是，想着将它们记录下来，让小伙伴们少走弯路。
 

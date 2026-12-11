@@ -1,14 +1,14 @@
 ---
 title: "Code Fence Completer: Obsidian 代码块补全插件"
-canonical_url: "https://swhl.github.io/main/blog/obsidian-code-fence-completer/"
-markdown_url: "https://swhl.github.io/main/blog/obsidian-code-fence-completer.md"
+canonical_url: "https://swhl.github.io/latest/main/blog/obsidian-code-fence-completer/"
+markdown_url: "https://swhl.github.io/latest/main/blog/obsidian-code-fence-completer.md"
 description: "在使用 Obsidian 软件做日常笔记的时候，总是要写一些代码片段到笔记中。为了方便查看，代码块都是要用 **python linenums=\"1\""
 ---
 
 # Code Fence Completer: Obsidian 代码块补全插件
 
-> Canonical URL: https://swhl.github.io/main/blog/obsidian-code-fence-completer/
-> Markdown URL: https://swhl.github.io/main/blog/obsidian-code-fence-completer.md
+> Canonical URL: https://swhl.github.io/latest/main/blog/obsidian-code-fence-completer/
+> Markdown URL: https://swhl.github.io/latest/main/blog/obsidian-code-fence-completer.md
 
 <!-- more -->
 
@@ -31,7 +31,7 @@ main()
 
 Obsidian 本身对代码块围栏的自动补全支持不算理想，我之前使用的一款插件是：[obsidian-code-language-completer](https://github.com/stanley-910/obsidian-code-language-completer)，工作过程就像下图：
 
-![](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-06_08-23-23-fb73ed22.gif)
+![配图](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-06_08-23-23-fb73ed22.gif)
 
 但是我在使用过程中，发现选择语言后，按回车，时常不会自动补全尾部 ```，也不会将光标定位到下方新行。
 
@@ -41,7 +41,7 @@ Obsidian 本身对代码块围栏的自动补全支持不算理想，我之前�
 
 最终，就有了：[obsidian-code-fence-completer](https://github.com/SWHL/obsidian-code-fence-completer) 插件。为什么要新起一个名字呢？这是因为原有插件作者已经 2 年不维护了，我提交 PR，作者大概率不会很快审核。
 
-![](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-06_09-33-02-371fa24e.gif)
+![配图](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-06_09-33-02-371fa24e.gif)
 
 ## Code Fence Completer 插件相比于 Code Language Completer 有哪些异同呢？
 
@@ -86,7 +86,7 @@ Obsidian 本身对代码块围栏的自动补全支持不算理想，我之前�
 
 或者
 
-![](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-06_09-35-36-9c822e5a.jpg)
+![配图](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-06_09-35-36-9c822e5a.jpg)
 
 ## 写在最后
 

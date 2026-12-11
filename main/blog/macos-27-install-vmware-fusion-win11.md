@@ -1,14 +1,14 @@
 ---
 title: "macOS 27 安装 VMware Fusion 和 Win11 经验"
-canonical_url: "https://swhl.github.io/main/blog/macos-27-install-vmware-fusion-win11/"
-markdown_url: "https://swhl.github.io/main/blog/macos-27-install-vmware-fusion-win11.md"
+canonical_url: "https://swhl.github.io/latest/main/blog/macos-27-install-vmware-fusion-win11/"
+markdown_url: "https://swhl.github.io/latest/main/blog/macos-27-install-vmware-fusion-win11.md"
 description: "如果 Ubuntu 可以满足第二操作系统的需要，优先推荐安装 Ubuntu 系统。原因主要是轻量、快和灵活。Win11 系统里面有内置太多软件，我们删除不了。于我而言，我就需要 VSCode 和 Chrome 浏览器就能解决问题，Ubuntu 是最好的选择了。"
 ---
 
 # macOS 27 安装 VMware Fusion 和 Win11 经验
 
-> Canonical URL: https://swhl.github.io/main/blog/macos-27-install-vmware-fusion-win11/
-> Markdown URL: https://swhl.github.io/main/blog/macos-27-install-vmware-fusion-win11.md
+> Canonical URL: https://swhl.github.io/latest/main/blog/macos-27-install-vmware-fusion-win11/
+> Markdown URL: https://swhl.github.io/latest/main/blog/macos-27-install-vmware-fusion-win11.md
 
 <!-- more -->
 
@@ -32,7 +32,7 @@ description: "如果 Ubuntu 可以满足第二操作系统的需要，优先推�
 
 注意：需要注册博通账号。
 
-![](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-19_20-14-59-896f8b8e.jpg)
+![配图](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-19_20-14-59-896f8b8e.jpg)
 
 ### Win11 镜像在哪里下载？
 
@@ -40,7 +40,7 @@ description: "如果 Ubuntu 可以满足第二操作系统的需要，优先推�
 
 ⚠️注意：我的电脑是 Apple M1 Pro，因此下载的是 Arm64 的。
 
-![](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-19_20-17-22-9c51651c.jpg)
+![配图](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-19_20-17-22-9c51651c.jpg)
 
 ### 安装 Win11
 
@@ -48,13 +48,13 @@ description: "如果 Ubuntu 可以满足第二操作系统的需要，优先推�
 
 在新建并选择 iso 镜像后，一直进不去系统安装程序，这时需要选择一下从 CD/DVD 启动，就可以了。
 
-![](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-19_20-24-48-f39e9ca2.jpg)
+![配图](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-19_20-24-48-f39e9ca2.jpg)
 
 ### 如何让系统自动适配屏幕？
 
 需要安装 VMware Tools 来实现。
 
-![](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-19_20-25-55-3da26d83.jpg)
+![配图](https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-19_20-25-55-3da26d83.jpg)
 
 安装步骤：
 

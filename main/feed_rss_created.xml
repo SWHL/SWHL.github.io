@@ -4,8 +4,8 @@
     
     <title>SWHL</title>
     <description>折腾 AI、OCR 与开源项目，记录工具、阅读和生活</description>
-    <link>https://swhl.github.io/main/</link>
-    <atom:link href="https://swhl.github.io/main/feed_rss_created.xml" rel="self" type="application/rss+xml" />
+    <link>https://swhl.github.io/latest/main/</link>
+    <atom:link href="https://swhl.github.io/latest/main/feed_rss_created.xml" rel="self" type="application/rss+xml" />
 
     
     <managingEditor>SWHL</managingEditor>
@@ -13,8 +13,8 @@
     <language>zh</language>
 
     
-    <pubDate>Sat, 05 Dec 2026 11:43:01 -0000</pubDate>
-    <lastBuildDate>Sat, 05 Dec 2026 11:43:01 -0000</lastBuildDate>
+    <pubDate>Fri, 11 Dec 2026 03:08:05 -0000</pubDate>
+    <lastBuildDate>Fri, 11 Dec 2026 03:08:05 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -25,7 +25,7 @@
     <image>
       <url>https://github.com/SWHL.png</url>
       <title>SWHL</title>
-      <link>https://swhl.github.io/main/</link>
+      <link>https://swhl.github.io/latest/main/</link>
     </image>
     
 
@@ -42,11 +42,11 @@
       
       
       <description></description>
-      <link>https://swhl.github.io/main/blog/vscode-use-astral-ty-type-checker/</link>
+      <link>https://swhl.github.io/latest/main/blog/vscode-use-astral-ty-type-checker/</link>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_created.xml">SWHL</source>
+      <source url="https://swhl.github.io/latest/main/feed_rss_created.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/main/blog/vscode-use-astral-ty-type-checker/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/blog/vscode-use-astral-ty-type-checker/</guid>
       
     </item>
     
@@ -61,11 +61,11 @@
       
       
       <description></description>
-      <link>https://swhl.github.io/main/weekly/20261127-20261204-weekly/</link>
+      <link>https://swhl.github.io/latest/main/weekly/20261127-20261204-weekly/</link>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_created.xml">SWHL</source>
+      <source url="https://swhl.github.io/latest/main/feed_rss_created.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/main/weekly/20261127-20261204-weekly/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/weekly/20261127-20261204-weekly/</guid>
       
     </item>
     
@@ -80,11 +80,11 @@
       
       
       <description></description>
-      <link>https://swhl.github.io/main/weekly/20261120-20261127-weekly/</link>
+      <link>https://swhl.github.io/latest/main/weekly/20261120-20261127-weekly/</link>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_created.xml">SWHL</source>
+      <source url="https://swhl.github.io/latest/main/feed_rss_created.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/main/weekly/20261120-20261127-weekly/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/weekly/20261120-20261127-weekly/</guid>
       
     </item>
     
@@ -99,11 +99,11 @@
       
       
       <description></description>
-      <link>https://swhl.github.io/main/weekly/20261115-20261122-weekly/</link>
+      <link>https://swhl.github.io/latest/main/weekly/20261115-20261122-weekly/</link>
       <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_created.xml">SWHL</source>
+      <source url="https://swhl.github.io/latest/main/feed_rss_created.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/main/weekly/20261115-20261122-weekly/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/weekly/20261115-20261122-weekly/</guid>
       
     </item>
     
@@ -118,11 +118,11 @@
       
       
       <description></description>
-      <link>https://swhl.github.io/main/weekly/20261107-20261114-weekly/</link>
+      <link>https://swhl.github.io/latest/main/weekly/20261107-20261114-weekly/</link>
       <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_created.xml">SWHL</source>
+      <source url="https://swhl.github.io/latest/main/feed_rss_created.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/main/weekly/20261107-20261114-weekly/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/weekly/20261107-20261114-weekly/</guid>
       
     </item>
     
@@ -137,11 +137,11 @@
       
       
       <description></description>
-      <link>https://swhl.github.io/main/weekly/20261031-20261107-weekly/</link>
+      <link>https://swhl.github.io/latest/main/weekly/20261031-20261107-weekly/</link>
       <pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_created.xml">SWHL</source>
+      <source url="https://swhl.github.io/latest/main/feed_rss_created.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/main/weekly/20261031-20261107-weekly/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/weekly/20261031-20261107-weekly/</guid>
       
     </item>
     
@@ -156,11 +156,11 @@
       
       
       <description></description>
-      <link>https://swhl.github.io/main/weekly/20261023-20261030-weekly/</link>
+      <link>https://swhl.github.io/latest/main/weekly/20261023-20261030-weekly/</link>
       <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_created.xml">SWHL</source>
+      <source url="https://swhl.github.io/latest/main/feed_rss_created.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/main/weekly/20261023-20261030-weekly/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/weekly/20261023-20261030-weekly/</guid>
       
     </item>
     
@@ -175,11 +175,11 @@
       
       
       <description></description>
-      <link>https://swhl.github.io/main/weekly/20261017-20261024-weekly/</link>
+      <link>https://swhl.github.io/latest/main/weekly/20261017-20261024-weekly/</link>
       <pubDate>Sat, 24 Oct 2026 00:00:00 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_created.xml">SWHL</source>
+      <source url="https://swhl.github.io/latest/main/feed_rss_created.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/main/weekly/20261017-20261024-weekly/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/weekly/20261017-20261024-weekly/</guid>
       
     </item>
     
@@ -194,11 +194,11 @@
       
       
       <description></description>
-      <link>https://swhl.github.io/main/blog/workbuddy-use/</link>
+      <link>https://swhl.github.io/latest/main/blog/workbuddy-use/</link>
       <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_created.xml">SWHL</source>
+      <source url="https://swhl.github.io/latest/main/feed_rss_created.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/main/blog/workbuddy-use/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/blog/workbuddy-use/</guid>
       
     </item>
     
@@ -213,11 +213,11 @@
       
       
       <description></description>
-      <link>https://swhl.github.io/main/weekly/20261010-20261017-weekly/</link>
+      <link>https://swhl.github.io/latest/main/weekly/20261010-20261017-weekly/</link>
       <pubDate>Sat, 17 Oct 2026 00:00:00 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_created.xml">SWHL</source>
+      <source url="https://swhl.github.io/latest/main/feed_rss_created.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/main/weekly/20261010-20261017-weekly/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/weekly/20261010-20261017-weekly/</guid>
       
     </item>
     
@@ -232,11 +232,11 @@
       
       
       <description></description>
-      <link>https://swhl.github.io/main/weekly/20261004-20261011-weekly/</link>
+      <link>https://swhl.github.io/latest/main/weekly/20261004-20261011-weekly/</link>
       <pubDate>Sun, 11 Oct 2026 00:00:00 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_created.xml">SWHL</source>
+      <source url="https://swhl.github.io/latest/main/feed_rss_created.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/main/weekly/20261004-20261011-weekly/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/weekly/20261004-20261011-weekly/</guid>
       
     </item>
     
@@ -251,11 +251,11 @@
       
       
       <description></description>
-      <link>https://swhl.github.io/main/weekly/20260925-20261002-weekly/</link>
+      <link>https://swhl.github.io/latest/main/weekly/20260925-20261002-weekly/</link>
       <pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_created.xml">SWHL</source>
+      <source url="https://swhl.github.io/latest/main/feed_rss_created.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/main/weekly/20260925-20261002-weekly/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/weekly/20260925-20261002-weekly/</guid>
       
     </item>
     
@@ -270,11 +270,11 @@
       
       
       <description></description>
-      <link>https://swhl.github.io/main/weekly/20260918-20260925-weekly/</link>
+      <link>https://swhl.github.io/latest/main/weekly/20260918-20260925-weekly/</link>
       <pubDate>Fri, 25 Sep 2026 00:00:00 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_created.xml">SWHL</source>
+      <source url="https://swhl.github.io/latest/main/feed_rss_created.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/main/weekly/20260918-20260925-weekly/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/weekly/20260918-20260925-weekly/</guid>
       
     </item>
     
@@ -289,11 +289,11 @@
       
       
       <description></description>
-      <link>https://swhl.github.io/main/blog/macos-27-install-vmware-fusion-win11/</link>
+      <link>https://swhl.github.io/latest/main/blog/macos-27-install-vmware-fusion-win11/</link>
       <pubDate>Sat, 19 Sep 2026 00:00:00 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_created.xml">SWHL</source>
+      <source url="https://swhl.github.io/latest/main/feed_rss_created.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/main/blog/macos-27-install-vmware-fusion-win11/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/blog/macos-27-install-vmware-fusion-win11/</guid>
       
     </item>
     
@@ -308,11 +308,11 @@
       
       
       <description></description>
-      <link>https://swhl.github.io/main/weekly/20260912-20260919-weekly/</link>
+      <link>https://swhl.github.io/latest/main/weekly/20260912-20260919-weekly/</link>
       <pubDate>Sat, 19 Sep 2026 00:00:00 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_created.xml">SWHL</source>
+      <source url="https://swhl.github.io/latest/main/feed_rss_created.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/main/weekly/20260912-20260919-weekly/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/weekly/20260912-20260919-weekly/</guid>
       
     </item>
     
@@ -327,11 +327,11 @@
       
       
       <description></description>
-      <link>https://swhl.github.io/main/weekly/20260905-20260911-weekly/</link>
+      <link>https://swhl.github.io/latest/main/weekly/20260905-20260911-weekly/</link>
       <pubDate>Fri, 11 Sep 2026 00:00:00 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_created.xml">SWHL</source>
+      <source url="https://swhl.github.io/latest/main/feed_rss_created.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/main/weekly/20260905-20260911-weekly/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/weekly/20260905-20260911-weekly/</guid>
       
     </item>
     
@@ -346,11 +346,11 @@
       
       
       <description></description>
-      <link>https://swhl.github.io/main/weekly/20260827-20260904-weekly/</link>
+      <link>https://swhl.github.io/latest/main/weekly/20260827-20260904-weekly/</link>
       <pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_created.xml">SWHL</source>
+      <source url="https://swhl.github.io/latest/main/feed_rss_created.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/main/weekly/20260827-20260904-weekly/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/weekly/20260827-20260904-weekly/</guid>
       
     </item>
     
@@ -365,11 +365,11 @@
       
       
       <description></description>
-      <link>https://swhl.github.io/main/weekly/20260821-20260828-weekly/</link>
+      <link>https://swhl.github.io/latest/main/weekly/20260821-20260828-weekly/</link>
       <pubDate>Fri, 28 Aug 2026 00:00:00 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_created.xml">SWHL</source>
+      <source url="https://swhl.github.io/latest/main/feed_rss_created.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/main/weekly/20260821-20260828-weekly/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/weekly/20260821-20260828-weekly/</guid>
       
     </item>
     
@@ -384,11 +384,11 @@
       
       
       <description></description>
-      <link>https://swhl.github.io/main/blog/vscode-remote-ssh-problem/</link>
+      <link>https://swhl.github.io/latest/main/blog/vscode-remote-ssh-problem/</link>
       <pubDate>Wed, 26 Aug 2026 00:00:00 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_created.xml">SWHL</source>
+      <source url="https://swhl.github.io/latest/main/feed_rss_created.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/main/blog/vscode-remote-ssh-problem/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/blog/vscode-remote-ssh-problem/</guid>
       
     </item>
     
@@ -403,11 +403,11 @@
       
       
       <description></description>
-      <link>https://swhl.github.io/main/weekly/20260814-20260821-weekly/</link>
+      <link>https://swhl.github.io/latest/main/weekly/20260814-20260821-weekly/</link>
       <pubDate>Fri, 21 Aug 2026 00:00:00 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_created.xml">SWHL</source>
+      <source url="https://swhl.github.io/latest/main/feed_rss_created.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/main/weekly/20260814-20260821-weekly/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/weekly/20260814-20260821-weekly/</guid>
       
     </item>
     

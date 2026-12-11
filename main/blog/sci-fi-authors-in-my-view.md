@@ -1,14 +1,14 @@
 ---
 title: "⁣⁠­‌⁣­⁠‌­​⁠⁣⁠­⁣‌­‍​‍​⁣​​​‌‌‍‍­‍‌​‌⁠⁣那些我看过作品的科幻作家"
-canonical_url: "https://swhl.github.io/main/blog/sci-fi-authors-in-my-view/"
-markdown_url: "https://swhl.github.io/main/blog/sci-fi-authors-in-my-view.md"
+canonical_url: "https://swhl.github.io/latest/main/blog/sci-fi-authors-in-my-view/"
+markdown_url: "https://swhl.github.io/latest/main/blog/sci-fi-authors-in-my-view.md"
 description: "最近在看姜峯楠的《你一生的故事》。想着将看过他们作品的科幻作家，梳理一下。"
 ---
 
 # ⁣⁠­‌⁣­⁠‌­​⁠⁣⁠­⁣‌­‍​‍​⁣​​​‌‌‍‍­‍‌​‌⁠⁣那些我看过作品的科幻作家
 
-> Canonical URL: https://swhl.github.io/main/blog/sci-fi-authors-in-my-view/
-> Markdown URL: https://swhl.github.io/main/blog/sci-fi-authors-in-my-view.md
+> Canonical URL: https://swhl.github.io/latest/main/blog/sci-fi-authors-in-my-view/
+> Markdown URL: https://swhl.github.io/latest/main/blog/sci-fi-authors-in-my-view.md
 
 <!-- more -->
 
@@ -16,7 +16,7 @@ description: "最近在看姜峯楠的《你一生的故事》。想着将看过
 
 ## 姜峯楠
 
-![](https://5b0988e595225.cdn.sohucs.com/images/20190511/c89f56ef0663449aa8a32e1fda74a66d.jpeg)
+![配图](https://5b0988e595225.cdn.sohucs.com/images/20190511/c89f56ef0663449aa8a32e1fda74a66d.jpeg)
 
 我是上周日才知道姜峯楠的，我搜了一下他的简介：
 
@@ -36,7 +36,7 @@ description: "最近在看姜峯楠的《你一生的故事》。想着将看过
 
 ## 刘宇昆
 
-![](https://p3.ifengimg.com/a/2017_33/f9d561bb3adb5a9_size26_w600_h399.jpg)
+![f9d561bb3adb5a9 size26 w600 h399](https://p3.ifengimg.com/a/2017_33/f9d561bb3adb5a9_size26_w600_h399.jpg)
 
 我之前看过刘宇昆写的《蒲公英王朝：七王之战》，那感觉真是一言难尽，就像外国版的中国历史，还怪里怪气的，一点也不科幻。
 
@@ -58,7 +58,7 @@ description: "最近在看姜峯楠的《你一生的故事》。想着将看过
 
 ## 刘慈欣
 
-![](https://p2.itc.cn/q_70/images01/20230912/ad317aa1c4414f42b2b8df15d4a2663e.png)
+![配图](https://p2.itc.cn/q_70/images01/20230912/ad317aa1c4414f42b2b8df15d4a2663e.png)
 
 基本信息：1963 年生，山西阳泉人，高级工程师、科幻作家，中国科幻领军人物。
 
@@ -93,7 +93,7 @@ description: "最近在看姜峯楠的《你一生的故事》。想着将看过
 
 ## 王晋康
 
-![](https://p5.itc.cn/q_70/images03/20231222/b82feebf607a4e6683b1bca74ee9160e.jpeg)
+![配图](https://p5.itc.cn/q_70/images03/20231222/b82feebf607a4e6683b1bca74ee9160e.jpeg)
 
 基本信息：1948 年生，河南南阳人，西安交大毕业，高级工程师，中国科幻的思想者，与刘慈欣、韩松、何夕并称 “四大天王”。
 
@@ -128,7 +128,7 @@ description: "最近在看姜峯楠的《你一生的故事》。想着将看过
 
 ## 何夕
 
-![](https://www.chinawriter.com.cn/NMediaFile/2019/0317/MAIN201903172142000261106243712.jpg)
+![MAIN201903172142000261106243712](https://www.chinawriter.com.cn/NMediaFile/2019/0317/MAIN201903172142000261106243712.jpg)
 
 基本信息：1971 年生于四川成都，原名何宏伟，1999 年起用笔名 “何夕”（取自 “今夕何夕”）。与刘慈欣、王晋康、韩松并称 “何慈康松”。
 

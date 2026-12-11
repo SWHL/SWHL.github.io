@@ -4,8 +4,8 @@
     
     <title>SWHL</title>
     <description>折腾 AI、OCR 与开源项目，记录工具、阅读和生活</description>
-    <link>https://swhl.github.io/main/</link>
-    <atom:link href="https://swhl.github.io/main/feed_rss_updated.xml" rel="self" type="application/rss+xml" />
+    <link>https://swhl.github.io/latest/main/</link>
+    <atom:link href="https://swhl.github.io/latest/main/feed_rss_updated.xml" rel="self" type="application/rss+xml" />
 
     
     <managingEditor>SWHL</managingEditor>
@@ -13,8 +13,8 @@
     <language>zh</language>
 
     
-    <pubDate>Sat, 05 Dec 2026 11:43:01 -0000</pubDate>
-    <lastBuildDate>Sat, 05 Dec 2026 11:43:01 -0000</lastBuildDate>
+    <pubDate>Fri, 11 Dec 2026 03:08:05 -0000</pubDate>
+    <lastBuildDate>Fri, 11 Dec 2026 03:08:05 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -25,14 +25,14 @@
     <image>
       <url>https://github.com/SWHL.png</url>
       <title>SWHL</title>
-      <link>https://swhl.github.io/main/</link>
+      <link>https://swhl.github.io/latest/main/</link>
     </image>
     
 
     
     
     <item>
-      <title>VSCode 中如何使用 Astral 的 ty 类型检查器</title>
+      <title>关于开源</title>
       
       
         
@@ -41,17 +41,17 @@
       
       
       
-      <description></description>
-      <link>https://swhl.github.io/main/blog/vscode-use-astral-ty-type-checker/</link>
-      <pubDate>Sat, 05 Dec 2026 11:42:21 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_updated.xml">SWHL</source>
+      <description>&lt;p&gt;开源随想&lt;/p&gt;</description>
+      <link>https://swhl.github.io/latest/main/blog/about-open-source/</link>
+      <pubDate>Fri, 11 Dec 2026 03:07:16 +0000</pubDate>
+      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/main/blog/vscode-use-astral-ty-type-checker/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/blog/about-open-source/</guid>
       
     </item>
     
     <item>
-      <title>20261127-20261204 周刊</title>
+      <title>教，而非告知</title>
       
       
         
@@ -60,17 +60,17 @@
       
       
       
-      <description></description>
-      <link>https://swhl.github.io/main/weekly/20261127-20261204-weekly/</link>
-      <pubDate>Fri, 04 Dec 2026 07:53:34 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_updated.xml">SWHL</source>
+      <description>&lt;p&gt;本文讨论的是技术文档写作——更具体地说，是关于编程语言和库的文档编写。&lt;/p&gt;</description>
+      <link>https://swhl.github.io/latest/main/blog/teach-dont-tell/</link>
+      <pubDate>Fri, 11 Dec 2026 03:07:16 +0000</pubDate>
+      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/main/weekly/20261127-20261204-weekly/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/blog/teach-dont-tell/</guid>
       
     </item>
     
     <item>
-      <title>20261120-20261127 周刊</title>
+      <title>在 macOS 上使用 CoreML 加速 ONNX 模型推理：完全指南</title>
       
       
         
@@ -79,17 +79,17 @@
       
       
       
-      <description></description>
-      <link>https://swhl.github.io/main/weekly/20261120-20261127-weekly/</link>
-      <pubDate>Fri, 27 Nov 2026 15:00:27 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_updated.xml">SWHL</source>
+      <description>&lt;p&gt;作为深度学习工程师，我们经常面临一个问题：如何在 Apple 设备上高效地部署已有的 ONNX 模型？本文将深入探讨两种主要方案，并通过实际测试给出详细的性能和精度对比。&lt;/p&gt;</description>
+      <link>https://swhl.github.io/latest/main/blog/accelerate-onnx-models-with-coreml-on-macos/</link>
+      <pubDate>Fri, 11 Dec 2026 03:07:16 +0000</pubDate>
+      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/main/weekly/20261120-20261127-weekly/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/blog/accelerate-onnx-models-with-coreml-on-macos/</guid>
       
     </item>
     
     <item>
-      <title>20261115-20261122 周刊</title>
+      <title>pathlib库中那些容易被忽略的好用方法</title>
       
       
         
@@ -99,16 +99,16 @@
       
       
       <description></description>
-      <link>https://swhl.github.io/main/weekly/20261115-20261122-weekly/</link>
-      <pubDate>Sun, 22 Nov 2026 00:00:02 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_updated.xml">SWHL</source>
+      <link>https://swhl.github.io/latest/main/blog/pathlib-easy-to-overlook-but-useful-methods/</link>
+      <pubDate>Fri, 11 Dec 2026 03:07:16 +0000</pubDate>
+      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/main/weekly/20261115-20261122-weekly/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/blog/pathlib-easy-to-overlook-but-useful-methods/</guid>
       
     </item>
     
     <item>
-      <title>20261107-20261114 周刊</title>
+      <title>从 Alfred 转到 Raycast</title>
       
       
         
@@ -117,17 +117,17 @@
       
       
       
-      <description></description>
-      <link>https://swhl.github.io/main/weekly/20261107-20261114-weekly/</link>
-      <pubDate>Sat, 14 Nov 2026 00:15:46 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_updated.xml">SWHL</source>
+      <description>&lt;p&gt;记录从 Alfred 转到 Raycast 的过程。&lt;/p&gt;</description>
+      <link>https://swhl.github.io/latest/main/blog/from-alfred-to-raycast/</link>
+      <pubDate>Fri, 11 Dec 2026 03:07:16 +0000</pubDate>
+      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/main/weekly/20261107-20261114-weekly/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/blog/from-alfred-to-raycast/</guid>
       
     </item>
     
     <item>
-      <title>20261031-20261107 周刊</title>
+      <title>GitPaste：vs-picgo 的轻量平替</title>
       
       
         
@@ -137,182 +137,11 @@
       
       
       <description></description>
-      <link>https://swhl.github.io/main/weekly/20261031-20261107-weekly/</link>
-      <pubDate>Sat, 07 Nov 2026 07:39:44 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_updated.xml">SWHL</source>
-      
-      <guid isPermaLink="true">https://swhl.github.io/main/weekly/20261031-20261107-weekly/</guid>
-      
-    </item>
-    
-    <item>
-      <title>20261023-20261030 周刊</title>
-      
-      
-        
-      <author>SWHL</author>
-        
-      
-      
-      
-      <description></description>
-      <link>https://swhl.github.io/main/weekly/20261023-20261030-weekly/</link>
-      <pubDate>Sun, 01 Nov 2026 09:45:18 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_updated.xml">SWHL</source>
-      
-      <guid isPermaLink="true">https://swhl.github.io/main/weekly/20261023-20261030-weekly/</guid>
-      
-    </item>
-    
-    <item>
-      <title>20261017-20261024 周刊</title>
-      
-      
-        
-      <author>SWHL</author>
-        
-      
-      
-      
-      <description></description>
-      <link>https://swhl.github.io/main/weekly/20261017-20261024-weekly/</link>
-      <pubDate>Sat, 24 Oct 2026 14:01:56 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_updated.xml">SWHL</source>
-      
-      <guid isPermaLink="true">https://swhl.github.io/main/weekly/20261017-20261024-weekly/</guid>
-      
-    </item>
-    
-    <item>
-      <title>WorkBuddy 初探</title>
-      
-      
-        
-      <author>SWHL</author>
-        
-      
-      
-      
-      <description></description>
-      <link>https://swhl.github.io/main/blog/workbuddy-use/</link>
-      <pubDate>Wed, 21 Oct 2026 15:04:00 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_updated.xml">SWHL</source>
-      
-      <guid isPermaLink="true">https://swhl.github.io/main/blog/workbuddy-use/</guid>
-      
-    </item>
-    
-    <item>
-      <title>20261010-20261017 周刊</title>
-      
-      
-        
-      <author>SWHL</author>
-        
-      
-      
-      
-      <description></description>
-      <link>https://swhl.github.io/main/weekly/20261010-20261017-weekly/</link>
-      <pubDate>Sat, 17 Oct 2026 14:12:28 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_updated.xml">SWHL</source>
-      
-      <guid isPermaLink="true">https://swhl.github.io/main/weekly/20261010-20261017-weekly/</guid>
-      
-    </item>
-    
-    <item>
-      <title>20261004-20261011 周刊</title>
-      
-      
-        
-      <author>SWHL</author>
-        
-      
-      
-      
-      <description></description>
-      <link>https://swhl.github.io/main/weekly/20261004-20261011-weekly/</link>
-      <pubDate>Sun, 11 Oct 2026 02:27:41 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_updated.xml">SWHL</source>
-      
-      <guid isPermaLink="true">https://swhl.github.io/main/weekly/20261004-20261011-weekly/</guid>
-      
-    </item>
-    
-    <item>
-      <title>macOS 27 安装 VMware Fusion 和 Win11 经验</title>
-      
-      
-        
-      <author>SWHL</author>
-        
-      
-      
-      
-      <description></description>
-      <link>https://swhl.github.io/main/blog/macos-27-install-vmware-fusion-win11/</link>
-      <pubDate>Fri, 02 Oct 2026 22:33:32 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_updated.xml">SWHL</source>
-      
-      <guid isPermaLink="true">https://swhl.github.io/main/blog/macos-27-install-vmware-fusion-win11/</guid>
-      
-    </item>
-    
-    <item>
-      <title>20260925-20261002 周刊</title>
-      
-      
-        
-      <author>SWHL</author>
-        
-      
-      
-      
-      <description></description>
-      <link>https://swhl.github.io/main/weekly/20260925-20261002-weekly/</link>
-      <pubDate>Fri, 02 Oct 2026 03:26:01 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_updated.xml">SWHL</source>
-      
-      <guid isPermaLink="true">https://swhl.github.io/main/weekly/20260925-20261002-weekly/</guid>
-      
-    </item>
-    
-    <item>
-      <title>20260918-20260925 周刊</title>
-      
-      
-        
-      <author>SWHL</author>
-        
-      
-      
-      
-      <description></description>
-      <link>https://swhl.github.io/main/weekly/20260918-20260925-weekly/</link>
-      <pubDate>Sat, 26 Sep 2026 14:59:19 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_updated.xml">SWHL</source>
-      
-      <guid isPermaLink="true">https://swhl.github.io/main/weekly/20260918-20260925-weekly/</guid>
-      
-    </item>
-    
-    <item>
-      <title>20260912-20260919 周刊</title>
-      
-      
-        
-      <author>SWHL</author>
-        
-      
-      
-      
-      <description></description>
-      <link>https://swhl.github.io/main/weekly/20260912-20260919-weekly/</link>
-      <pubDate>Sat, 19 Sep 2026 13:32:41 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_updated.xml">SWHL</source>
-      
-      <guid isPermaLink="true">https://swhl.github.io/main/weekly/20260912-20260919-weekly/</guid>
+      <link>https://swhl.github.io/latest/main/blog/gitpaste-light-alternative-to-vs-picgo/</link>
+      <pubDate>Fri, 11 Dec 2026 03:07:16 +0000</pubDate>
+      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
+      
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/blog/gitpaste-light-alternative-to-vs-picgo/</guid>
       
     </item>
     
@@ -327,16 +156,54 @@
       
       
       <description>&lt;p&gt;推荐自己在 macOS 上常用的小软件&lt;/p&gt;</description>
-      <link>https://swhl.github.io/main/blog/best-macos-apps/</link>
-      <pubDate>Sat, 19 Sep 2026 09:53:15 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_updated.xml">SWHL</source>
+      <link>https://swhl.github.io/latest/main/blog/best-macos-apps/</link>
+      <pubDate>Fri, 11 Dec 2026 03:07:16 +0000</pubDate>
+      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/main/blog/best-macos-apps/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/blog/best-macos-apps/</guid>
       
     </item>
     
     <item>
-      <title>20260905-20260911 周刊</title>
+      <title>我开发的第一个 VSCode 插件</title>
+      
+      
+        
+      <author>SWHL</author>
+        
+      
+      
+      
+      <description>&lt;p&gt;记录借助 Cursor 工具开发第一个 VSCode 插件的过程&lt;/p&gt;</description>
+      <link>https://swhl.github.io/latest/main/blog/my-first-vscode-extension/</link>
+      <pubDate>Fri, 11 Dec 2026 03:07:16 +0000</pubDate>
+      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
+      
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/blog/my-first-vscode-extension/</guid>
+      
+    </item>
+    
+    <item>
+      <title>我使用的 RSS 工具链</title>
+      
+      
+        
+      <author>SWHL</author>
+        
+      
+      
+      
+      <description>&lt;p&gt;记录我所使用的 RSS 工具链&lt;/p&gt;</description>
+      <link>https://swhl.github.io/latest/main/blog/my-rss-tools/</link>
+      <pubDate>Fri, 11 Dec 2026 03:07:16 +0000</pubDate>
+      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
+      
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/blog/my-rss-tools/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Obsidian自用插件汇总</title>
       
       
         
@@ -346,11 +213,11 @@
       
       
       <description></description>
-      <link>https://swhl.github.io/main/weekly/20260905-20260911-weekly/</link>
-      <pubDate>Thu, 10 Sep 2026 10:33:58 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_updated.xml">SWHL</source>
+      <link>https://swhl.github.io/latest/main/blog/my-obsidian-plugins/</link>
+      <pubDate>Fri, 11 Dec 2026 03:07:16 +0000</pubDate>
+      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/main/weekly/20260905-20260911-weekly/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/blog/my-obsidian-plugins/</guid>
       
     </item>
     
@@ -365,16 +232,54 @@
       
       
       <description>&lt;p&gt;记录如何配置 Raycast 来快速其窗口中搜索 Obsidian 中的笔记。&lt;/p&gt;</description>
-      <link>https://swhl.github.io/main/blog/raycast-with-obsidian/</link>
-      <pubDate>Thu, 10 Sep 2026 02:28:17 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_updated.xml">SWHL</source>
+      <link>https://swhl.github.io/latest/main/blog/raycast-with-obsidian/</link>
+      <pubDate>Fri, 11 Dec 2026 03:07:16 +0000</pubDate>
+      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/main/blog/raycast-with-obsidian/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/blog/raycast-with-obsidian/</guid>
       
     </item>
     
     <item>
-      <title>aicommits 工具接入 Codex CLI 使用</title>
+      <title>VS Code 自用插件汇总</title>
+      
+      
+        
+      <author>SWHL</author>
+        
+      
+      
+      
+      <description>&lt;p&gt;记录日常使用到的 VSCode 插件&lt;/p&gt;</description>
+      <link>https://swhl.github.io/latest/main/blog/my-vscode-plugins/</link>
+      <pubDate>Fri, 11 Dec 2026 03:07:16 +0000</pubDate>
+      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
+      
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/blog/my-vscode-plugins/</guid>
+      
+    </item>
+    
+    <item>
+      <title>常用的 Windows 软件推荐</title>
+      
+      
+        
+      <author>SWHL</author>
+        
+      
+      
+      
+      <description>&lt;p&gt;推荐自己在 Windows 上常用的小软件&lt;/p&gt;</description>
+      <link>https://swhl.github.io/latest/main/blog/best-windows-apps/</link>
+      <pubDate>Fri, 11 Dec 2026 03:07:16 +0000</pubDate>
+      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
+      
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/blog/best-windows-apps/</guid>
+      
+    </item>
+    
+    <item>
+      <title>VSCode 中如何使用 Astral 的 ty 类型检查器</title>
       
       
         
@@ -384,16 +289,16 @@
       
       
       <description></description>
-      <link>https://swhl.github.io/main/blog/aicommits-codex-cli/</link>
-      <pubDate>Fri, 04 Sep 2026 02:34:45 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_updated.xml">SWHL</source>
+      <link>https://swhl.github.io/latest/main/blog/vscode-use-astral-ty-type-checker/</link>
+      <pubDate>Sat, 05 Dec 2026 11:42:21 +0000</pubDate>
+      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/main/blog/aicommits-codex-cli/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/blog/vscode-use-astral-ty-type-checker/</guid>
       
     </item>
     
     <item>
-      <title>20260827-20260904 周刊</title>
+      <title>20261127-20261204 周刊</title>
       
       
         
@@ -403,11 +308,106 @@
       
       
       <description></description>
-      <link>https://swhl.github.io/main/weekly/20260827-20260904-weekly/</link>
-      <pubDate>Thu, 03 Sep 2026 14:59:18 +0000</pubDate>
-      <source url="https://swhl.github.io/main/feed_rss_updated.xml">SWHL</source>
+      <link>https://swhl.github.io/latest/main/weekly/20261127-20261204-weekly/</link>
+      <pubDate>Fri, 04 Dec 2026 07:53:34 +0000</pubDate>
+      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/main/weekly/20260827-20260904-weekly/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/weekly/20261127-20261204-weekly/</guid>
+      
+    </item>
+    
+    <item>
+      <title>20261120-20261127 周刊</title>
+      
+      
+        
+      <author>SWHL</author>
+        
+      
+      
+      
+      <description></description>
+      <link>https://swhl.github.io/latest/main/weekly/20261120-20261127-weekly/</link>
+      <pubDate>Fri, 27 Nov 2026 15:00:27 +0000</pubDate>
+      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
+      
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/weekly/20261120-20261127-weekly/</guid>
+      
+    </item>
+    
+    <item>
+      <title>20261115-20261122 周刊</title>
+      
+      
+        
+      <author>SWHL</author>
+        
+      
+      
+      
+      <description></description>
+      <link>https://swhl.github.io/latest/main/weekly/20261115-20261122-weekly/</link>
+      <pubDate>Sun, 22 Nov 2026 00:00:02 +0000</pubDate>
+      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
+      
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/weekly/20261115-20261122-weekly/</guid>
+      
+    </item>
+    
+    <item>
+      <title>20261107-20261114 周刊</title>
+      
+      
+        
+      <author>SWHL</author>
+        
+      
+      
+      
+      <description></description>
+      <link>https://swhl.github.io/latest/main/weekly/20261107-20261114-weekly/</link>
+      <pubDate>Sat, 14 Nov 2026 00:15:46 +0000</pubDate>
+      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
+      
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/weekly/20261107-20261114-weekly/</guid>
+      
+    </item>
+    
+    <item>
+      <title>20261031-20261107 周刊</title>
+      
+      
+        
+      <author>SWHL</author>
+        
+      
+      
+      
+      <description></description>
+      <link>https://swhl.github.io/latest/main/weekly/20261031-20261107-weekly/</link>
+      <pubDate>Sat, 07 Nov 2026 07:39:44 +0000</pubDate>
+      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
+      
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/weekly/20261031-20261107-weekly/</guid>
+      
+    </item>
+    
+    <item>
+      <title>20261023-20261030 周刊</title>
+      
+      
+        
+      <author>SWHL</author>
+        
+      
+      
+      
+      <description></description>
+      <link>https://swhl.github.io/latest/main/weekly/20261023-20261030-weekly/</link>
+      <pubDate>Sun, 01 Nov 2026 09:45:18 +0000</pubDate>
+      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
+      
+      <guid isPermaLink="true">https://swhl.github.io/latest/main/weekly/20261023-20261030-weekly/</guid>
       
     </item>
     

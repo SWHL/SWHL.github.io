@@ -1,14 +1,14 @@
 ---
 title: "如何在 mkdocs-material 中设置图像圆角显示？"
-canonical_url: "https://swhl.github.io/main/blog/mkdocs-material-image-rounded-corners/"
-markdown_url: "https://swhl.github.io/main/blog/mkdocs-material-image-rounded-corners.md"
+canonical_url: "https://swhl.github.io/latest/main/blog/mkdocs-material-image-rounded-corners/"
+markdown_url: "https://swhl.github.io/latest/main/blog/mkdocs-material-image-rounded-corners.md"
 description: "之前参考：网页圆角化设计 教程来设置的网站图像圆角化显示。"
 ---
 
 # 如何在 mkdocs-material 中设置图像圆角显示？
 
-> Canonical URL: https://swhl.github.io/main/blog/mkdocs-material-image-rounded-corners/
-> Markdown URL: https://swhl.github.io/main/blog/mkdocs-material-image-rounded-corners.md
+> Canonical URL: https://swhl.github.io/latest/main/blog/mkdocs-material-image-rounded-corners/
+> Markdown URL: https://swhl.github.io/latest/main/blog/mkdocs-material-image-rounded-corners.md
 
 <!-- more -->
 
