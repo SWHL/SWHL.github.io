@@ -1,8 +1,9 @@
 :root {
   --admonition-border-left-width: 0.2rem;
   --base-border-radius: 1rem;
+  --card-hover-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.12);
   --md-text-font: "LXGW WenKai Screen";
-  --md-code-font: "consolas, 'Courier New', monospace";
+  --md-code-font: consolas, "Courier New", monospace;
 }
 
 
@@ -68,7 +69,17 @@
 }
 
 .banner {
-  font-family: var(--font-family);
+  font-family: var(--md-text-font-family);
+}
+
+.post-expiry {
+  margin: 1rem 0;
+  padding: 0.6rem 0.9rem;
+  border-left: 0.2rem solid var(--md-accent-fg-color);
+  border-radius: 0.2rem;
+  background: var(--md-accent-bg-color);
+  color: var(--md-default-fg-color--light);
+  font-size: 0.8rem;
 }
 
 

@@ -1,6 +1,7 @@
 ---
 title: GitPaste：vs-picgo 的轻量平替
-date: 2026-07-28
+date:
+  created: 2026-07-28
 authors:
   - SWHL
 slug: gitpaste-light-alternative-to-vs-picgo

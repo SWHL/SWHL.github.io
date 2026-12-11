@@ -3,8 +3,14 @@ on:
   push:
     branches:
       - main
+
+concurrency:
+  group: docs-deploy-${{ github.ref }}
+  cancel-in-progress: true
+
 permissions:
   contents: write
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
@@ -20,7 +26,8 @@ jobs:
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
       - uses: actions/setup-python@v5
         with:
-          python-version: 3.x
+          python-version: '3.13'
+          cache: pip
       - run: echo "cache_id=$(date --utc '+%V')" >> $GITHUB_ENV
       - uses: actions/cache@v4
         with:
@@ -29,13 +36,20 @@ jobs:
           restore-keys: |
             mkdocs-material-
       - run: pip install -r requirements.txt
-      - run: |
+      - name: Build and deploy
+        run: |
           git fetch origin gh-pages --depth=1 || true
-          mkdocs build
-          ls -la site/
+          mkdocs build --strict
           mike deploy --push --update-aliases main latest
           mike set-default --push latest
+      - name: Deploy root 404, robots and sitemap
+        run: |
           git fetch origin gh-pages --depth=1
           rm -rf /tmp/swhl-gh-pages
           git worktree add --detach /tmp/swhl-gh-pages origin/gh-pages
-          git -C /tmp/swhl-gh-pages push origin HEAD:gh-pages
+          cp site/404.html site/robots.txt site/sitemap.xml /tmp/swhl-gh-pages/
+          git -C /tmp/swhl-gh-pages add 404.html robots.txt sitemap.xml
+          if ! git -C /tmp/swhl-gh-pages diff --cached --quiet; then
+            git -C /tmp/swhl-gh-pages commit -m "chore: sync root 404, robots and sitemap"
+            git -C /tmp/swhl-gh-pages push origin HEAD:gh-pages
+          fi

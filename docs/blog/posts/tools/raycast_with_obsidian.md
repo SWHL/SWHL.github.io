@@ -12,7 +12,7 @@ tags:
   - Raycast
   - Obsidian
 links:
-  - 从 Alfred 转到 Raycast: blog/posts/alfred_to_raycast.md
+  - 从 Alfred 转到 Raycast: blog/posts/tools/alfred_to_raycast.md
 ---
 
 记录如何配置 Raycast 来快速其窗口中搜索 Obsidian 中的笔记。

@@ -1,6 +1,7 @@
 ---
 title: VS Code 自用插件汇总
-date: 2026-03-17
+date:
+  created: 2026-03-17
 authors:
   - SWHL
 slug: my-vscode-plugins

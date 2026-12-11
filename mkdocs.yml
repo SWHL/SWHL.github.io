@@ -1,8 +1,10 @@
 site_name: SWHL
-site_url: https://swhl.github.io/
+site_url: https://swhl.github.io/latest/
 site_author: SWHL
 site_description:
   折腾 AI、OCR 与开源项目，记录工具、阅读和生活
+
+strict: true
 
 repo_name: SWHL/SWHL.github.io
 repo_url: https://github.com/SWHL/SWHL.github.io
@@ -17,6 +19,7 @@ theme:
   logo: https://github.com/SWHL.png
   language: zh
   custom_dir: overrides
+  font: false
   features:
     - announce.dismiss
     - content.tooltips
@@ -140,17 +143,15 @@ hooks:
   - hooks/geo.py
   - hooks/expiry.py
   - hooks/change_copyright.py
+  - hooks/image_alt.py
+  - hooks/katex.py
 
 extra_css:
   - stylesheets/extra.css
-  - https://unpkg.com/katex@0/dist/katex.min.css
-  - https://cdn.jsdelivr.net/npm/lxgw-wenkai-screen-web/style.css
+  - https://cdn.jsdelivr.net/npm/lxgw-wenkai-screen-web@1.530.0/lxgwwenkaiscreen/result.css
 
 extra_javascript:
   - javascripts/extra.js
-  - javascripts/katex.js
-  - https://unpkg.com/katex@0/dist/katex.min.js
-  - https://unpkg.com/katex@0/dist/contrib/auto-render.min.js
 
 extra:
   seo:
@@ -177,7 +178,7 @@ extra:
     - icon: fontawesome/brands/python
       link: https://pypi.org/user/SWHL/
     - icon: fontawesome/solid/rss
-      link: https://swhl.github.io/main/feed_rss_updated.xml
+      link: https://swhl.github.io/latest/feed_rss_updated.xml
   version:
     provider: mike
   expiry_days: 180
@@ -222,12 +223,6 @@ markdown_extensions:
   - pymdownx.arithmatex:
       generic: true
 
-# Explicitly confirm there is awareness of files not in nav
-not_in_nav: |
-  /tags.md
-  /ai/index.md
-
-
 nav:
   - Blog:
     - blog/index.md
@@ -258,4 +253,6 @@ nav:
     - 美食:
        - 写在前面: life/delicacy/index.md
        - 2026: life/delicacy/2026.md
-  - About: index.md
+  - About:
+    - index.md
+    - 标签: tags.md

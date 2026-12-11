@@ -102,9 +102,12 @@ def _markdown_path_from_page(page: Any) -> str:
     return f"{url}.md"
 
 
-def _markdown_url_from_page(page: Any) -> str:
+def _markdown_url_from_page(page: Any, config: Any) -> str:
     canonical_url = getattr(page, "canonical_url", "") or ""
-    if getattr(page, "is_homepage", False):
+    is_homepage = getattr(page, "is_homepage", False) or (
+        canonical_url.rstrip("/") == str(getattr(config, "site_url", "")).rstrip("/")
+    )
+    if is_homepage:
         return f"{canonical_url.rstrip('/')}/index.md"
     if canonical_url.endswith("/"):
         return f"{canonical_url[:-1]}.md"
@@ -130,10 +133,25 @@ def _page_title(page: Any, config: Any) -> str:
     return _clean_text(meta.get("title") or getattr(page, "title", "") or config.site_name)
 
 
-def _seo_image(config: Any, meta: dict[str, Any]) -> str | None:
+def _first_image_from_markdown(path: str | None) -> str | None:
+    if not path:
+        return None
+    source = Path(path)
+    if not source.exists():
+        return None
+    body = _strip_front_matter(source.read_text(encoding="utf-8"))
+    for match in re.finditer(r"!\[[^\]]*\]\(\s*(https?://[^\s)]+)", body):
+        return match.group(1)
+    return None
+
+
+def _seo_image(config: Any, meta: dict[str, Any], src_path: str | None) -> str | None:
     image = meta.get("image") or meta.get("cover") or meta.get("og_image")
     if image:
         return str(image)
+    first_image = _first_image_from_markdown(src_path)
+    if first_image:
+        return first_image
     return ((config.extra or {}).get("seo") or {}).get("image")
 
 
@@ -161,7 +179,7 @@ def _schema_for_page(page: Any, config: Any, seo: dict[str, Any]) -> dict[str, A
         "inLanguage": "zh-CN",
         "author": author,
         "publisher": {
-            "@type": "Organization",
+            "@type": "Person",
             "name": config.site_name,
             "url": config.site_url,
         },
@@ -189,9 +207,9 @@ def on_page_context(context, page, config, nav):
     meta = getattr(page, "meta", {}) or {}
     fallback_description = _clean_text(config.site_description)
     title = _page_title(page, config)
+    src_path = getattr(getattr(page, "file", None), "abs_src_path", None)
     description = _clean_text(meta.get("description"))
     if not description:
-        src_path = getattr(getattr(page, "file", None), "abs_src_path", None)
         description = _summary_from_markdown(src_path, fallback_description)
 
     keywords = []
@@ -210,9 +228,9 @@ def on_page_context(context, page, config, nav):
         "full_title": title if getattr(page, "is_homepage", False) else f"{title} - {config.site_name}",
         "description": description,
         "canonical_url": getattr(page, "canonical_url", "") or "",
-        "markdown_url": _markdown_url_from_page(page),
+        "markdown_url": _markdown_url_from_page(page, config),
         "author": _page_author(page, config),
-        "image": _seo_image(config, meta),
+        "image": _seo_image(config, meta, src_path),
         "keywords": ", ".join(keywords),
         "published_time": published_time,
         "modified_time": modified_time or published_time,
@@ -245,7 +263,8 @@ def on_post_page(output_content, page, config, **kwargs):
         src_path,
         _clean_text(config.site_description),
     )
-    body = _strip_front_matter(source_path.read_text(encoding="utf-8")).lstrip()
+    processed = getattr(page, "markdown", "") or ""
+    body = (processed or _strip_front_matter(source_path.read_text(encoding="utf-8"))).lstrip()
     first_line, separator, remainder = body.partition("\n")
     if first_line.strip() == f"# {title}":
         body = remainder.lstrip() if separator else ""
@@ -255,14 +274,14 @@ def on_post_page(output_content, page, config, **kwargs):
             "---",
             f"title: {_yaml_scalar(title)}",
             f"canonical_url: {_yaml_scalar(getattr(page, 'canonical_url', ''))}",
-            f"markdown_url: {_yaml_scalar(_markdown_url_from_page(page))}",
+            f"markdown_url: {_yaml_scalar(_markdown_url_from_page(page, config))}",
             f"description: {_yaml_scalar(description)}",
             "---",
             "",
             f"# {title}",
             "",
             f"> Canonical URL: {getattr(page, 'canonical_url', '')}",
-            f"> Markdown URL: {_markdown_url_from_page(page)}",
+            f"> Markdown URL: {_markdown_url_from_page(page, config)}",
             "",
             body,
             "",

@@ -3,6 +3,7 @@ from __future__ import annotations
 from datetime import date, datetime
 from pathlib import Path
 from typing import Any
+from urllib.parse import urljoin
 
 import yaml
 
@@ -15,6 +16,11 @@ SECTION_LABELS = {
     "blog": "文章",
     "weekly": "周刊",
 }
+
+
+def _post_url(config, section: str, slug: str) -> str:
+    base = str(config.site_url or "").rstrip("/") + "/"
+    return urljoin(base, f"{section}/{slug}/")
 
 
 def _load_front_matter(path: Path) -> dict[str, Any]:
@@ -87,7 +93,7 @@ def on_config(config, **kwargs):
             continue
 
         latest_post = latest_post.copy()
-        latest_post["url"] = f"/latest/{section}/{latest_post['slug']}/"
+        latest_post["url"] = _post_url(config, section, latest_post["slug"])
         latest_post["label"] = SECTION_LABELS[section]
         latest_post["created_display"] = latest_post["created"].strftime("%Y-%m-%d")
         latest_post["created"] = latest_post["created"].isoformat()
@@ -95,7 +101,7 @@ def on_config(config, **kwargs):
 
     overall_latest = max(posts, key=lambda item: item["created"]).copy()
     overall_latest["label"] = SECTION_LABELS[overall_latest["section"]]
-    overall_latest["url"] = f"/latest/{overall_latest['section']}/{overall_latest['slug']}/"
+    overall_latest["url"] = _post_url(config, overall_latest["section"], overall_latest["slug"])
     overall_latest["created_display"] = overall_latest["created"].strftime("%Y-%m-%d")
     overall_latest["created"] = overall_latest["created"].isoformat()
 

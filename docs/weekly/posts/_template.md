@@ -5,6 +5,8 @@ date:
 authors:
   - SWHL
 slug: $1-$2-weekly
+# description: 一句话摘要，留空时自动取正文首段
+# image: https://example.com/cover.png
 draft: true
 ---
 

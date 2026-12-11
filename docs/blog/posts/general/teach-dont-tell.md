@@ -1,6 +1,7 @@
 ---
 title: 教，而非告知
-date: 2026-03-17
+date:
+  created: 2026-03-17
 authors:
   - SWHL
 slug: teach-dont-tell

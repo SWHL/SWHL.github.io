@@ -1,6 +1,7 @@
 ---
 title: 关于开源
-date: 2026-03-04
+date:
+  created: 2026-03-04
 authors:
   - SWHL
 slug: about-open-source

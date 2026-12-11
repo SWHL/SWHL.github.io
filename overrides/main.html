@@ -17,6 +17,11 @@ You're not viewing the latest version.
 </a>
 {% endblock %}
 
+{% block content %}
+{% include "partials/expiry.html" %}
+{{ super() }}
+{% endblock %}
+
 {% block extrahead %}
 {% include "partials/seo.html" %}
 <meta name="msvalidate.01" content="1794CFABF8AC58786D5B6A57B8A8AF41">
@@ -30,4 +35,16 @@ You're not viewing the latest version.
         s.parentNode.insertBefore(hm, s);
     })();
 </script>
+{% if has_math %}
+<link rel="stylesheet" href="https://unpkg.com/katex@0.19.1/dist/katex.min.css">
+{% endif %}
+{% endblock %}
+
+{% block scripts %}
+{{ super() }}
+{% if has_math %}
+<script defer src="https://unpkg.com/katex@0.19.1/dist/katex.min.js"></script>
+<script defer src="https://unpkg.com/katex@0.19.1/dist/contrib/auto-render.min.js"></script>
+<script defer src="{{ 'javascripts/katex.js' | url }}"></script>
+{% endif %}
 {% endblock %}

@@ -1,0 +1,5 @@
+{% if page.is_expired %}
+<div class="post-expiry" role="status">
+  本文最后更新于 {{ page.last_updated }}，时间较久，内容可能已经过时。
+</div>
+{% endif %}

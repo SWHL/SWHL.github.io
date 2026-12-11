@@ -1,6 +1,7 @@
 ---
 title: 我开发的第一个 VSCode 插件
-date: 2026-03-03
+date:
+  created: 2026-03-03
 authors:
   - SWHL
 slug: my-first-vscode-extension

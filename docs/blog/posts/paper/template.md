@@ -5,6 +5,8 @@ date:
 authors:
   - SWHL
 slug: monkeyocrv2
+# description: 一句话摘要，留空时自动取正文首段
+# image: https://example.com/cover.png
 categories:
   - 论文阅读
 draft: true
