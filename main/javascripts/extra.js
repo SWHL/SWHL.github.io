@@ -44,6 +44,136 @@ function showShareToast(message) {
   }, 3000);
 }
 
+const REPO_STARS_CACHE_KEY = "swhl:repo-stars:v1";
+const REPO_STARS_TTL = 30 * 60 * 1000;
+const repoStarsInflight = new Map();
+
+function readRepoStarsCache() {
+  try {
+    const raw = localStorage.getItem(REPO_STARS_CACHE_KEY);
+    const parsed = raw ? JSON.parse(raw) : {};
+    return parsed && typeof parsed === "object" ? parsed : {};
+  } catch {
+    return {};
+  }
+}
+
+function writeRepoStarsCache(cache) {
+  try {
+    localStorage.setItem(REPO_STARS_CACHE_KEY, JSON.stringify(cache));
+  } catch {
+    // Storage may be disabled; live fetch still works.
+  }
+}
+
+function formatRepoStars(count) {
+  if (count >= 1000) {
+    const digits = count >= 10000 ? 0 : 1;
+    return `${(count / 1000).toFixed(digits)}k`;
+  }
+  return String(count);
+}
+
+function renderRepoStars(node, repo, label) {
+  node.textContent = `★ ${label}`;
+  node.title = `${repo} · GitHub Stars: ${label}`;
+}
+
+async function fetchRepoStars(repo, cache) {
+  const cached = cache[repo];
+  if (cached && Date.now() - cached.ts < REPO_STARS_TTL) {
+    return cached.label;
+  }
+
+  if (repoStarsInflight.has(repo)) {
+    return repoStarsInflight.get(repo);
+  }
+
+  const task = (async () => {
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 8000);
+    try {
+      // Shields fetches from its own IP, avoiding GitHub API rate limits.
+      const badge = await fetch(
+        `https://img.shields.io/github/stars/${repo}.json`,
+        { signal: controller.signal },
+      );
+      if (badge.ok) {
+        const data = await badge.json();
+        if (data.value) {
+          cache[repo] = { label: String(data.value), ts: Date.now() };
+          writeRepoStarsCache(cache);
+          return cache[repo].label;
+        }
+      }
+
+      const response = await fetch(`https://api.github.com/repos/${repo}`, {
+        headers: { Accept: "application/vnd.github+json" },
+        signal: controller.signal,
+      });
+      if (!response.ok) {
+        throw new Error(`GitHub API ${response.status}`);
+      }
+      const data = await response.json();
+      if (typeof data.stargazers_count !== "number") {
+        throw new Error("Missing stargazers_count");
+      }
+      cache[repo] = {
+        label: formatRepoStars(data.stargazers_count),
+        ts: Date.now(),
+      };
+      writeRepoStarsCache(cache);
+      return cache[repo].label;
+    } finally {
+      clearTimeout(timeout);
+      repoStarsInflight.delete(repo);
+    }
+  })();
+
+  repoStarsInflight.set(repo, task);
+  return task;
+}
+
+function setupRepoStars() {
+  const nodes = document.querySelectorAll("[data-repo-stars]");
+  if (!nodes.length) {
+    return;
+  }
+
+  const cache = readRepoStarsCache();
+
+  nodes.forEach((node) => {
+    const repo = node.dataset.repoStars;
+    if (!repo) {
+      return;
+    }
+    const cached = cache[repo];
+    if (cached && Date.now() - cached.ts < REPO_STARS_TTL) {
+      renderRepoStars(node, repo, cached.label);
+    } else {
+      node.textContent = "★ …";
+    }
+  });
+
+  Promise.allSettled(
+    Array.from(nodes).map(async (node) => {
+      const repo = node.dataset.repoStars;
+      if (!repo) {
+        return;
+      }
+      try {
+        const count = await fetchRepoStars(repo, cache);
+        renderRepoStars(node, repo, count);
+      } catch {
+        if (!cache[repo]) {
+          node.textContent = "★ —";
+          node.title = "Star 数获取失败";
+        }
+      }
+    }),
+  );
+}
+
 function setupPostShare() {
   const container = document.querySelector(".post-share");
   if (!container) {
@@ -86,4 +216,5 @@ function setupPostShare() {
 // 即时导航兼容
 document$.subscribe(function () {
   setupPostShare();
+  setupRepoStars();
 });
