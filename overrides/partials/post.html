@@ -47,9 +47,20 @@
     </div>
   </header>
   <div class="md-post__content md-typeset">
-    {% if post.meta.image %}
+    {# 封面优先级：front matter image > 正文第一张外链图 #}
+    {% set cover = post.meta.image if post.meta.image else none %}
+    {% if not cover and post.markdown %}
+      {% set chunks = post.markdown.split('![') %}
+      {% if chunks | length > 1 %}
+        {% set tail = chunks[1].split('](') %}
+        {% if tail | length > 1 %}
+          {% set cover = tail[1].split(')')[0].strip() %}
+        {% endif %}
+      {% endif %}
+    {% endif %}
+    {% if cover and (cover.startswith('http://') or cover.startswith('https://')) %}
       <div class="md-post__thumbnail">
-        <img src="{{ post.meta.image | url }}" alt="{{ post.title }} 封面">
+        <img src="{{ cover | url }}" alt="{{ post.title }} 封面">
       </div>
     {% endif %}
     {{ post.content }}

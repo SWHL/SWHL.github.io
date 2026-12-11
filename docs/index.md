@@ -43,7 +43,7 @@ I like open source and AI technology because I think open source and AI will bri
 
     多语言 OCR 工具包，覆盖 ONNX Runtime、OpenVINO、MNN、PaddlePaddle 等推理后端。
 
-    [GitHub](https://github.com/RapidAI/RapidOCR)
+    [GitHub](https://github.com/RapidAI/RapidOCR) · <span class="repo-stars" data-repo-stars="RapidAI/RapidOCR" title="GitHub Stars">★ …</span>
 
 -   :material-file-document-outline: **RapidDoc**
 
@@ -51,7 +51,7 @@ I like open source and AI technology because I think open source and AI will bri
 
     一站式高性能 PDF 提取工具，支持输出 Markdown / JSON。
 
-    [GitHub](https://github.com/RapidAI/RapidDoc)
+    [GitHub](https://github.com/RapidAI/RapidDoc) · <span class="repo-stars" data-repo-stars="RapidAI/RapidDoc" title="GitHub Stars">★ …</span>
 
 -   :material-file-search: **RapidOCRPDF**
 
@@ -59,7 +59,7 @@ I like open source and AI technology because I think open source and AI will bri
 
     基于 RapidOCR 实现的 PDF 文本内容提取工具。
 
-    [GitHub](https://github.com/RapidAI/RapidOCRPDF)
+    [GitHub](https://github.com/RapidAI/RapidOCRPDF) · <span class="repo-stars" data-repo-stars="RapidAI/RapidOCRPDF" title="GitHub Stars">★ …</span>
 
 -   :material-launch: **RapidVideOCRDesktop**
 
@@ -67,7 +67,7 @@ I like open source and AI technology because I think open source and AI will bri
 
     PyQt 开发的视频硬字幕提取桌面客户端，一键生成 SRT 字幕。
 
-    [GitHub](https://github.com/SWHL/RapidVideOCRDesktop)
+    [GitHub](https://github.com/SWHL/RapidVideOCRDesktop) · <span class="repo-stars" data-repo-stars="SWHL/RapidVideOCRDesktop" title="GitHub Stars">★ …</span>
 
 -   :material-puzzle: **obsidian-code-fence-completer**
 
@@ -75,7 +75,7 @@ I like open source and AI technology because I think open source and AI will bri
 
     Obsidian 插件，提供代码围栏语言建议、自动补全与模糊搜索。
 
-    [GitHub](https://github.com/SWHL/obsidian-code-fence-completer)
+    [GitHub](https://github.com/SWHL/obsidian-code-fence-completer) · <span class="repo-stars" data-repo-stars="SWHL/obsidian-code-fence-completer" title="GitHub Stars">★ …</span>
 
 -   :material-code-braces: **GitPaste**
 
@@ -83,7 +83,7 @@ I like open source and AI technology because I think open source and AI will bri
 
     VSCode 插件，上传图片到 GitHub 并插入公开链接。
 
-    [GitHub](https://github.com/SWHL/GitPaste)
+    [GitHub](https://github.com/SWHL/GitPaste) · <span class="repo-stars" data-repo-stars="SWHL/GitPaste" title="GitHub Stars">★ …</span>
 
 </div>
 
