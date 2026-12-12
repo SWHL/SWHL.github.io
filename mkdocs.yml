@@ -88,6 +88,7 @@ plugins:
   - mike:
       canonical_version: latest
   - rss:
+        abstract_chars_count: -1
         feed_description: "折腾 AI、OCR 与开源项目，记录工具、阅读和生活"
         image: https://github.com/SWHL.png
         match_path: "(blog|weekly)/posts/.*"
