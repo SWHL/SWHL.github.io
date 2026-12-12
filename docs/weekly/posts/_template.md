@@ -12,13 +12,13 @@ draft: true
 
 <!-- more -->
 
-欢迎投稿：https://github.com/SWHL/SWHL.github.io/issues
-
 ## 封面图
 
 <figure markdown="span">
   <figcaption></figcaption>
 </figure>
+
+欢迎投稿：https://github.com/SWHL/SWHL.github.io/issues
 
 ## 本周动态
 
