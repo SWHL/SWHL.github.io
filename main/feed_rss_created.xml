@@ -13,8 +13,8 @@
     <language>zh</language>
 
     
-    <pubDate>Sat, 12 Dec 2026 05:01:11 -0000</pubDate>
-    <lastBuildDate>Sat, 12 Dec 2026 05:01:11 -0000</lastBuildDate>
+    <pubDate>Sat, 12 Dec 2026 05:08:44 -0000</pubDate>
+    <lastBuildDate>Sat, 12 Dec 2026 05:08:44 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -41,7 +41,86 @@
       
       
       
-      <description></description>
+      <description>&lt;!-- more --&gt;
+
+&lt;p&gt;欢迎投稿：&lt;a href=&#34;https://github.com/SWHL/SWHL.github.io/issues&#34;&gt;https://github.com/SWHL/SWHL.github.io/issues&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id=&#34;_1&#34;&gt;封面图&lt;a class=&#34;headerlink&#34; href=&#34;#_1&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;figure&gt;
+  &lt;img alt=&#34;电影《焦点》&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/fc/c6/fcc6a1665a0458164dc495aabd9b5a8b4d12cf7d053c5782f40882fde0bed80a.jpg&#34; /&gt;
+&lt;br /&gt;
+&lt;figcaption&gt;电影《焦点》&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id=&#34;_2&#34;&gt;本周动态&lt;a class=&#34;headerlink&#34; href=&#34;#_2&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;发布 rapidocr v3.10.1，修复诸多问题，详情参见：&lt;a href=&#34;https://rapidai.github.io/RapidOCRDocs/main/changelog/v3.10.1/&#34;&gt;changelog&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;_3&#34;&gt;摘录&lt;a class=&#34;headerlink&#34; href=&#34;#_3&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;h3 id=&#34;_4&#34;&gt;一些话语&lt;a class=&#34;headerlink&#34; href=&#34;#_4&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;能用脚本就别用 Agent。Agent 存在贵，不稳定，适合做步骤不能写死的工作。其他的优先使用脚本。固定输入、固定输出。&lt;/li&gt;
+&lt;li&gt;AI 取代人力存在杰文斯悖论。杰文斯悖论是经济学里的一个概念，指效率提升，不一定带来某资源使用减少，反而可能因为使用成本下降、需求扩大，导致总使用量上升。将这个理论迁移到 AI 时代的职场即为当 AI 技术进步使员工效率提高，企业不会容许员工休息，反而会要求其在单位时间内完成更多任务。&lt;/li&gt;
+&lt;li&gt;热力学第二定律中有一个概念“熵增”，它描述了一个孤立系统自发走向混乱与无序的自然过程。映射到商业世界，当行业陷入一种被焦虑驱动、盲目追逐热点的竞争状态时，便会在战略路线选择和产品体验层面产生类似的“熵增”效应：&lt;strong&gt;巨头们不断投入象征着能量的巨额资本与资源，但并未构建出坚固的护城河或持久的用户价值，反而加剧了行业的整体内耗与战略迷茫。&lt;/strong&gt; 体感的“热闹”，实际上是系统正在变得更为无序。现在来看，的确如此。巨头们生怕错失任何一个机遇。宁可错押，也不愿错过。&lt;/li&gt;
+&lt;li&gt;很久之前看到过张一鸣在计划做一个整合地图、餐饮和评价于一体的 APP。此刻豆包正在逐步实现这个功能。每次我们去一个陌生的地方旅行，我们需要查火车站、住宿、餐饮和景点的位置分布。最好的情景是：给我一个这个地方的地图，在上面标出关键位置，景点在哪里，住宿在哪里，可以选择吃饭的地方等，一目了然。&lt;/li&gt;
+&lt;li&gt;黄仁勋认为，知识传递得靠每天、每小时、每次会议的持续灌注。这样，等他真走了，这些东西已经长在 4.3 万名英伟达员工的脑子里了。换句话说，接班计划的本质是“找一个人替你”，而黄仁勋的方案是“让更多人都长出你的一部分”。之前看到过一句话：不想培养下属的领导，不是好的领导。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3 id=&#34;_5&#34;&gt;&lt;a href=&#34;https://news.pku.edu.cn/xwzh/129-299926.htm&#34;&gt;空心病&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#_5&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;北京大学徐凯文老师简要介绍了“空心病”的概念。他认为“空心病”是一种价值观缺失所致的精神障碍，患者除表现出兴趣减退、快感缺乏等抑郁症状之外，还具有强烈的孤独感和无意义感，以及自我缺失、被评价恐惧等问题。&lt;/p&gt;
+&lt;p&gt;上面是来自北大官网的描述。&lt;/p&gt;
+&lt;p&gt;下面是一些公众号推文写的：一件事叫“空心病”。这个词是北京大学心理学教授徐凯文提出来的，描述的是一种真实存在的心理状态：有些年轻人完全感受不到人生的意义，没有任何事情能让他们提起兴趣，对未来没有期待，对当下没有感知，就像一个空了的容器。&lt;/p&gt;
+&lt;p&gt;我们对比两者不难发现，对于“空心病”的说法不完全一样，推文做了适用自己观点的改造，有些偏了。&lt;/p&gt;
+&lt;h3 id=&#34;ai-ai&#34;&gt;&lt;a href=&#34;https://www.jiemian.com/article/14158082.html&#34;&gt;芒果、番茄、拼多多押注，“AI 互动剧”是 AI 漫剧“新风口”？&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#ai-ai&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;AI 互动剧，AI 剧的成本优势让互动剧创作更快更好。还可以大胆试想一下，剧情根据观众投票选择决定，后续剧集以天为单位快速创作上架。”&lt;/p&gt;
+&lt;p&gt;《黑镜：潘达斯奈基》（&lt;em&gt;Bandersnatch&lt;/em&gt;），2018 年 12 月 28 日在 Netflix 上线，一般被算作黑镜的互动特别篇，不是常规季里普通单集。&lt;/p&gt;
+&lt;p&gt;它的形式刚好和你说的互动剧对应：观影时会弹出二选一选项，观众要在时限内做决定，不同选择走向不同分支，一共有大量片段拼接、多条路线、多个结局；故事本身还很 meta——主角就在做一本 “由读者选择走向” 的冒险小说改编游戏，刚好呼应互动叙事这个主题。&lt;/p&gt;
+&lt;h3 id=&#34;_6&#34;&gt;&lt;a href=&#34;https://www.huxiu.com/article/4845391.html&#34;&gt;黄仁勋：不要接班人，希望在工作中突然离世&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#_6&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;然后他说了一句很重的话：“智能是一种商品。”今天所有人都在焦虑：如果 AI 比我更聪明，我还有什么价值？&lt;/p&gt;
+&lt;p&gt;但黄仁勋的回答是，真正决定一个人不可替代性的，未必是聪明本身。&lt;/p&gt;
+&lt;p&gt;品格、韧性、判断力、同理心、责任感、慷慨、领导力——这些东西，不会因为智能被大规模生产，就自动失去价值。相反，当“聪明”越来越便宜，这些不容易被商品化的品质，反而会变得更稀缺。&lt;/p&gt;
+&lt;p&gt;值得思考，我们在以后的人生中的动力来自哪里？我该追求什么呢？&lt;/p&gt;
+&lt;h3 id=&#34;ai&#34;&gt;&lt;a href=&#34;https://www.piglei.com/articles/a-simple-ai-coding-guide-for-engineers/&#34;&gt;一份关于 AI 编程的简明行为指南&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#ai&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;AI 不对代码担责，也不对项目的长期可维护性负责。&lt;/p&gt;
+&lt;p&gt;这种认知随着 AI 能力的逐渐强大，会逐渐被使用者遗忘。&lt;/p&gt;
+&lt;h3 id=&#34;-&#34;&gt;&lt;a href=&#34;https://www.zhihu.com/question/9992288454/answer/2019434709520787060&#34;&gt;是有了穷人思维才变成穷人，还是变成穷人才有了穷人思维？- 墨苍离的回答 - 知乎&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#-&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;志向窗口：每个人的志向，都是被身边的参照群体塑造出来的。一个人如果从小到大接触的圈子，上限就是月五千，那么五千在他的认知地图就已经是「很成功了」。他的志向窗就这么大。&lt;/p&gt;
+&lt;p&gt;拓宽方法：主动接触超出当前圈层的信息源和人群。&lt;/p&gt;
+&lt;h3 id=&#34;deepmind&#34;&gt;&lt;a href=&#34;https://www.eeo.com.cn/2026/0325/817723.shtml&#34;&gt;DeepMind 创始人传记作者马拉比：不要让机器替你做所有事，新的工作机会在人际连接里&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#deepmind&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;面对在 AI 时代成长起来的年轻人，马拉比给出了自己的建议：不要让机器替你做所有事。&lt;/p&gt;
+&lt;p&gt;他说：“你可以用 AI 处理琐事，但一定要留一些有挑战性的事给自己做。因为，只有当你真正投入、真正付出，才能体会到那种无法被替代的、深刻的快乐。”&lt;/p&gt;
+&lt;h2 id=&#34;_7&#34;&gt;值得关注的产品 / 工具&lt;a class=&#34;headerlink&#34; href=&#34;#_7&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;h3 id=&#34;_8&#34;&gt;数字情书&lt;a class=&#34;headerlink&#34; href=&#34;#_8&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：数字情书是一条私密链接：你写好、封好、发出去。对方点开火漆，你的话就展开。四十五种信和贺卡，四十五种心情。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://digiloveletter.com/zh&#34;&gt;https://digiloveletter.com/zh&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/00/a0/00a041f1d55dc11f3d8603dabafea10058592656094fdbad2842b6b5ab6d1102.jpg&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;现在的我们，传递信息变得很快了，不再有从前车马慢的仪式感了。但是可以通过这个工具来体验一下。&lt;/p&gt;
+&lt;h3 id=&#34;qcore&#34;&gt;qcore&lt;a class=&#34;headerlink&#34; href=&#34;#qcore&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：一个快速、零第三方依赖的 Go 二维码读取库。它可以在一张图里定位并解码多个二维码，返回载荷和四角坐标。Go 库和 CLI 只使用标准库，无需 cgo, OpenCV 或模型文件。&lt;/p&gt;
+&lt;p&gt;项目地址：&lt;a href=&#34;https://github.com/firesh/qcore&#34;&gt;https://github.com/firesh/qcore&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/63/ca/63ca4ebed6c29e4473585544aa4c7fb3b6bf3a7bf65d00362185af21eafaeab4.png&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;diffslider&#34;&gt;DiffSlider&lt;a class=&#34;headerlink&#34; href=&#34;#diffslider&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：上传两张或更多图片，使用滑块进行对比，可并排显示或显示像素差异，并分享一个永久链接。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://diffslider.app/&#34;&gt;https://diffslider.app/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/ca/0f/ca0f45fcdcac960cd1ce24c53a70731bca349e1e79e1d31b2c3619817d882257.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;bg2x&#34;&gt;bg2x&lt;a class=&#34;headerlink&#34; href=&#34;#bg2x&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：一款完全在浏览器中运行的免费、注重隐私的 AI 图像超分辨率（放大）工具。&lt;/p&gt;
+&lt;p&gt;项目地址：&lt;a href=&#34;https://github.com/isixe/bg2x&#34;&gt;https://github.com/isixe/bg2x&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://bg2x.itea.dev/&#34;&gt;https://bg2x.itea.dev/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;希望这种小工具一直运行下去。&lt;/p&gt;
+&lt;h3 id=&#34;neutrino&#34;&gt;微子·中枢（neutrino）&lt;a class=&#34;headerlink&#34; href=&#34;#neutrino&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：写代码的 AI 工具、AI 助手、聊天机器人、本地大模型，点一下装到自己电脑上，一个 AI 网关管好密钥和模型，手机和笔记本随时打开。&lt;/p&gt;
+&lt;p&gt;项目地址：&lt;a href=&#34;https://github.com/iffiX/neutrino&#34;&gt;https://github.com/iffiX/neutrino&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://neutrinohub.net/&#34;&gt;https://neutrinohub.net/&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id=&#34;contriboom&#34;&gt;Contriboom&lt;a class=&#34;headerlink&#34; href=&#34;#contriboom&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：将 GitHub 贡献日历变成循环播放的 SVG 动画。&lt;/p&gt;
+&lt;p&gt;项目地址：&lt;a href=&#34;https://github.com/ststyin/Contriboom&#34;&gt;https://github.com/ststyin/Contriboom&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/cc/82/cc82e44077c8c94658070eb840fb5d745b5e23708dc99561ac9ae7208008f84d.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;_9&#34;&gt;五盘数独&lt;a class=&#34;headerlink&#34; href=&#34;#_9&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：它把五个 9×9 棋盘拼成一盘题，四个角盘各与中央棋盘共享一个 3×3 宫。交叠宫里填下一个数字，就会同时影响两块棋盘。可以选择三档难度，免费免注册，在同一个浏览器里下次还能接着玩。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://samuraisudokuhub.com/&#34;&gt;https://samuraisudokuhub.com/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2e/04/2e046cd85ef2eecb4d0bb92a9f3708a6676c01fcd5549b4b5780c9bcad629fea.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;_10&#34;&gt;打字机小夜灯&lt;a class=&#34;headerlink&#34; href=&#34;#_10&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：模拟之前原始打字机的效果。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://midnight-capsule-typewriter.zzzzzzzzz1.chatgpt.site/&#34;&gt;https://midnight-capsule-typewriter.zzzzzzzzz1.chatgpt.site/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/1a/8c/1a8c2e11e9f4eca6a9292b07df08160ba9706841eb667dad86795b374aaa0933.jpg&#34; /&gt;&lt;/p&gt;</description>
       <link>https://swhl.github.io/latest/weekly/20261204-20261211-weekly/</link>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <source url="https://swhl.github.io/latest/feed_rss_created.xml">SWHL</source>
@@ -60,7 +139,27 @@
       
       
       
-      <description></description>
+      <description>&lt;!-- more --&gt;
+
+&lt;p&gt;在 12 月 1 号 时，Astral 团队发布了博客：&lt;a href=&#34;https://astral.sh/blog/ty-1.0&#34;&gt;ty 1.0&lt;/a&gt;，标志着 ty 这个工具初步步入成熟阶段。对于我来说，1.0 版本也是可以尝鲜使用了。&lt;/p&gt;
+&lt;p&gt;很久之前，我尝试过 mypy 工具，体验不是太好。因为项目大的时候，mypy 速度太慢了。后来就一直使用 Pylance 工具了，Pylance 内置的类型检查来自 Pyright 项目，整体体验还可以。&lt;/p&gt;
+&lt;p&gt;昨天正好看到 ty 1.0 的消息，于是就调研了一下怎么在现有 VSCode 中配置使用 ty。&lt;/p&gt;
+&lt;p&gt;经过比较发现，ty 1.0 还不能完全替代 Pylance 的全部功能，毕竟 Pylance 是微软 VSCode Python 生态的官方配套扩展。&lt;/p&gt;
+&lt;p&gt;最终，我使用的方案是 Pylance + ty 结合使用，也算是作为过渡了。&lt;/p&gt;
+&lt;p&gt;配置方法：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;VSCode 中安装 ty 插件，目前 ty 插件已经集成了 ty 1.1.0 版本了。&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/ec/13/ec13642b73bb5a6e939da2d63d87e8f6af3bb515e04391c93bec1b39f0b026e5.jpg&#34; /&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;code&gt;settings.json&lt;/code&gt; 中配置：&lt;/p&gt;
+&lt;div class=&#34;language-json highlight&#34;&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;&lt;span id=&#34;__span-0-1&#34;&gt;&lt;a id=&#34;__codelineno-0-1&#34; name=&#34;__codelineno-0-1&#34; href=&#34;#__codelineno-0-1&#34;&gt;&lt;/a&gt;&lt;span class=&#34;nt&#34;&gt;&#34;python.languageServer&#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt;&lt;span class=&#34;w&#34;&gt; &lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&#34;Pylance&#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt;
+&lt;/span&gt;&lt;span id=&#34;__span-0-2&#34;&gt;&lt;a id=&#34;__codelineno-0-2&#34; name=&#34;__codelineno-0-2&#34; href=&#34;#__codelineno-0-2&#34;&gt;&lt;/a&gt;&lt;span class=&#34;nt&#34;&gt;&#34;ty.disableLanguageServices&#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt;&lt;span class=&#34;w&#34;&gt; &lt;/span&gt;&lt;span class=&#34;kc&#34;&gt;true&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt;
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;最终是 Pylance 插件 + ty 插件都安装到 VSCode 上。&lt;/p&gt;</description>
       <link>https://swhl.github.io/latest/blog/vscode-use-astral-ty-type-checker/</link>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
       <source url="https://swhl.github.io/latest/feed_rss_created.xml">SWHL</source>
@@ -81,7 +180,86 @@
       
       
       
-      <description></description>
+      <description>&lt;!-- more --&gt;
+
+&lt;p&gt;欢迎投稿：&lt;a href=&#34;https://github.com/SWHL/SWHL.github.io/issues&#34;&gt;https://github.com/SWHL/SWHL.github.io/issues&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id=&#34;_1&#34;&gt;封面图&lt;a class=&#34;headerlink&#34; href=&#34;#_1&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;figure&gt;
+  &lt;img alt=&#34;美剧《疑犯追踪 第一季》&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/dc/ac/dcac4dd7381343c0c4792a8fc79c42a2f9752a7cba250a5e9e6f4186c4419ff0.jpg&#34; /&gt;
+&lt;br /&gt;
+&lt;figcaption&gt;美剧《疑犯追踪 第一季》&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id=&#34;_2&#34;&gt;摘录&lt;a class=&#34;headerlink&#34; href=&#34;#_2&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;h3 id=&#34;ai&#34;&gt;&lt;a href=&#34;https://www.huxiu.com/article/4905443.html?f=rss&#34;&gt;腾讯“裁员”风波背后：物理 AI 正在重塑大厂的权力序列&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#ai&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;信息管控，是企业生存和发展的必要手段。&lt;/p&gt;
+&lt;p&gt;拿军队举例子，有序撤退是最为困难的一件事。在一个必败的战场上，如何让一支军队担任最危险的殿后任务，还保持高昂士气？&lt;/p&gt;
+&lt;p&gt;最优解就是做信息欺骗，让他们相信他们是去打一场轻松的胜仗，总部会承诺根本不存在的海量资源。&lt;/p&gt;
+&lt;p&gt;要想保证命令只能够沿着预设的轨迹层层传达，执行不出差错，就需要严格锁死中低层的信息权限。这套机制就是当下所有大公司都在运行的科层制信息管理机制。&lt;/p&gt;
+&lt;p&gt;不知道苹果近几年如何做的保密工作，还是有意为之。每次发布会还没开，新款机型的图就全网飞了。&lt;/p&gt;
+&lt;h3 id=&#34;ai_1&#34;&gt;&lt;a href=&#34;https://mp.weixin.qq.com/s/Cx4glqRTxpIbUv6MiAA-9w&#34;&gt;后 AI 时代最重要的问题&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#ai_1&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;《共产党宣言》说，每个人的自由发展是一切人的自由发展的条件。我想，后 AI 时代真正的自由，既包含不需为一日三餐终生辛苦劳作的自由，也包含着不必向其他人证明自己“有用”的自由。&lt;/p&gt;
+&lt;h3 id=&#34;_3&#34;&gt;书籍《天幕红尘》&lt;a class=&#34;headerlink&#34; href=&#34;#_3&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;要知道大多数人的价值观都是在舆论引导下完成的，大众不可能个个都具备独立、精透的辨别能力。&lt;/p&gt;
+&lt;h3 id=&#34;ai_2&#34;&gt;&lt;a href=&#34;https://mp.weixin.qq.com/s/VvEIoH2rjiVUcTwqE0yQzQ?scene=1&amp;amp;click_id=1432183601&#34;&gt;李开复《时代》周刊专栏：为什么大多数企业 AI 转型会失败&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#ai_2&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;向下传达时，决策又可能被层层弱化、重新解读或挪作他用，甚至遭遇“口袋否决”：员工在会上点头答应，会后却不了了之。&lt;/p&gt;
+&lt;p&gt;口袋否决一词来自美国宪法第一条第七款，是美国总统独有的一种否决形式，和常规否决不同。&lt;/p&gt;
+&lt;p&gt;国会两院通过法案后送交总统：&lt;/p&gt;
+&lt;p&gt;时限：10 天（不含周日）&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;如果国会仍在开会：总统 10 天内不签字、也不退回 → 法案自动生效&lt;/li&gt;
+&lt;li&gt;如果国会在这 10 天内休会，导致法案无法退回国会：总统只要搁置不签字，法案直接作废，这就是口袋否决&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;会上口头同意、表面顺从，实际上搁置不执行，最后事情不了了之。&lt;/p&gt;
+&lt;h3 id=&#34;ai_3&#34;&gt;&lt;a href=&#34;https://www.huxiu.com/article/4903211.html?f=rss&#34;&gt;迟到两年的苹果 AI，让用户高兴不起来&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#ai_3&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;但需要厘清的是，千问并没有接管整个 Apple Intelligence，也不是 Siri 的底层模型——在国行版上，整套体系仍以苹果自研的端侧模型为底座，部分任务由设备端模型处理；&lt;/p&gt;
+&lt;p&gt;当用户提出超出本地模型能力范围的请求，或者主动选择相关功能时，系统才会调用千问提供的云端能力。两者更接近一种端侧与云端的分工，而不是简单的模型替换。&lt;/p&gt;
+&lt;h3 id=&#34;20&#34;&gt;&lt;a href=&#34;https://www.huxiu.com/article/4902143.html?f=rss&#34;&gt;怪物电影 20 年，承载着韩国人怎样的恐惧与野心？&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#20&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;怪物之所以为“怪”，取决于它与人类之间的位置关系。它落在人类认知边界、控制能力与安全感之外，因而被命名为“怪”。在这个意义上，怪物从一开始就不只是一个本体论范畴，也是一个关系范畴——它是人类恐惧的承载体，人类社会把自己无法安放的东西投射进去，做成一具可见的形体。&lt;/p&gt;
+&lt;p&gt;怪物可以是巨兽，可以是丧尸，可以是基因改造的产物，也可以是外星来客，怪物的具体形态取决于特定文化时刻的恐惧指向何处。&lt;/p&gt;
+&lt;p&gt;这个说的很好，表达的很贴切。&lt;/p&gt;
+&lt;h3 id=&#34;ai_4&#34;&gt;&lt;a href=&#34;https://www.huxiu.com/article/4902239.html?f=rss&#34;&gt;郑州与横店之间：AI 沉浮，短剧工厂的残酷算术&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#ai_4&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;剧本来自内部编剧部门，也有合作的编剧公司。导演先通读，再交给 AI 拆成分镜脚本，随后逐条检查镜头衔接、人物动作和镜头语言。白敬谊说，AI 能拆分剧本，但故事怎样推进，仍需要导演把关，“不管是 AI 也好，还是综艺也好，导演都是核心。”&lt;/p&gt;
+&lt;p&gt;至少到目前为止，导演还是核心的存在。&lt;/p&gt;
+&lt;h2 id=&#34;_4&#34;&gt;值得关注的产品 / 工具&lt;a class=&#34;headerlink&#34; href=&#34;#_4&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;h3 id=&#34;_5&#34;&gt;格物间&lt;a class=&#34;headerlink&#34; href=&#34;#_5&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：搜一个概念，让抽象看得见。在家陪孩子边看边动手，也能直接当演示课件用——搜一个概念,打开就是做好的交互演示。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://gewujian.cn/&#34;&gt;https://gewujian.cn/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/bd/6d/bd6dba75fc29486f69a6808a14e66cf0263113f75c624e8e58a6a86350ed17cd.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;example&#34;&gt;Example 示例网站&lt;a class=&#34;headerlink&#34; href=&#34;#example&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：该域名仅用于文档示例，无需获得许可。这并非一项服务，请勿将其用于测试和监控目的。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://example.com/&#34;&gt;https://example.com/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2d/ab/2dabce4855f1d7a3d72f7d4cbb30adfc6fb2b7f2a9a733903a3064d22d9a84c0.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;_6&#34;&gt;识典古籍&lt;a class=&#34;headerlink&#34; href=&#34;#_6&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：古籍平台包括古籍整理平台、识典古籍 APP、古籍研究平台三个部分。集合阅读、整理、深度研究能力，为古籍研究者提供一站式服务。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://www.shidianguji.com&#34;&gt;https://www.shidianguji.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/10/96/109685b45f72b0357ff4ee2a6c10fb5260da5fe02f0d5f36698d5ee7677b9049.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;removemacai&#34;&gt;RemoveMacAI&lt;a class=&#34;headerlink&#34; href=&#34;#removemacai&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：关闭 Apple Intelligence 并删除其相关模型。该应用从这些基础设置开始。如果你想进一步精简，还可以关闭分析和广告、静音弹窗、禁用其他应用的后台更新器，并释放磁盘空间。你可以在更改发生前看到所有变化，且每次更改都可以撤销。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/omlahore/RemoveMacAI&#34;&gt;https://github.com/omlahore/RemoveMacAI&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/d1/cd/d1cdacf1927c032d0a1afdd5f61e9d91bfc84aaa454fe6688783361e2dcdf174.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;iptv&#34;&gt;iptv&lt;a class=&#34;headerlink&#34; href=&#34;#iptv&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：本项目免费提供最新开源的 IPTV 直播源,每 6 小时自动更新。收录国内外数千个高清直播频道源,包括央视、卫视等频道。完全免费无广告,提供 M3U/TXT 格式,支持 IPv4/IPv6 双栈访问,支持 EPG 节目单及台标,可用于所有苹果、安卓 4.0+ 系统的电视盒子、手机、和任何电脑等设备。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/vbskycn/iptv&#34;&gt;https://github.com/vbskycn/iptv&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://izbds.com/aztv/&#34;&gt;https://izbds.com/aztv/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/1f/83/1f838f50f080ac0ba975fa5d126586aea7075855dfba089803b061a07647264d.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;texmini&#34;&gt;TeXMini&lt;a class=&#34;headerlink&#34; href=&#34;#texmini&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：轻量的 macOS 原生 LaTeX 编辑器，使用 Objective-C, AppKit 和 PDFKit。左侧写作，右侧预览 PDF；支持语法高亮、大纲、文件侧栏、补全、错误行跳转和 SyncTeX 双向定位。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/codesun981/TeXMini&#34;&gt;https://github.com/codesun981/TeXMini&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/cb/81/cb81c9cb015021d350e12392eb0c94b77fd95c8cec8071b8040fa8a9b357230b.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;phonedeck&#34;&gt;PhoneDeck&lt;a class=&#34;headerlink&#34; href=&#34;#phonedeck&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：把闲置的 Android 手机变成电脑的无线麦克风和快捷键面板。&lt;/p&gt;
+&lt;p&gt;对着手机说话，文字出现在电脑上。一台手机可以连多台 Windows / Mac 电脑，左右滑动切换；也可以把麦克风共享给几台电脑，各自用自己的快捷键开始和停止。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/leolemon777/PhoneDeck&#34;&gt;https://github.com/leolemon777/PhoneDeck&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/e5/07/e50761f18bde264a349493d549d6cdad89d750a30e07786d376ad3c1a6c67c09.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;tinyplay&#34;&gt;TinyPlay&lt;a class=&#34;headerlink&#34; href=&#34;#tinyplay&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：把 Windows 小主机或 Mac mini 接上电视。手机扫码就能选片、拖进度、切字幕、调倍速——不用装手机 App，也不用再摸无线键鼠。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/YangHanqing/tinyplay&#34;&gt;https://github.com/YangHanqing/tinyplay&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://yanghanqing.github.io/tinyplay/&#34;&gt;https://yanghanqing.github.io/tinyplay/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/75/04/75046090e8e4441dcdb7bb8946978cec46ed422cfeab9204ba67eb4b6f23897c.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;10minutesmail&#34;&gt;10minutesmail&lt;a class=&#34;headerlink&#34; href=&#34;#10minutesmail&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：打开即可使用的临时邮箱，接收一次性验证邮件和下载链接。另提供用于测试自己应用邮件流程的 API，以及 Python / Node.js 示例。支持四语网页，需注意临时地址被拒和未来账号恢复的限制。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://10minutemail.im/&#34;&gt;https://10minutemail.im/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/a6/02/a602af318c8d10a1ef75034947d254efed75b07b9ffcf0e407a457cc817c1581.jpg&#34; /&gt;&lt;/p&gt;</description>
       <link>https://swhl.github.io/latest/weekly/20261127-20261204-weekly/</link>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <source url="https://swhl.github.io/latest/feed_rss_created.xml">SWHL</source>
@@ -102,7 +280,97 @@
       
       
       
-      <description></description>
+      <description>&lt;!-- more --&gt;
+
+&lt;h2 id=&#34;_1&#34;&gt;封面图&lt;a class=&#34;headerlink&#34; href=&#34;#_1&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;figure&gt;
+  &lt;img alt=&#34;电影《疾速追杀：芭蕾杀姬》&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/c6/5c/c65c3c1ed864da1529e01c8c2d4a1a58267be1e89b62a60e9049299f6126af25.jpg&#34; /&gt;
+&lt;br /&gt;
+&lt;figcaption&gt;电影《疾速追杀：芭蕾杀姬》&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id=&#34;_2&#34;&gt;本周动态&lt;a class=&#34;headerlink&#34; href=&#34;#_2&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;《疾速追杀：凯恩》已经开机了，期待后续上映。同时期待的还有《战斗天使：阿丽塔》的下一部。&lt;/li&gt;
+&lt;li&gt;买了一个新的指拨器。前一段时间，自行车后轮在 4, 5 和 6 档位之间变速有问题，去店里询问了师傅，是指拨器坏了。&lt;/li&gt;
+&lt;li&gt;入手了荆霄鹏的《通用规范汉字 行楷》，想着将自己的字再练练，思来想去，行楷比较实用一些。&lt;/li&gt;
+&lt;li&gt;11 月 25 日零时起，新始发的普速旅客列车开始使用新车次。&lt;strong&gt;原 T 字头改为 N 字头，原 K 字头和纯数字车次改为 V 字头。Z 字头继续使用，部分车次号段和读音调整。普速旅游列车保留 Y 字头，以不同数字号段区分旅游专线与旅游专列。&lt;/strong&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&#34;_3&#34;&gt;摘录&lt;a class=&#34;headerlink&#34; href=&#34;#_3&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;h3 id=&#34;_4&#34;&gt;看到且赞同的话语&lt;a class=&#34;headerlink&#34; href=&#34;#_4&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;如果不知道做什么了，就去体验新的东西。&lt;/li&gt;
+&lt;li&gt;解决问题方法：假设 → 验证 → 结论 → 调整。--《底层逻辑》&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3 id=&#34;deepseek-ai&#34;&gt;&lt;a href=&#34;https://mp.weixin.qq.com/s/w38kIQNMSe0x5PSjU6WEDQ&#34;&gt;DeepSeek 限流背后：AI 时代，正在终结互联网的免费逻辑&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#deepseek-ai&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;英国经济学家杰文斯在《煤炭问题》里指出，蒸汽机更省煤并没有减少煤的消耗：动力变便宜以后，用煤的地方更多，总消耗反而上升。&lt;/p&gt;
+&lt;p&gt;算力正在重演这件事——价格逐年下降，总消耗却在暴增。&lt;/p&gt;
+&lt;p&gt;我记得在 OpenClaw 出现之前，各个公司都在犯愁怎么让用户消耗更多 Token 呢？OpenClaw 的出现就是现在 Agent 的导火索。&lt;/p&gt;
+&lt;h3 id=&#34;claude-code-vibe-coding&#34;&gt;&lt;a href=&#34;https://www.ifanr.com/1695671?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign&#34;&gt;Claude Code 灵魂人物，开始反思 Vibe Coding 的未来了&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#claude-code-vibe-coding&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;由此出发，Thariq 提出了一个挺有意思的行业判断。&lt;/p&gt;
+&lt;p&gt;2026 年是软件工厂和软件工业化的一年，大家拼的是低成本、标准化和规模量产。&lt;/p&gt;
+&lt;p&gt;但接下来，行业会走向软件的文艺复兴，随着开发成本暴跌，微小的品质提升和个人审美重新变得值钱。&lt;/p&gt;
+&lt;h3 id=&#34;_5&#34;&gt;&lt;a href=&#34;https://daily.zhihu.com/story/9794251&#34;&gt;鸟类能尝出果实的甜味吗？&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#_5&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;人类有三种颜色感受器（红、绿、蓝），但鸟类有四种，多出来的那一种能感知紫外线。&lt;/p&gt;
+&lt;p&gt;这意味着什么？有些浆果的表面会反射紫外线。&lt;/p&gt;
+&lt;p&gt;在我们眼里平平无奇甚至其貌不扬的野果，在鸟的眼中可能闪闪发光。&lt;/p&gt;
+&lt;p&gt;同样，我们看着一只通体黑色的鸟，在另一只鸟的眼里可能是”五彩斑斓的黑”——因为它的羽毛在紫外线波段有丰富的色彩变化。&lt;/p&gt;
+&lt;h3 id=&#34;ai&#34;&gt;&lt;a href=&#34;https://greatdk.com/2144.html&#34;&gt;庄子不会喜欢 AI：效率，机心，伯乐之罪&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#ai&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;按我的粗俗理解，庄子并非没有看到效率的好处，而是看见了效率的尽头。&lt;/p&gt;
+&lt;p&gt;效率工具刚出现的时候，总是以解放人的面目出现，但每一种号称能让我们更轻松的工具，最后都让我们承担了更多任务：手机让沟通更方便，所以你最好随时能被找到；微信让办公更方便，所以你最好半夜也能回复；协作文档让修改更方便。&lt;/p&gt;
+&lt;p&gt;所以一个方案可以被改到第三十七版；AI 让创作更方便，所以你最好今天就能交三篇文章、五张图、一个 PPT，顺便再想十个标题。&lt;/p&gt;
+&lt;p&gt;这也是我观察到的，老板发现你用 AI 提效后，反而会给你更多的工作。&lt;/p&gt;
+&lt;h3 id=&#34;a-ai-ai&#34;&gt;&lt;a href=&#34;https://www.ifanr.com/1691748?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign&#34;&gt;A 社曝光了一份 AI 整顿职场魔幻实录，请甩给你那位沉迷 AI 提效的老板&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#a-ai-ai&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;当越来越多的非技术人员开始开发自己的软件，这些软件交给谁来维护，也成了一个问题。&lt;/p&gt;
+&lt;p&gt;开发软件只是项目中的很小一部分工作。&lt;/p&gt;
+&lt;p&gt;———&lt;/p&gt;
+&lt;p&gt;报告中有一家律所发现，AI 已经可以完成部分法律文书的初稿，不再需要初级律师从头撰写。&lt;/p&gt;
+&lt;p&gt;但如果初级律师从来没有亲手写过这些文书，他们以后又该怎么判断 AI 写得好不好？&lt;/p&gt;
+&lt;p&gt;为此，这家律所重新调整了工作流程，让初级律师和资深律师一起审阅、修改 AI 生成的初稿，在实际工作中积累专业经验。&lt;/p&gt;
+&lt;p&gt;这个倒是很值得借鉴。&lt;/p&gt;
+&lt;h3 id=&#34;ai-agi&#34;&gt;&lt;a href=&#34;https://www.ifanr.com/1691186?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=&#34;&gt;「试用期」已到，苹果开始给 AI 收费了 | AG&amp;amp;I&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#ai-agi&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;消费行为研究中有一个说法是 Taxi-meter Effect（计价器效应）——当用户需要为每一次使用单独算账时，就更容易感知到单次消费带来的成本，从而抑制使用意愿、拉低体验。&lt;/p&gt;
+&lt;p&gt;展示具体的 Token 消耗，会让人忍不住紧盯每一次操作的计算成本；而换成积分或额度池，用户的注意力就会转移到「我还剩多少可用资源」上，无形中改变了人们感知 AI 成本的方式。&lt;/p&gt;
+&lt;p&gt;从这个角度看，把底层算力包装成积分或额度池，反倒弱化了用户在日常零散使用时的心理摩擦——这种适度的模糊，对于手机 AI 来说或许正是一个正确的解法。&lt;/p&gt;
+&lt;h3 id=&#34;ai_1&#34;&gt;&lt;a href=&#34;https://www.ifanr.com/1691355?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign&#34;&gt;实测小豆：主动办事的背后，AI 正在走向每一个人&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#ai_1&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;心理学中有一个概念叫作 &lt;strong&gt;前瞻记忆（Prospective Memory）&lt;/strong&gt;，指的是人们记住未来某个时间或某种条件下需要完成的事情。&lt;/p&gt;
+&lt;p&gt;生活中那些悬而未决、又不能彻底忘掉的事务，会一直占着大脑的内存。&lt;/p&gt;
+&lt;p&gt;个人智能体相当于给前瞻记忆配了一个外挂，让用户可以暂时把这些事搁置一旁。&lt;/p&gt;
+&lt;p&gt;一个会过日子的 AI，除了能帮人省钱、省时间，还应该帮人少操一点心。&lt;/p&gt;
+&lt;h2 id=&#34;_6&#34;&gt;值得关注的产品 / 工具&lt;a class=&#34;headerlink&#34; href=&#34;#_6&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;h3 id=&#34;_7&#34;&gt;澜姿&lt;a class=&#34;headerlink&#34; href=&#34;#_7&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：根据姿势参考生成对应的图&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/wzc520pyfm/gen-ai-pose-image&#34;&gt;https://github.com/wzc520pyfm/gen-ai-pose-image&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://gen-ai-pose-image.vercel.app/&#34;&gt;https://gen-ai-pose-image.vercel.app/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/81/dc/81dcf687f82238c477dfa3f5e9016d60b4e512ada4aaa177add2eb5d4fff790d.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;_8&#34;&gt;书法库&lt;a class=&#34;headerlink&#34; href=&#34;#_8&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：一个免费无广告的中国书法高清在线资源库，14,000 余件名作碑帖全部支持放大到原拓笔毫细节。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://cnshufa.com/&#34;&gt;https://cnshufa.com/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/be/46/be4657cadfae5c0bf3276877e82d331aaf7d1c65712ef7bb4408dd4596020f8e.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;_9&#34;&gt;三明治模拟器&lt;a class=&#34;headerlink&#34; href=&#34;#_9&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：三明治模拟器，这个最大亮点是带物理模拟：食材有真实尺寸、重力、软体贴附效果，放太靠边会滑落、堆叠会变形，黄瓜搭太出去会翻倒。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://stulle.app/alle&#34;&gt;https://stulle.app/alle&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/c3/4e/c34efb39bd290d7e563add1f761b65c9a765c609d9af04f816d76d5dffe22fb0.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;overgrown&#34;&gt;Overgrown&lt;a class=&#34;headerlink&#34; href=&#34;#overgrown&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：一个 Chrome 扩展程序，让你的未读标签页在你离开后越久，植物就越能侵入。要恢复页面，你必须用鼠标划开这些植物，就像试图打开一扇长满杂草的大门一样。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/charliegerard/Overgrown&#34;&gt;https://github.com/charliegerard/Overgrown&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/41/c0/41c060ca13e4fb655932f1aa930c773d572a860725ce8d01097bb5ba14bcb5a5.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;pengpt&#34;&gt;PenGPT&lt;a class=&#34;headerlink&#34; href=&#34;#pengpt&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：一个能够根据文本生成文字与草图的小型 Transformer 模型。这项工作里，80% 的功夫在数据，15% 在速度优化，剩下 5% 才是模型结构设计：这是我第一个践行 &lt;strong&gt;苦涩教训（Bitter Lesson）&lt;/strong&gt; 的项目。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://greydanus.github.io/2026/11/12/pengpt/&#34;&gt;https://greydanus.github.io/2026/11/12/pengpt/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/fe/9b/fe9bd169af97c820098d27f35e4e3b313e95b05d2aef70bfb0f34bc94ac455f0.jpg&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;苦涩的教训（英语：The bitter lesson）是人工智能领域研究者的经验，它指出：长远来看，能有效利用算力的通用算法往往优于利用人类特定领域知识的专用算法，因为前者更善于利用计算成本随时间下降的优势。该原理由理查德·萨顿在 2019 年首次提出并命名，现已被学界广泛接受。&lt;/p&gt;
+&lt;p&gt;之前的我曾经企图在现有算法中加入一些人类认为有用的先验知识，让算法表现更好。从苦涩的教训来看，组织好质量更高的数据最为关键了。&lt;/p&gt;
+&lt;h3 id=&#34;_10&#34;&gt;江山时序&lt;a class=&#34;headerlink&#34; href=&#34;#_10&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：一幅可以拖动时间、点城读史、追随古人足迹的中国历史交互舆图（公元前 403 年三家分晋 — 今）。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/DeanChensj/jiangshan-map&#34;&gt;https://github.com/DeanChensj/jiangshan-map&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://deanchen.me/jiangshan-map/&#34;&gt;https://deanchen.me/jiangshan-map/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/df/e3/dfe3396896ea1e212c96f67186538e98e30e053415652636339ea74088d6c264.jpg&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;终于知道自己家乡在中国历史中都经历过哪些朝代了。&lt;/p&gt;
+&lt;h3 id=&#34;vmark&#34;&gt;Vmark&lt;a class=&#34;headerlink&#34; href=&#34;#vmark&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：Vmark（维记）首先是一座纯粹的本地优先 Markdown 笔记与文档编辑器——打开任意文件夹即刻写作，即时渲染、大纲检索、流程图与数学公式一气呵成；需要分享时，内置防盗链图片管线与平台级排版编译，一键推入草稿箱，告别复制粘贴。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/leileigwl/vmark&#34;&gt;https://github.com/leileigwl/vmark&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://vmark.leileigwl.cn/&#34;&gt;https://vmark.leileigwl.cn/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/fe/27/fe27d55c7e67bb9b972e2c417861a9442fcebccf12a794fa124dc0f1cc976b45.jpg&#34; /&gt;&lt;/p&gt;</description>
       <link>https://swhl.github.io/latest/weekly/20261120-20261127-weekly/</link>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
       <source url="https://swhl.github.io/latest/feed_rss_created.xml">SWHL</source>
@@ -123,7 +391,82 @@
       
       
       
-      <description></description>
+      <description>&lt;!-- more --&gt;
+
+&lt;h2 id=&#34;_1&#34;&gt;封面图&lt;a class=&#34;headerlink&#34; href=&#34;#_1&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;figure&gt;
+  &lt;img alt=&#34;电影《疾速追杀5》&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/7a/1a/7a1ab1d604655eacee0ca7e67f33b1c4d378dae19987ffe9008da5c1fa254c1b.jpg&#34; /&gt;
+&lt;br /&gt;
+&lt;figcaption&gt;电影《疾速追杀5》&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id=&#34;_2&#34;&gt;本周动态&lt;a class=&#34;headerlink&#34; href=&#34;#_2&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;入手了新硬件：施耐德 BK406 钢笔。整体用下来很流畅，就是买钢笔，需要单独购买配套吸墨器，默认只送一个墨囊。&lt;/li&gt;
+&lt;li&gt;onnxruntime 仓库突然 404，查遍全网，只看到只言片语，据说是可能是安全问题，微软在内部审查。围绕着 onnx，目前已经形成了庞大的生态，onnxruntime 作为核心推理引擎，是这个生态最为重要的一环。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&#34;_3&#34;&gt;摘录&lt;a class=&#34;headerlink&#34; href=&#34;#_3&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;h3 id=&#34;_4&#34;&gt;看到且赞同的话语&lt;a class=&#34;headerlink&#34; href=&#34;#_4&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;在新媒体运营中，视频播放量与粉丝数不等价。&lt;/li&gt;
+&lt;li&gt;先刷数据，后做内容。平台周期评估账号。如果数据不行，平台给的流量就很少。这也是一些人起号时，为什么总是喜欢发一些比较有争议的内容。这就像先用一个大喇叭喊话，让大家注意到他，之后在做内容。这也算是现有诸多平台畸形发展的一个方面吧！&lt;/li&gt;
+&lt;li&gt;市场是唯一的炼金石，消费者愿意付费的，不是资本扶持，也不是政府买单。可持续性在于真正消费者买单。&lt;/li&gt;
+&lt;li&gt;一个简单稳定的结论是：可以稳定套利的公式一旦被公开，也就失效了。如果大家都用同样的套路，这个套路本身就不会成立。现实中，好多人都特喜欢看一些教人赚钱的课程。这个课程本身就是用来赚购买者钱财的。&lt;/li&gt;
+&lt;li&gt;哈尔滨冰雪大世界的建成，需要提前一年采集松花江的冰块，到冬天时候开始建造。等春天来了，冰块融化重新汇入松花江。在拥有的时候，做到极致。在结束的时候不留负担。&lt;/li&gt;
+&lt;li&gt;发现一个有趣现象：我随机听到一首歌，觉得好好听，我要把它收藏到我的歌单里。收藏时候发现它已经在里面了。如果没有引入其他变量时，之前做的选择，之后你还会这么选择。&lt;/li&gt;
+&lt;li&gt;学校教育的真正目标是，技能掌握、知识积累和思维方式的形成，来自 Russ Cox，Go 语言创造者。从我自身来看，思维方式是最为重要的。回想来看，更多的是学会了如何解决问题，具体的知识则忘记了。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3 id=&#34;100&#34;&gt;&lt;a href=&#34;https://www.huxiu.com/article/4906176.html?f=rss&#34;&gt;记者卧底调查虚假宣传乱象，三年赚 100 万，要不要了解一下？&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#100&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;当模式的核心不再是产品，它还叫商业吗？&lt;/p&gt;
+&lt;p&gt;判断一门生意是 &#34;商业&#34; 还是 &#34;别的什么&#34;，有个特别朴素的标准：假设把产品抽掉，这套模式还成立吗？&lt;/p&gt;
+&lt;h3 id=&#34;8&#34;&gt;&lt;a href=&#34;https://www.huxiu.com/article/4905947.html?f=rss&#34;&gt;关于直觉的 8 个真相&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#8&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;其他的研究显示，在我们通过少量信息判断一个人的性取向或者是否说谎时，依赖直觉同样比反思有效。&lt;/p&gt;
+&lt;p&gt;“这就好比你手握操纵杆开车，”在东北大学的心理学家朱迪丝·霍尔（Judith Hall）这样说道，“一旦你开始过度思考，就会想不起来自己在做什么。如果你任由身体的‘自动驾驶’本能带着手行动，反而会没事了。我们在社交生活中也是这样。”&lt;/p&gt;
+&lt;h3 id=&#34;_5&#34;&gt;&lt;a href=&#34;https://www.huxiu.com/article/4903202.html?f=rss&#34;&gt;“秦朔的朋友圈”定义不了“字节时间”&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#_5&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;新的规则是：社交平台奖励冲突。企业冷静解释一段数据，未必有人转发；高管一句“纯属瞎扯”，立刻就能把讨论推上热搜。&lt;/p&gt;
+&lt;p&gt;当老板、高管、公关部门都在同一条信息流里直接发言，个人情绪就很容易被公众当成公司态度。&lt;/p&gt;
+&lt;p&gt;算法推荐的规则下，会更加容易推荐引起争议的话题。因为大家都喜欢看热闹。&lt;/p&gt;
+&lt;h3 id=&#34;vercel&#34;&gt;&lt;a href=&#34;https://www.huxiu.com/article/4903207.html?f=rss&#34;&gt;Vercel 创始人：人类未来的核心工作是资本分配&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#vercel&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;泛化定位是初创公司极易踩的陷阱：面面俱到，往往一无所成。商业市场永远只为特定领域的极致买单。面对如今大量由自动化工具生成的平庸内容和产品，最有效的破局方式就是拿出在质量上具备绝对压制力的产品。&lt;/p&gt;
+&lt;p&gt;微软的萨提亚·纳德拉曾提出过“品牌许可度”的概念。如果一家公司今天被公认为专业的基础设施提供商，明天突然宣布去造消费级冰箱，哪怕产品做得再好，也会严重撕裂市场的心智认知和内部的组织文化。&lt;/p&gt;
+&lt;p&gt;小米大家电的布局，感觉就违背了“品牌许可度”的逻辑，如今诸多家电都是小米牌子的，但是由第三方供应商代工。这就会会容易造成品控不稳定，长期来看，大众对小米品牌的认知会走向分化。&lt;/p&gt;
+&lt;h3 id=&#34;4000&#34;&gt;&lt;a href=&#34;https://www.huxiu.com/article/4902545.html?f=rss&#34;&gt;金价跌破 4000，说好的乱世买黄金呢？&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#4000&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;一个更朴素的原则：在不知道自己买的是什么、为什么买之前，任何“避险资产”都可以变成风险资产。&lt;/p&gt;
+&lt;p&gt;人无法赚认知以外的钱。&lt;/p&gt;
+&lt;h2 id=&#34;_6&#34;&gt;值得关注的产品 / 工具&lt;a class=&#34;headerlink&#34; href=&#34;#_6&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;h3 id=&#34;ecoku&#34;&gt;Ecoku&lt;a class=&#34;headerlink&#34; href=&#34;#ecoku&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：给博客与个人网站的评论系统。访客无需注册，评论提交即公开，数据由你保管。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://ecoku.zsh.moe/&#34;&gt;https://ecoku.zsh.moe/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/b2/62/b262138628975ef7b299306313f0578c7fd837c54b5d1732a447e94fe1b9e615.jpg&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;这类工具都有一个问题：需要部署到自己的服务器上。我的博客是基于 Github Page 搭建的，这类评论系统就不好用了。如果你有自己的服务器，这个倒是可以试试。&lt;/p&gt;
+&lt;h3 id=&#34;_7&#34;&gt;免费在线地址生成器&lt;a class=&#34;headerlink&#34; href=&#34;#_7&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：选择支持的国家与地区，免费生成包含姓名、街道、邮编和电话号码的随机示例地址，用于测试、演示和开发，无需注册。支持美国、加拿大、日本、新加坡和澳大利亚。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://addressgen.net/zh-cn&#34;&gt;https://addressgen.net/zh-cn&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/1e/bf/1ebfd9b1186b908d0b6b19eff573909cd50a0560879813fc93b162f11abfcff5.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;purpole&#34;&gt;Purpole 赛道编辑器&lt;a class=&#34;headerlink&#34; href=&#34;#purpole&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：F1 赛车赛道在线编辑器&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://purpole.cn/map-editor/Nurburgring_Combined/Gesamtstrecke_Long/&#34;&gt;https://purpole.cn/map-editor/Nurburgring_Combined/Gesamtstrecke_Long/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/1b/ba/1bba7fe4d961aa75e4395e9e17b4c26856e778466723e2047360aa7dd8202be6.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;gif&#34;&gt;在线压缩 GIF&lt;a class=&#34;headerlink&#34; href=&#34;#gif&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：压缩 GIF 文件并保持动态效果。免费、私密的浏览器内压缩功能。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://compressgif.net/&#34;&gt;https://compressgif.net/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/03/9c/039c8a818187f58d4b4efda3f6c55b1daaca84d66827ab23c8a2b95430697567.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;stemsplitterlab&#34;&gt;StemSplitterLab&lt;a class=&#34;headerlink&#34; href=&#34;#stemsplitterlab&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：想把一首歌拆成分轨，在 StemSplitterLab 打开它，就会分成人声、鼓、贝斯、吉他、钢琴和「其他」六条轨，每条都有自己的推子、静音和独奏。把你要弹的那一条静音，循环、放慢（音高不变），再跟其余部分一起练。它在你的浏览器里本地运行，歌曲不会上传。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://stemsplitterlab.com/&#34;&gt;https://stemsplitterlab.com/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/6a/83/6a839a36d7d23c5ce16c49a229c293fb8954c5498a5f5cf68b2711345ed41416.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;latexsnipper&#34;&gt;LaTeXSnipper&lt;a class=&#34;headerlink&#34; href=&#34;#latexsnipper&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：将截图、图片、PDF 和手写内容转换为可编辑的公式与文本。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/SakuraMathcraft/LaTeXSnipper&#34;&gt;https://github.com/SakuraMathcraft/LaTeXSnipper&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://latexsnipper.interknot.dpdns.org/&#34;&gt;https://latexsnipper.interknot.dpdns.org/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/05/0a/050a44f976e38eb5aa3d5713816b581b2d7ae86b295f09bf937cd826999d57fe.png&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;_8&#34;&gt;花生字体生成器&lt;a class=&#34;headerlink&#34; href=&#34;#_8&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：输入你的文字，选择一款可爱的草书风格，点击即可复制并粘贴。每种风格都是真实文本——可直接粘贴到你的 Instagram 个人简介、帖子标题或聊天中。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://cursive-text-generator.app/&#34;&gt;https://cursive-text-generator.app/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/7d/25/7d25d16e8991f5587f38c2facdf231269c10c2aca8ced4977f306a3b1ed1aac4.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;_9&#34;&gt;网页拆迁小游戏&lt;a class=&#34;headerlink&#34; href=&#34;#_9&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：输入一个 url，将这个 url 对应的网页作为一个拆迁的小游戏。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://destroyanywebsite.org/?url=baidu.com&#34;&gt;https://destroyanywebsite.org/?url=baidu.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/9c/17/9c170bcc7ae03a57e4ccca6d714cf93b46342784f84b09992413a51967c46f16.jpg&#34; /&gt;&lt;/p&gt;</description>
       <link>https://swhl.github.io/latest/weekly/20261115-20261122-weekly/</link>
       <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
       <source url="https://swhl.github.io/latest/feed_rss_created.xml">SWHL</source>
@@ -142,7 +485,92 @@
       
       
       
-      <description></description>
+      <description>&lt;!-- more --&gt;
+
+&lt;h2 id=&#34;_1&#34;&gt;封面图&lt;a class=&#34;headerlink&#34; href=&#34;#_1&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;figure&gt;
+  &lt;img alt=&#34;电影《谍影重重5》&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/79/0a/790a6594995c237ffa9c78a96f822542e84421354017ca1c25f6e72eab67eb34.jpg&#34; /&gt;
+&lt;br /&gt;
+&lt;figcaption&gt;电影《谍影重重5》&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id=&#34;_2&#34;&gt;摘录&lt;a class=&#34;headerlink&#34; href=&#34;#_2&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;h3 id=&#34;_3&#34;&gt;看到且赞同的话语&lt;a class=&#34;headerlink&#34; href=&#34;#_3&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;B 站董事长兼 CEO 陈睿在 11 月 4 日乌镇峰会的互联网企业家论坛上发表《AI 时代的内容创作》主题演讲：好内容需要不断进步的制作技能与触达人心的共情共同构成。&lt;/p&gt;
+&lt;p&gt;以《诗经》为例，技术持续变化，但是人们仍会被三千年前的词句打动。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;李斌认为，智能电动汽车已经成为 AI 大规模应用的产业，汽车安全能力虽然持续提升，道路交通仍造成大量生命损失，智能驾驶应当用于降低这类损失。&lt;/p&gt;
+&lt;p&gt;他将交通安全视为智能驾驶的重要用途：据他在现场引用的世卫组织数据，2025 年全球道路交通死亡约 116 万人。李斌表示，尽管汽车安全能力有所提升，这仍是巨大的生命损失，智能驾驶技术应帮助解决或大幅减少这类损失。&lt;/p&gt;
+&lt;p&gt;比较赞同李斌观点。之前和朋友聊智驾在开车时的角色时，朋友说：在危机时刻，智驾的反应能力比人要快得多，同时也更加安全地做出处置。&lt;/p&gt;
+&lt;p&gt;这在一定程度上与李斌的说法不谋而合。&lt;/p&gt;
+&lt;h3 id=&#34;ai&#34;&gt;&lt;a href=&#34;https://mp.weixin.qq.com/s/VvEIoH2rjiVUcTwqE0yQzQ?scene=1&amp;amp;click_id=1432183601&#34;&gt;李开复《时代》周刊专栏：为什么大多数企业 AI 转型会失败&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#ai&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;向下传达时，决策又可能被层层弱化、重新解读或挪作他用，甚至遭遇“口袋否决”：员工在会上点头答应，会后却不了了之。&lt;/p&gt;
+&lt;p&gt;“口袋否决”一词来自美国宪法第一条第七款，是美国总统独有的一种否决形式，和常规否决不同。&lt;/p&gt;
+&lt;p&gt;国会两院通过法案后送交总统：&lt;/p&gt;
+&lt;p&gt;时限：10 天（不含周日）&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;如果国会仍在开会：总统 10 天内不签字、也不退回 → 法案自动生效&lt;/li&gt;
+&lt;li&gt;如果国会在这 10 天内休会，导致法案无法退回国会：总统只要搁置不签字，法案直接作废，这就是口袋否决。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;会上口头同意、表面顺从，实际上搁置不执行，最后事情不了了之。&lt;/p&gt;
+&lt;h3 id=&#34;_4&#34;&gt;&lt;a href=&#34;https://mp.weixin.qq.com/s/OWLgO-CxFaAwA8exdJ72gw&#34;&gt;博世用豆包工作：让工程师少搬信息，多解问题&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#_4&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;过去讨论 AI，注意力很容易放在它能不能替人完成复杂的专业任务——能不能写代码、做诊断、出方案。但在真实的知识工作里，专业判断只占时间的一部分，更多时间消耗在沟通之后：整理零散信息、记录会议结论、把问题转给对的人、跟进处理进度、归档留痕。这些事没有技术光环，琐碎、重复，却实实在在地占用人的精力。&lt;/p&gt;
+&lt;p&gt;的确如此，大量精力都耗费在收集信息上了&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;博世与豆包工作的合作里，AI 创造价值的位置，并非是工作流里最核心的那一环——把沟通、判断和解决专业问题留给人，把沟通之后的整理、记录和行动尽可能交给 AI，如此一来，工程师就能腾得出手，去做真正需要工程师来做的事。&lt;/p&gt;
+&lt;p&gt;AI 不一定要做最重要的事，才能创造重要的价值。&lt;/p&gt;
+&lt;h3 id=&#34;30&#34;&gt;&lt;a href=&#34;https://www.ifanr.com/1688312?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=&#34;&gt;最贵比亚迪来了！仰望鼎曜亮相中东，「山河鼎韵」限量版定金 30 万元&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#30&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;美国经济学家凡勃伦在《有闲阶级论》里说过，&lt;strong&gt;炫耀性消费若想成立，财富的象征就必须足够直白，让人无需思考便能一眼识破。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;这也是苹果手机的配色背后的哲学思考吧。&lt;/p&gt;
+&lt;h3 id=&#34;_5&#34;&gt;&lt;a href=&#34;https://www.huxiu.com/article/4904126.html?f=rss&#34;&gt;英伟达最大的风险不在芯片上，在黄仁勋的脑袋里&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#_5&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;当一家公司的战略、组织和外部影响力高度集中于创始人时，如果这位创始人突然遭遇信誉危机、政治问题，甚至不得不离开管理岗位，公司是否有能力保持稳定？&lt;/p&gt;
+&lt;p&gt;一个公司的战略、影响力高度集中到一个人身上，必然有很大的风险。像雷军、董明珠等。而马云似乎很早就意识到这个问题了，现在的阿里活得还算不错。&lt;/p&gt;
+&lt;h3 id=&#34;_6&#34;&gt;&lt;a href=&#34;https://sspai.com/post/118114&#34;&gt;苹果产品那些不够颠覆，却被狠狠学习的细节&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#_6&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;判断一个设计理念值不值得学，我的启发是看它有没有替后面所有人省掉解释成本——不仅仅是用户，是接触到这个设计的所有人。&lt;/p&gt;
+&lt;p&gt;共同的准则：能跨场景用，才算真正的好工具。&lt;/p&gt;
+&lt;h3 id=&#34;ai-80&#34;&gt;&lt;a href=&#34;https://www.ifanr.com/1687274?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=&#34;&gt;不穿的旧衣服呢？放「AI 版转转」，毛利 80%&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#ai-80&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;心理学里有个很有名的果酱实验，2000 年 Iyengar 和 Lepper 在超市摆摊，摆 24 种果酱时，六成路人会停下来试吃，最后买的只有约 3%，摆 6 种时停下来的只有四成，买的却有约 30%。
+&lt;strong&gt;选项太多会让人更难做决定&lt;/strong&gt;，这个说法由此传开。&lt;/p&gt;
+&lt;p&gt;后来也有人提出不同意见，2010 年一篇汇总了几十项实验的元分析发现，选择过载更容易出现在选项复杂，自己又没有明确偏好的时候。&lt;/p&gt;
+&lt;h2 id=&#34;_7&#34;&gt;值得关注的产品 / 工具&lt;a class=&#34;headerlink&#34; href=&#34;#_7&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;h3 id=&#34;aircard&#34;&gt;AirCard&lt;a class=&#34;headerlink&#34; href=&#34;#aircard&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：给 Apple 钱包换一张你喜欢的卡面。一款 macOS 工具，通过 USB 连接 iPhone，自定义 Apple Wallet / Apple Pay 的卡面图片，也支持锁屏密码键盘主题（.passthm）及主题制作&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/Mak5er/AirCard&#34;&gt;https://github.com/Mak5er/AirCard&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;相关卡片封面素材网站（非官网）：&lt;a href=&#34;https://aircards.org/zh-CN/&#34;&gt;https://aircards.org/zh-CN/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/08/5d/085d8d48bc6ffe0bfd9540a346264df9028a87eb69def56148a0bfdf3069230d.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;mie-iconner&#34;&gt;mie-iconner&lt;a class=&#34;headerlink&#34; href=&#34;#mie-iconner&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：一款 macOS 文件夹图标修改工具:把喜欢的图片设为文件夹图标,也可以随时还原为系统默认。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/xw-meow/mie-iconner&#34;&gt;https://github.com/xw-meow/mie-iconner&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://xw-meow.github.io/mie-iconner/&#34;&gt;https://xw-meow.github.io/mie-iconner/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/23/ed/23ed348842ac939ef6da9e564430fad513f9f782d8baaa8fac030b9e0d63b542.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;subflow&#34;&gt;SubFlow&lt;a class=&#34;headerlink&#34; href=&#34;#subflow&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：新一代 AI 视频语音识别、AI 配音、自动翻译、字幕生成工具。采用本地语音识别、字幕翻译、视频烧录与多语种配音。支持 Windows, M 系列 / Intel Mac 以及 Docker 等多端设备使用。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/crazymsn/SubFlow&#34;&gt;https://github.com/crazymsn/SubFlow&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/dc/0d/dc0dd05dea5b71cfc3e7271918426c0daba517a8cd14e02c595d7bd449471ca4.png&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;pillow-control&#34;&gt;枕控（pillow-control）&lt;a class=&#34;headerlink&#34; href=&#34;#pillow-control&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：把手机变成电脑的局域网触控板与遥控器，仅支持 Windows 系统。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/RedWait/pillow-control&#34;&gt;https://github.com/RedWait/pillow-control&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/29/a9/29a9075c867af32c0f4bed7532657aee6652be6337afc1adb53fc32fecf49b6e.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;iloveepub&#34;&gt;iloveepub&lt;a class=&#34;headerlink&#34; href=&#34;#iloveepub&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：转换、压缩、合并和拆分 EPUB 文件，无需上传到任何地方。一切都在你的浏览器里完成。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://iloveepub.com/&#34;&gt;https://iloveepub.com/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/ef/3c/ef3c4a014523771299e7c7b56a3aea97cb2017bb9db38c7338fd206050f5b727.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;lulu&#34;&gt;LuLu&lt;a class=&#34;headerlink&#34; href=&#34;#lulu&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：免费的开源 macOS 防火墙。与 macOS 自带防火墙是互补关系。&lt;/p&gt;
+&lt;p&gt;macOS 自带防火墙只管入站连接（阻止外部网络其他设备主动连接你的 Mac），完全不管控出站。&lt;/p&gt;
+&lt;p&gt;LuLu 防火墙只管出站连接（监控 Mac 上所有程序主动向外发起的网络请求；对陌生连接弹出提示，由你选择允许或阻止，自动保存规则），完全不处理入站流量。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/objective-see/LuLu&#34;&gt;https://github.com/objective-see/LuLu&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://objective-see.org/products/lulu.html&#34;&gt;https://objective-see.org/products/lulu.html&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/a0/4c/a04c62808b9d008b572b24ee7620035bd8d61513e057f4821d155465b0b745d8.png&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;crawl4ai&#34;&gt;Crawl4AI&lt;a class=&#34;headerlink&#34; href=&#34;#crawl4ai&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：&lt;strong&gt;面向大模型（LLM）设计的开源 Python 网页爬虫 / 网页解析工具&lt;/strong&gt;，核心定位不是通用采集爬虫，而是把网页处理成适合 AI 消费的干净数据，多用于 RAG 知识库、AI Agent、网页数据流水线。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/unclecode/crawl4ai&#34;&gt;https://github.com/unclecode/crawl4ai&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://crawl4ai.com/?ref=github-about&#34;&gt;https://crawl4ai.com/?ref=github-about&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/5d/d5/5dd5945e76db64b081c66ffaaaae028aaf165eb042347a76ff5efe6c3d12847b.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;smoji&#34;&gt;Smoji&lt;a class=&#34;headerlink&#34; href=&#34;#smoji&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：一套面向个人博客、文档网站与社区论坛的开源图片表情管理与集成工具，由表情工作台和轻量表情选择器组成。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/DejavuMoe/Smoji&#34;&gt;https://github.com/DejavuMoe/Smoji&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://smoji.zsh.moe/&#34;&gt;https://smoji.zsh.moe/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/c5/f2/c5f22a626c6eaa97d1d5ca19c15fce86995d758c356eb26f218c33ecf8844360.jpg&#34; /&gt;&lt;/p&gt;</description>
       <link>https://swhl.github.io/latest/weekly/20261107-20261114-weekly/</link>
       <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
       <source url="https://swhl.github.io/latest/feed_rss_created.xml">SWHL</source>
@@ -161,7 +589,88 @@
       
       
       
-      <description></description>
+      <description>&lt;!-- more --&gt;
+
+&lt;h2 id=&#34;_1&#34;&gt;封面图&lt;a class=&#34;headerlink&#34; href=&#34;#_1&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;figure&gt;
+  &lt;img alt=&#34;电影《谍影重重》&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/07/15/0715018c68d2a11006bb05faac4f0b6e2ec3f76c2304374ddcaade259c87ff8d.jpg&#34; /&gt;
+&lt;br /&gt;
+&lt;figcaption&gt;电影《谍影重重》&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id=&#34;_2&#34;&gt;摘录&lt;a class=&#34;headerlink&#34; href=&#34;#_2&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;h3 id=&#34;_3&#34;&gt;看到且赞同的话语&lt;a class=&#34;headerlink&#34; href=&#34;#_3&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;AI 网红商业链条&lt;/strong&gt; 简单粗暴：用 AI 批量制造「完美人设」→ 用政治情绪和时事热点病毒式传播 → 将百万免费流量转化为付费用户 → 坐享其成。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;strong&gt;做正确的事&lt;/strong&gt;：如果一开始的需求就错了，AI 会帮你在错误的道路上极速狂奔，所以“做正确的事”从未像现在这么重要。很多事情，如果再多分析一些，往往会有一个更好的开始。所以让系统先跑起来，并不总是一个好的主意。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;现实职场中，&lt;strong&gt;AI 带来的效率提升，往往变成了一种新的剥削&lt;/strong&gt;。例如，领导知道你只需要 2 周就能完成 3 个月的工作，那么下次就只会给你 2 周的时间了，甚至更短。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;strong&gt;用上 AI 比用 AI 做事更重要&lt;/strong&gt;，这便是当下各种跟风的真谛。在错失 AI 时代的恐惧驱使下，每一款小有名气的 AI 应用都不乏尝鲜的用户，然而当他们真正用上之后会发现，AI 应用所提供的能力好像并没有让我的生活变得不一样。这让我想到一个词：错失恐惧症（FOMO, Fear of missing out）。本质更多的是清楚自己想要什么，而不是看到有什么就要什么。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;Token 最大化的全新职场内卷。Tokenmaxxing，Token 最大化，简单概括 -- &lt;strong&gt;不是把事情做得更好，单纯就是把 Token 用到更多&lt;/strong&gt;。我的感觉就是：这么多 token，不用它做点啥就有些浪费，我手上仿佛拿着一个锤子，满世界在找钉子来钉。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;使命是在公司发生重大生死决策时，才有用的。平时是没有用的。-- 马云&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;人类从来不擅长在 &#34; 够了 &#34; 的时候停下来。&lt;/p&gt;
+&lt;p&gt;钱够了吗？不够，再多一点。AI 够强了吗？不够，再训练一个更大的模型。&lt;/p&gt;
+&lt;p&gt;人够依赖 AI 了吗？还没到极限，再往前一步。&lt;/p&gt;
+&lt;p&gt;两个循环在同时加速同一件事——人类对自己的判断越来越不自信，越来越需要外部系统来告诉自己该怎么做。&lt;/p&gt;
+&lt;p&gt;我们逐渐不知道做什么好了。因为想做的，要做的，AI 都逐渐能做了。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;很遗憾，我们将被 AI 生成的文字，图片和视频淹没。&lt;/p&gt;
+&lt;p&gt;我们将越来越困难，从海量的垃圾内容中，及时有效地获取到我们想要的，关注的，真实的，有效的信息。&lt;/p&gt;
+&lt;h3 id=&#34;_4&#34;&gt;&lt;a href=&#34;https://36kr.com/p/3709693531992457&#34;&gt;高效决策之道：你其实并不需要更多信息&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#_4&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;当你面临抉择时——无论大小——不妨试一试这个。&lt;/p&gt;
+&lt;p&gt;停一下。如果可以，让脑海中的噪音稍微沉淀。&lt;/p&gt;
+&lt;p&gt;然后安静而诚实地问自己：我真的想要这个吗？我的答案是“要”、“不要”，还是坦诚的“不知道”？&lt;/p&gt;
+&lt;p&gt;如果不是“要”或“不要”，那就是“目前还不知道”。&lt;/p&gt;
+&lt;p&gt;不要强求那种并不存在的清晰。“不知道”也是一个真实的答案。它仅仅意味着时机未到，或者你目前看得还不够清楚。&lt;/p&gt;
+&lt;p&gt;现实往往不是黑白，还有灰色。因此，不需要强迫自己一定要做出选择。&lt;/p&gt;
+&lt;h3 id=&#34;_5&#34;&gt;&lt;a href=&#34;https://www.piglei.com/articles/a-simple-ai-coding-guide-for-engineers/&#34;&gt;工程师的简要编码指导&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#_5&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;如何判断自己是不是真的理解某件事？“费曼学习法”——你是否能向其他没有背景的人解释它？&lt;/p&gt;
+&lt;p&gt;这个可以尝试起来。&lt;/p&gt;
+&lt;h3 id=&#34;ai&#34;&gt;&lt;a href=&#34;https://baoyu.io/blog/ai-learning-priority-quadrant&#34;&gt;AI 发展太快跟不上？一张四象限图帮你做减法&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#ai&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;维持地图感。这个词很准确地形容我之前的做法。知道有这么个东西，是干啥的。&lt;/p&gt;
+&lt;p&gt;要学会取舍。&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/54/26/5426af8b8c0ee1e26ab9974d7dba2ffc64d28178cf2b0ad917128c7ceec5b687.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;changing-the-world&#34;&gt;&lt;a href=&#34;https://geohot.github.io//blog/jekyll/update/2026/03/23/changing-the-world.html&#34;&gt;Changing the World&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#changing-the-world&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;花费时间刷关卡本身就应该是回报，而不是通关。因为你完全可以修改几个字节就通关。金钱只不过是存储在系统内存中的字节而已。&lt;/p&gt;
+&lt;p&gt;游戏的乐趣在于过程。如果执着于通关本身，就失去了意义。&lt;/p&gt;
+&lt;h2 id=&#34;_6&#34;&gt;工具&lt;a class=&#34;headerlink&#34; href=&#34;#_6&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;h3 id=&#34;qrcard&#34;&gt;QRCard&lt;a class=&#34;headerlink&#34; href=&#34;#qrcard&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：电子名片&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://1ef1509e.pinit.eth.limo/#/&#34;&gt;https://1ef1509e.pinit.eth.limo/#/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/c5/54/c55483e0babc8be9c0cb0d4e8159b900c0dd24f0b30cba33b3e8b83aa07ebaea.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;symbol-table&#34;&gt;Symbol table&lt;a class=&#34;headerlink&#34; href=&#34;#symbol-table&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：latex 速查网站&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://detexify.kirelabs.org/#/symbols&#34;&gt;https://detexify.kirelabs.org/#/symbols&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/97/9a/979af9e8a93715e19d3f5eef2336a61d4b8d14325879e43581a2308657402099.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;video2frames&#34;&gt;Video2Frames&lt;a class=&#34;headerlink&#34; href=&#34;#video2frames&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：视频在线抽帧工具&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://videotoframes.app/#tool&#34;&gt;https://videotoframes.app/#tool&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/16/36/163698bdc7e048fdfb83b263bc3594f7e132023946711c5e17a845a4b37a9b1f.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;picdone&#34;&gt;picDone&lt;a class=&#34;headerlink&#34; href=&#34;#picdone&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：image 在线处理工具&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://picdone.com/&#34;&gt;https://picdone.com/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/45/71/457123d70d2ec96cf8d42ad5bbc8321d2e34eb1054a15584f8ab93c9dbb52326.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;_7&#34;&gt;易简历&lt;a class=&#34;headerlink&#34; href=&#34;#_7&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：免费制作专业简历。选模板、填内容、导出 PDF 或 Word——全程免费，不用注册&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://toolxx.cn/&#34;&gt;https://toolxx.cn/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/17/c4/17c45e33e00ccabba1b3054e9321ac49e9d369e0d98e3b2034e5922fcccd351e.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;opencut&#34;&gt;OpenCut&lt;a class=&#34;headerlink&#34; href=&#34;#opencut&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：轻量级开源的“剪映” CapCut、苹果 Creator Studio, Premiere 的简单替代品。它是一款完全免费、跨平台的视频剪辑编辑器，个人用、商用、二次修改都免费无限制，没有会员、没有水印、没有广告，也不用注册登录。你可以直接在浏览器里打开就用，不用下载安装几 GB 的客户端。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/OpenCut-app/OpenCut&#34;&gt;https://github.com/OpenCut-app/OpenCut&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://opencut.app/&#34;&gt;https://opencut.app/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/d6/6d/d66dfe2467c14f0eb3190cc0eb8daeee77157dc0c1768f76c9f93754c997ee37.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;pindo&#34;&gt;Pindo&lt;a class=&#34;headerlink&#34; href=&#34;#pindo&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：拼豆图纸生成器&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/LunarXuan/Pindo&#34;&gt;https://github.com/LunarXuan/Pindo&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://pindo-eight.vercel.app/&#34;&gt;https://pindo-eight.vercel.app/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/06/e1/06e177af473792e239f4d0499e82c091adc5994a75a83f04ddd3b24c215a50d6.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;bloub&#34;&gt;bloub&lt;a class=&#34;headerlink&#34; href=&#34;#bloub&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：动画 SVG 头像生成&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://bloub.vercel.app/&#34;&gt;https://bloub.vercel.app/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/8f/f4/8ff4a38db9a8ae7edd34304800a145db8fead914bd4596346811ca6f44d596cc.jpg&#34; /&gt;&lt;/p&gt;</description>
       <link>https://swhl.github.io/latest/weekly/20261031-20261107-weekly/</link>
       <pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
       <source url="https://swhl.github.io/latest/feed_rss_created.xml">SWHL</source>
@@ -180,7 +689,91 @@
       
       
       
-      <description></description>
+      <description>&lt;!-- more --&gt;
+
+&lt;h2 id=&#34;_1&#34;&gt;封面图&lt;a class=&#34;headerlink&#34; href=&#34;#_1&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;figure&gt;
+  &lt;img alt=&#34;电影《疾速追杀2》&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/9d/7b/9d7b46b33aabe84ca952a6fb141a399c63176c90b0ca82f5a416a5a055fbe75d.jpg&#34; /&gt;
+&lt;br /&gt;
+&lt;figcaption&gt;电影《疾速追杀2》&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id=&#34;_2&#34;&gt;本周动态&lt;a class=&#34;headerlink&#34; href=&#34;#_2&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;去上海参加了 2026 上海开源软件应用创新大赛开源 AI 工具赛道决赛路演，最终获得三等奖。详情参见：&lt;a href=&#34;https://rapidai.github.io/RapidOCRDocs/latest/blog/2026/11/01/2026-soac/&#34;&gt;获奖通告&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;_3&#34;&gt;摘录&lt;a class=&#34;headerlink&#34; href=&#34;#_3&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;h3 id=&#34;_4&#34;&gt;看到的一些赞同的话&lt;a class=&#34;headerlink&#34; href=&#34;#_4&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;一个人知道自己为什么而活，就可以忍受任何一种生活。-- 尼采&lt;/p&gt;
+&lt;p&gt;商业世界里有一条颠扑不破的铁律：凡是所有人都能看得到的机会，就已经不是机会了。在现代经济学里，超额利润永远来自于某种形式的垄断与信息不对称。&lt;/p&gt;
+&lt;p&gt;梁博的经历教会我：慢一点，把东西做扎实了，反而走的更远。&lt;/p&gt;
+&lt;p&gt;看到震惊到底我的一句话：医生会救坏的富人，但不会救善良的穷人。&lt;/p&gt;
+&lt;p&gt;我们总说 AI 是生产力工具，是来解放人的。可最后你会发现，它解放的是公司的人力成本，从来不是打工人的时间。&lt;/p&gt;
+&lt;p&gt;看到一些技巧，或者经验，一个比较好的习惯是：“这个道理还能用在什么地方？“。&lt;/p&gt;
+&lt;p&gt;志愿者维护开源项目，其设计仅限于自己的认知，自己平时看到的哪些好看，就会默认向它们靠拢。这也是局限之处。但是在当下 AI 模型的加持下，这个差距正在被抹平。&lt;/p&gt;
+&lt;h3 id=&#34;tw93-287-&#34;&gt;&lt;a href=&#34;https://weekly.tw93.fun/posts/287/&#34;&gt;tw93: 第 287 期 - 杭州金桂&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#tw93-287-&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;假如你以后想做更好的自媒体，其实非常辛苦，那非常建议接商单时候认真体验，尽快让用户看到的和你体验的一样，碰到和事实不吻合的单子果断拒绝，或者帮助甲方一起完善后再发。&lt;/p&gt;
+&lt;p&gt;这点比较赞同，如果想要长久做，这要非常注意了。&lt;/p&gt;
+&lt;h3 id=&#34;anthropic-leetcode&#34;&gt;&lt;a href=&#34;https://mp.weixin.qq.com/s/PQ5Wi8PHlbBKS6_dmt4WeQ&#34;&gt;Anthropic 负责人：彻底砍掉 LeetCode 面试&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#anthropic-leetcode&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;工程师首先需要搞清楚所在公司真正想实现什么。&lt;/p&gt;
+&lt;p&gt;如果身处大公司，则要了解自己所在团队或部门的目标；同时，留意直属上司的上司在承担哪些目标，往往是判断业务重心的有效参照。&lt;/p&gt;
+&lt;p&gt;不仅仅是大公司，任何一个单位，个人都有必要了解所在团队的目标。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;Collison 相信，新人更容易发现组织内部的摩擦与机会，而老员工可能早已对这些问题习以为常。&lt;/p&gt;
+&lt;p&gt;1991 年，管理学者詹姆斯・马奇也曾写道：组织的发展有赖于「持续吸纳天真而无知的人」。&lt;/p&gt;
+&lt;p&gt;导演奥逊・威尔斯被问到，为何有信心尝试从未有人用过的拍摄手法时，他回答：&lt;/p&gt;
+&lt;p&gt;无知，纯粹的无知，没有什么比无知更能带来自信。在我看来，只有当一个人开始真正了解某个行业，才会变得胆怯或谨慎。&lt;/p&gt;
+&lt;p&gt;用一句俗语概括就是：初生牛犊不怕虎。刚入职的新人，往往还没有代入老人的视角，思维定式还未形成。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;一些入行不久的工程师，正在迅速超过从业多年的同行。后者的编程功底可能更扎实，也更熟悉传统开发流程，但前者能够借助 AI 更快地把想法变成产品。&lt;/p&gt;
+&lt;p&gt;我想的是后续呢？产品使用起来之后呢？后续维护，优化，针对性问题修复呢？&lt;/p&gt;
+&lt;h3 id=&#34;pr-promptopenclaw-github&#34;&gt;&lt;a href=&#34;https://mp.weixin.qq.com/s/eZXXXO9B9FW4wG11qvLPDA?scene=334&#34;&gt;PR 已死，有事发 Prompt！OpenClaw 之父对话 GitHub 创始人：手写代码已沦为体力活，连语法都不用记了还当什么码农&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#pr-promptopenclaw-github&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;如果你是要提出一个全新的功能特性，至少对我个人而言，我必须亲自去把玩、去琢磨、去动手一行行实现。&lt;/p&gt;
+&lt;p&gt;我需要亲眼看看它的手感怎样、长相如何，从而激发出下一步的新构思，这是一个极度需要渐进迭代的打磨过程。&lt;/p&gt;
+&lt;p&gt;这也是我写代码的乐趣所在。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;更好的体验应当是：想象你有一位极其出色的全能助手，你抛出任何难题，他自己就会去找合适的人雇佣下来搞定。&lt;/p&gt;
+&lt;p&gt;目前还没有人真正把这个闭环做漂亮。哪怕是这个方向，行业也才刚刚摸到一点门道。这里面有太多的事情可做，虽然很多公司都在做“数字员工”，那个赛道很快就会挤满玩家，但整套系统的协同架构依然充满未知。&lt;/p&gt;
+&lt;h3 id=&#34;-&#34;&gt;&lt;a href=&#34;https://blog.devtang.com/2026/09/25/what-is-pop-mart/&#34;&gt;什么是潮玩 - 读《因为独特:泡泡玛特创始人王宁访谈录》&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#-&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;潮玩的盲盒玩法：盲盒的玩法为稀有款提供了随机性，随机奖励从心理学上讲，是可以极大促进生物进行反复尝试。心理学家 B. F. Skinner（斯金纳）发现：生物的行为会受到其后果的塑造，而奖励的发放方式，又会影响行为的频率和持续性。如果奖励每次是固定的，那么生物就会需要的时候才会触发行为；但如果奖励是随机的，那么生物就会一直触发行为。&lt;/p&gt;
+&lt;p&gt;如果奖励是随机的，生物就会一直触发行为。赌博是不是就是这样子。&lt;/p&gt;
+&lt;h3 id=&#34;ai&#34;&gt;&lt;a href=&#34;https://baoyu.io/blog/2026-04-28/ais-economics-dont-make-sense&#34;&gt;AI 的经济账根本算不通&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#ai&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;用户也已经被训练成用一种完全不同于 token 计费的方式来使用产品。我想，很多人根本没有真正意识到自己会烧掉多少“token”，也不知道某个具体任务需要多少 token。而这个数字还会根据你使用的模型不同而变化。&lt;/p&gt;
+&lt;p&gt;确实如此，我们发送的每个问题，我们并不会事先知道会花费多少 token.&lt;/p&gt;
+&lt;h2 id=&#34;_5&#34;&gt;值得关注的产品 / 工具&lt;a class=&#34;headerlink&#34; href=&#34;#_5&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;h3 id=&#34;_6&#34;&gt;证件照换底色&lt;a class=&#34;headerlink&#34; href=&#34;#_6&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：原生 Windows 桌面证件照处理工具，使用 Python, Tkinter, OpenCV, Pillow 和本地 AI 模型完成人物抠图、背景换色、尺寸裁切与打印排版。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/you-xiu/id_photo_bg_changer&#34;&gt;https://github.com/you-xiu/id_photo_bg_changer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/df/8d/df8deceba2f707aec86eb3eb7adddd7c026c24b511d7d914d7922e2f9139ee20.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;scriptspool&#34;&gt;ScriptSpool&lt;a class=&#34;headerlink&#34; href=&#34;#scriptspool&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：将代码转为输出动效&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://scriptspool.pixzens.com/zh/editor&#34;&gt;https://scriptspool.pixzens.com/zh/editor&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/03/f1/03f1b095034cecc5465b9d1d0dcd13409714822a42465ea798442802f5acedd9.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;_7&#34;&gt;自由钢琴&lt;a class=&#34;headerlink&#34; href=&#34;#_7&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：网页版的钢琴弹奏、创作和学习平台。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://www.autopiano.cn/post/21012&#34;&gt;https://www.autopiano.cn/post/21012&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/90/87/90874a1716280c6c3156207b00cf9937b24cb9946adead2f143880c7d483ccd0.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;todo-note-obsidian&#34;&gt;Todo Note (Obsidian 插件)&lt;a class=&#34;headerlink&#34; href=&#34;#todo-note-obsidian&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：提供独立的「待办笔记树」：在类似文件列表的界面上为每条笔记增加完成勾选，完成状态写入笔记 frontmatter，默认文件列表不受影响。体验类似 Joplin 的 Todo Note。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/onefishmanx/obsidian-todo-note&#34;&gt;https://github.com/onefishmanx/obsidian-todo-note&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;插件地址：&lt;a href=&#34;https://community.obsidian.md/plugins/todo-note&#34;&gt;https://community.obsidian.md/plugins/todo-note&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2e/c0/2ec02f4743db17ac3e8815b1ffe896892b71fdaa7f6e5775bf7b84f860d7a57e.png&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;123apps&#34;&gt;123apps&lt;a class=&#34;headerlink&#34; href=&#34;#123apps&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：视频、音频、PDF 和文件转换在线工具&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://123apps.com/cn/&#34;&gt;https://123apps.com/cn/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/d1/16/d116371f14fc7ee940b4500ae3c94696f519dafca25e68138f46e3d65b4ce00b.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;pic2pat&#34;&gt;Pic2Pat&lt;a class=&#34;headerlink&#34; href=&#34;#pic2pat&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：把照片绣出来 - 用自己的照片制作十字绣图案&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://www.pic2pat.com/index.zh-CN.php&#34;&gt;https://www.pic2pat.com/index.zh-CN.php&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/88/09/88096e4fcb6b3c1a9328e82f14d42d5d6ad163f2b2f19898bb728371d82dd940.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;pixelstech&#34;&gt;PixelsTech&lt;a class=&#34;headerlink&#34; href=&#34;#pixelstech&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：上传、拖放或粘贴人像。轮廓引擎会识别人物外形、五官和阴影，再用字符重新描绘。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://www.pixelstech.net/application/ascii-portrait/&#34;&gt;https://www.pixelstech.net/application/ascii-portrait/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/29/e3/29e3aed00ce585392f358662a708dd66782c1fc18cdc4c395ee6a56c5f37cecd.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;news-now&#34;&gt;News Now&lt;a class=&#34;headerlink&#34; href=&#34;#news-now&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：一个网站看遍各个平台的最热新闻。&lt;/p&gt;
+&lt;p&gt;项目地址：&lt;a href=&#34;https://github.com/newsnext/newsnow&#34;&gt;https://github.com/newsnext/newsnow&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://newsnow.busiyi.world/&#34;&gt;https://newsnow.busiyi.world/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/06/bb/06bbbb7d1fc0639cc8159b8db4942b74e22199adadbb016fab96f28b4774d16f.jpg&#34; /&gt;&lt;/p&gt;</description>
       <link>https://swhl.github.io/latest/weekly/20261023-20261030-weekly/</link>
       <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
       <source url="https://swhl.github.io/latest/feed_rss_created.xml">SWHL</source>
@@ -199,7 +792,76 @@
       
       
       
-      <description></description>
+      <description>&lt;!-- more --&gt;
+
+&lt;h2 id=&#34;_1&#34;&gt;封面图&lt;a class=&#34;headerlink&#34; href=&#34;#_1&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;figure&gt;
+  &lt;img alt=&#34;电影《疾速追杀》&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/16/8a/168af8f3793464ed6e07a4e28e4506edf4510efdd95797d09b78a9e98d3d7adb.png&#34; /&gt;
+&lt;br /&gt;
+&lt;figcaption&gt;电影《疾速追杀》&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id=&#34;_2&#34;&gt;本周动态&lt;a class=&#34;headerlink&#34; href=&#34;#_2&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;本周主要探索 WorkBuddy 的使用。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;_3&#34;&gt;摘录&lt;a class=&#34;headerlink&#34; href=&#34;#_3&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;h3 id=&#34;_4&#34;&gt;&lt;a href=&#34;https://www.36kr.com/p/3996042054307712&#34;&gt;所谓“一万小时定律”全是鬼话，决定差距的只有这一万次迭代&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#_4&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;埃利亚胡·高德拉特博士（Eliyahu Goldratt）在 1984 年出版的《目标》（The Goal）一书中，提出了瓶颈理论（Theory of Constraints），这个概念至今仍有现实意义。&lt;/p&gt;
+&lt;p&gt;核心观点如下：&lt;/p&gt;
+&lt;p&gt;任何一个系统都至少存在一个限制其表现的瓶颈，而改善这个瓶颈，是提升整个系统性能的唯一途径。&lt;/p&gt;
+&lt;p&gt;重复做一万小时不会取得更大的进步，重要的是及时总结。&lt;/p&gt;
+&lt;h3 id=&#34;10&#34;&gt;&lt;a href=&#34;https://www.36kr.com/p/4034862204736386&#34;&gt;未来 10 年，这一类人，越来越难找到工作&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#10&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;未来 10 年，你要么成为最顶尖的专家，用专业判断力吃饭；&lt;/p&gt;
+&lt;p&gt;要么极度主动，用创造力和整合力吃饭。&lt;/p&gt;
+&lt;p&gt;中间那些不上不下、还凑合的人，会越来越难找到工作。&lt;/p&gt;
+&lt;p&gt;但你也要明白，技术永远是工具。真正拉开差距的，从来不是 AI 本身，而是你愿不愿意持续成长、主动掌控自己的人生。&lt;/p&gt;
+&lt;h3 id=&#34;_5&#34;&gt;&lt;a href=&#34;https://www.36kr.com/p/4021019671892096&#34;&gt;靠短剧暴富的“过气网红”，终于为自己挣回体面&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#_5&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;新技术淘汰的，往往是过时的商业模式，而不是产业本身。&lt;/p&gt;
+&lt;p&gt;与其等着时代给自己留条活路，不如主动拥抱变化，闯出一条新路。&lt;/p&gt;
+&lt;p&gt;从人的角度来看，同样适用。&lt;/p&gt;
+&lt;h3 id=&#34;reach-the-top-1-of-your-field-deliberate-practice&#34;&gt;&lt;a href=&#34;https://www.scotthyoung.com/blog/2026/09/30/deliberate-practice/&#34;&gt;Reach the Top 1% of Your Field (Deliberate Practice)&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#reach-the-top-1-of-your-field-deliberate-practice&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;这表明，在你的专业领域进行练习的正确方法并非将练习与实际应用割裂开来，而是努力提升实际应用的效果，使其更像练习。选择能够拓展你能力的项目，并设定一些限制条件，以便获得更多学习机会。&lt;/p&gt;
+&lt;p&gt;简而言之，不要闭门造车，及时给出阶段性成果，拿到反馈，迭代优化当前项目。这样才不至于脱离实际。&lt;/p&gt;
+&lt;h3 id=&#34;50&#34;&gt;&lt;a href=&#34;https://www.scotthyoung.com/blog/2026/10/06/boost-memory-50-percent/&#34;&gt;提升记忆力 50% 的简单方法&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#50&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;事实上，现有大量文献表明，在学习新技能的早期阶段，学习例题比解决问题更有效。同样，当难度超过一定阈值时，许多学习效应，例如检索练习的有效性，会消失甚至逆转。这表明，成功学习的关键在于优化学习投入，而非最大化投入。&lt;/p&gt;
+&lt;p&gt;这里的优化学习投入指的是选择适合当前阶段的学习方式、匹配难度。入门阶段就多看例题；基础扎实之后再独立练习；练习难度控制在“有点挑战，但不至于完全不会“的区间。同样花 1 小时，选对方式和难度，收益远高于盲目硬学。&lt;/p&gt;
+&lt;h3 id=&#34;pr-promptopenclaw-github&#34;&gt;&lt;a href=&#34;https://mp.weixin.qq.com/s/eZXXXO9B9FW4wG11qvLPDA?scene=334&#34;&gt;PR 已死，有事发 Prompt！OpenClaw 之父对话 GitHub 创始人：手写代码已沦为体力活，连语法都不用记了还当什么码农&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#pr-promptopenclaw-github&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;史蒂文·约翰逊（Steven Johnson）在《伟大创意的诞生》（Where Good Ideas Come From）一书里阐述过“邻近可能”，我逢人就爱推荐这本书：想要获得绝妙好点子的最佳途径，就是让自己先拥有海量且密集的点子。&lt;/p&gt;
+&lt;h2 id=&#34;_6&#34;&gt;值得关注的产品 / 工具&lt;a class=&#34;headerlink&#34; href=&#34;#_6&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;h3 id=&#34;_7&#34;&gt;苹果应用限免集合&lt;a class=&#34;headerlink&#34; href=&#34;#_7&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：汇总苹果 App Store 中限免的应用。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://appstore.apprcn.com/&#34;&gt;https://appstore.apprcn.com/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/31/29/3129500912c155dc76f7182549694cc7a4307b3bcae91a0fa6fccdf8afa59551.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;diplay&#34;&gt;DiPlay&lt;a class=&#34;headerlink&#34; href=&#34;#diplay&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：在车载屏幕上使用地图、音乐和通话。DiPlay 为兼容的安卓车机带来有线和无线 CarPlay，采用熟悉的 DiAuto 界面。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://shihabal3amri.github.io/DiPlay/zh-Hans/&#34;&gt;https://shihabal3amri.github.io/DiPlay/zh-Hans/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/1a/71/1a716bcc942a0910c5215c72783ae3674f93952a6270fc61c09b7c7ee15dcb70.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;_8&#34;&gt;网络剪贴板&lt;a class=&#34;headerlink&#34; href=&#34;#_8&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：遇到临时传输任务时，将一个设备的文本发送到另一台设备。该工具不限制设备、手机、电脑、安卓和苹果。不用装 App，任意浏览器即可使用，不需要注册，也无需登录。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://clipboard.im/zh-CN&#34;&gt;https://clipboard.im/zh-CN&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/15/52/15526ca1950bbfde103a59c35d7ce81e1c8dd5ba1a3da9f875fd2d6f0b6d902b.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;piclist&#34;&gt;PicList&lt;a class=&#34;headerlink&#34; href=&#34;#piclist&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：一款高效的云存储和图床平台管理工具，基于 PicGo 深度二次开发。它在 PicGo 上传流程的基础上提供了全面的云存储管理能力和多种实用功能以及全新的轻量化脚本系统。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/Kuingsmile/PicList&#34;&gt;https://github.com/Kuingsmile/PicList&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/33/89/3389a580c41fd8e542a92dfdc62f8526f38424f2a67092c1c56b662a43df23aa.png&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;_9&#34;&gt;中小学·高中知识图谱（数学 + 语文 + 英语 + 物理&lt;a class=&#34;headerlink&#34; href=&#34;#_9&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：沿着先修关系自适应出题。数学从小学追到高中，语文覆盖统编版小学一至六年级，英语覆盖三年级到高中，物理覆盖初中八、九年级和高中必修、选择性必修。从你选的知识点往回追，定位薄弱根因，并给出一条按学习顺序排起的路径。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/xiaoyang111222/cn-math-taxonomy&#34;&gt;https://github.com/xiaoyang111222/cn-math-taxonomy&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://math.pansgo.com/&#34;&gt;https://math.pansgo.com/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/f6/a7/f6a7bb46483b408b8843cd13e083849e18f652c8f515179ace0c28b8ea04c96c.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;naive-icons&#34;&gt;Naive icons&lt;a class=&#34;headerlink&#34; href=&#34;#naive-icons&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：一套 naive folk art 风格的 SVG 图标库。统一的 48×48 画布、3.5 粗描边与复古调色板，刻意保留手绘特有的笨拙感 —— 有些图标还带着一对小眼睛和微笑。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://guokaigdg.github.io/naive-icons/&#34;&gt;https://guokaigdg.github.io/naive-icons/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/03/87/0387b96e89906aa0b41a9cd61f48df29b49ca79f234a6a1e55b18e4c9b9fa895.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;video-transcript&#34;&gt;Video Transcript&lt;a class=&#34;headerlink&#34; href=&#34;#video-transcript&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：字幕工作室 · 浏览器里的本地视频字幕工作台&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/anghunk/video-transcript&#34;&gt;https://github.com/anghunk/video-transcript&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://video-transcript.zishu.me/&#34;&gt;https://video-transcript.zishu.me/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/20/74/2074143b380d858fbb3c133e334470ae743975510fef6809038ee13c19fba3b4.png&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;contriboom&#34;&gt;Contriboom&lt;a class=&#34;headerlink&#34; href=&#34;#contriboom&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：将 GitHub 贡献日历变成循环播放的 SVG 动画。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/ststyin/contriboom&#34;&gt;https://github.com/ststyin/contriboom&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/fa/97/fa974f766202b6b0ec855e5075e8704a3232c7c062f5a35957e93bb15b638405.jpg&#34; /&gt;&lt;/p&gt;</description>
       <link>https://swhl.github.io/latest/weekly/20261017-20261024-weekly/</link>
       <pubDate>Sat, 24 Oct 2026 00:00:00 +0000</pubDate>
       <source url="https://swhl.github.io/latest/feed_rss_created.xml">SWHL</source>
@@ -218,7 +880,16 @@
       
       
       
-      <description></description>
+      <description>&lt;!-- more --&gt;
+
+&lt;p&gt;最近没有了公司给的 CodeX 账号，导致一时手上还没有个趁手的工具了。&lt;/p&gt;
+&lt;p&gt;经过调研，打算先入手 WorkBuddy 试试，一顿安装后，发现用起来形式和 CodeX 差不多。同时，个别模型还限免。国内用起来还比较舒服。&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/c1/f7/c1f75e382b175c775f00ec0f4ea0f5665083d298d73a23b1b75ca2d37b5b1cf8.png&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;同质的工具还有千问工作、豆包工作和 TRAE。先用 WorkBuddy 试试。与其观望，不如下手试试。&lt;/p&gt;
+&lt;p&gt;WorkBuddy 是积分制的形式，注册就送积分。这积分订阅制基本是腾讯家的拿手好戏了。&lt;/p&gt;
+&lt;p&gt;后来，我才了解到还有一个 CodeBuddy，专门做代码编写的工具。背后和 WorkBuddy 是同一个账号，但是可选的模型不太多。&lt;/p&gt;
+&lt;p&gt;WorkBuddy 是日常办公使用，CodeBuddy 是编写代码使用。我觉得可以先用 CodeBuddy，积分不够了，再用 WorkBuddy 的免费模型就行。&lt;/p&gt;
+&lt;p&gt;工具不重要，重要的是清楚自己要做什么。&lt;/p&gt;</description>
       <link>https://swhl.github.io/latest/blog/workbuddy-use/</link>
       <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
       <source url="https://swhl.github.io/latest/feed_rss_created.xml">SWHL</source>
@@ -239,7 +910,102 @@
       
       
       
-      <description></description>
+      <description>&lt;!-- more --&gt;
+
+&lt;h2 id=&#34;_1&#34;&gt;封面图&lt;a class=&#34;headerlink&#34; href=&#34;#_1&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;figure&gt;
+  &lt;img alt=&#34;电影《全信没收》&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-10-15_22-28-51-03a510ba.webp&#34; /&gt;
+&lt;br /&gt;
+&lt;figcaption&gt; 电影《全信没收》&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id=&#34;_2&#34;&gt;本周动态&lt;a class=&#34;headerlink&#34; href=&#34;#_2&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;GitPaste 发布 v0.7.1，主要支持基于 hash 的保存图像的方式，以及整体优化。详情：&lt;a href=&#34;https://github.com/SWHL/GitPaste/releases#release-v0.7.0&#34;&gt;changelog&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;markdown-auto-space 发布 v0.1.0，主要做了更多格式支持、完善代码围栏判定等优化。详情：&lt;a href=&#34;https://github.com/SWHL/markdown-auto-space/releases/tag/v0.1.0&#34;&gt;changelog&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;WenDispatch 发布 v0.0.7，主要新增常用片段库、新增发布前检查能力等优化。详情：&lt;a href=&#34;https://github.com/SWHL/WenDispatch/releases/tag/v0.0.7&#34;&gt;changelog&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;_3&#34;&gt;摘录&lt;a class=&#34;headerlink&#34; href=&#34;#_3&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;h3 id=&#34;14-it-70&#34;&gt;&lt;a href=&#34;https://www.landian.news/archives/127401.html&#34;&gt;美国司法部起诉 14 名犯罪嫌疑人 搭建笔记本农场帮助朝鲜 IT 人员进入 70 多家企业&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#14-it-70&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;所谓笔记本农场指的是在车库或简陋的房屋里搭建多个支架，然后将笔记本电脑放在支架上保持联网和连接电源，这样朝鲜 IT 工作者就可以持续通过网络进行远程访问，这些笔记本电脑实际上也相当于跳板。&lt;/p&gt;
+&lt;h3 id=&#34;ide-2026&#34;&gt;&lt;a href=&#34;https://www.36kr.com/p/4019964584464263&#34;&gt;几乎没人手写代码了、IDE 正在消失，2026 年科技圈正在发生什么？&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#ide-2026&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;在纽约，我和《Software Engineering at Google》的主要作者 Titus Winters 进行了一次交流。他告诉我：&lt;/p&gt;
+&lt;p&gt;“无论在哪里取得成功，你需要的都是三样东西：&lt;strong&gt;智慧、经验和魅力&lt;/strong&gt;。智慧意味着：怎么做。经验意味着：应该做什么。魅力意味着：如何说服别人去做。当智慧变得普遍之后，经验和魅力就会变得更加重要。”&lt;/p&gt;
+&lt;p&gt;放到软件工程领域，“经验”最容易通过成为某个领域的专家来获得。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;所以，如果你在一家金融科技公司工作，就去学习金融行业以及它的客户，从而成为一名更有价值、也更受市场需要的工程师。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;如果你在农业科技公司工作，或者从事其他任何领域，这个道理同样适用。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;Steve 对自己所划分的 AI 使用阶段是这样描述的：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;完全不使用 AI&lt;/li&gt;
+&lt;li&gt;在 IDE 中使用 AI Agent，并严格限制权限&lt;/li&gt;
+&lt;li&gt;在 IDE 中使用 AI Agent，开启“YOLO”模式，也就是关闭权限限制&lt;/li&gt;
+&lt;li&gt;在 IDE 中使用 AI Agent，但已经不再查看代码，而是直接与 Agent 交互&lt;/li&gt;
+&lt;li&gt;CLI 优先：彻底放弃 IDE&lt;/li&gt;
+&lt;li&gt;同时运行多个 Agent&lt;/li&gt;
+&lt;li&gt;同时运行 10 个以上 Agent&lt;/li&gt;
+&lt;li&gt;自己构建 Agent 编排器，同时运行 30 个甚至 100 个以上的 Agent&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Steve 认为，那些已经“AI 上头”的工程师最终会放弃 IDE。而我从市场上看到的一些数据，也正在支持他的判断。&lt;/p&gt;
+&lt;p&gt;面对自己不会的编程语言，我就是第 6 个阶段。如果是自己懂得编程语言，我是第 2 个阶段。&lt;/p&gt;
+&lt;h3 id=&#34;199&#34;&gt;&lt;a href=&#34;https://www.36kr.com/p/4020781359747204&#34;&gt;19.9 元复刻餐厅招牌菜，“打工人预制菜”精准收割我&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#199&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;所谓预制菜，在零售语境下分为即食、即热、即烹三类。&lt;/p&gt;
+&lt;p&gt;即食，即海鲜波奇饭这样的轻食或者熟食；&lt;/p&gt;
+&lt;p&gt;即热，即烤鱼、麻辣小龙虾、腌笃鲜一类；&lt;/p&gt;
+&lt;p&gt;即烹则包含待加工的半成品快手菜——配菜都已切好、搭配好，还配有调味包，这意味着，人几乎不需要有厨艺，也能吃上“现做”的饭。&lt;/p&gt;
+&lt;p&gt;现在感觉大家更喜欢即烹，即烹的食材看得见，也更加可控。大家反感的并不是预制菜本身，更多的是信任问题。&lt;/p&gt;
+&lt;h3 id=&#34;7&#34;&gt;&lt;a href=&#34;https://www.36kr.com/p/4022761250623621&#34;&gt;月薪 7 万，招不到人？&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#7&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;FDE，Forward Deployment Engineer，前线部署工程师，并非横空出世的新概念。这个岗位最早由美国的 Palantir 规模化推广，核心打法是派驻工程师进驻政府、大企业客户现场，把标准化的数据分析产品嵌入客户已有的系统与工作流。放在当前的 AI 语境下，FDE 要完成的是 AI 的“最后一公里”。&lt;/p&gt;
+&lt;p&gt;“大模型公司已经跑出来了。DeepSeek, Kimi、智谱、字节等大模型公司解决的是‘高度’问题，即模型能力本身。真正缺乏的是‘广度’，把 AI 推进到千行百业、落地到产业里，这种落地需要一支队伍。这支队伍就是 FDE。”他说。&lt;/p&gt;
+&lt;p&gt;“企业买了 API、买了模型，却用不起来，这个交付鸿沟就是 FDE 要填补的。FDE 驻场帮企业把模型接入数据、系统和流程，对上线后的效果负责，只有客户业务真正跑起来，token 消耗才会持续滚动，收入才不是一次性的。”投资人 J 分析。&lt;/p&gt;
+&lt;p&gt;他还强调，FDE 是手段，不是目的。每做一个项目，就要把客户侧的能力抽象回平台，变成可跨行业复用的组件。FDE 做的事情越来越少，产品越来越标准，客户开箱即用，这才是 FDE 模式的终局。“如果没有做积累，就会变成比较传统的高级外包团队”。&lt;/p&gt;
+&lt;p&gt;大家开始考虑怎么用起来模型了。&lt;/p&gt;
+&lt;h3 id=&#34;the-best-way-to-take-notes&#34;&gt;&lt;a href=&#34;https://www.scotthyoung.com/blog/2026/10/13/best-way-take-notes/&#34;&gt;The best way to take notes&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#the-best-way-to-take-notes&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;记录笔记绝对比不记录要好得多。&lt;/p&gt;
+&lt;p&gt;记录笔记这个动作就会让你思考。&lt;/p&gt;
+&lt;h3 id=&#34;ai&#34;&gt;&lt;a href=&#34;https://www.36kr.com/p/4022493934604166&#34;&gt;被封杀的“捞女教主”，靠 AI 月入百万&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#ai&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;总结来看，美人支招是一个典型的“IP 变现 + AI 壳”案例，技术不是最顶尖的，产品也不够精致，核心是把网红多年沉淀的咨询案例、粉丝信任打包成标准化 AI 产品，再依靠引流 - 转化 - 裂变的运营闭环完成变现。&lt;/p&gt;
+&lt;p&gt;从行业视角看，这个案例给垂直 IP 提供了一条新思路：AI 创业未必一定要拼底层技术，它也可以是原有知识付费业务的产品化升级。这套模式真正的护城河，不在模型本身，而在私域信任资产与长期积累的知识库。对于手握私域流量和垂直内容积累的博主而言，这或许是一条比从零做 AI 产品更现实的路径。&lt;/p&gt;
+&lt;p&gt;私域运营，面对的都是层层筛选后的铁杆粉丝。相对更加容易一些。&lt;/p&gt;
+&lt;p&gt;让我想起之前的微商。现在依然活跃在各大微信群。身边不乏从微信群中看商品，最终下单的朋友。&lt;/p&gt;
+&lt;p&gt;这类私域流量非常依赖个人 IP，产品质量通常参差不齐。&lt;/p&gt;
+&lt;h2 id=&#34;_4&#34;&gt;值得关注的产品 / 工具&lt;a class=&#34;headerlink&#34; href=&#34;#_4&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;h3 id=&#34;_5&#34;&gt;超级在线网页屏保&lt;a class=&#34;headerlink&#34; href=&#34;#_5&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：各种好玩屏保。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://webscreen.net/zh&#34;&gt;https://webscreen.net/zh&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/c2/b0/c2b0df9ded459343ac541a943f5917e7fd341865b439fc60aa85f1a1ea7ba50d.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;3&#34;&gt;挤上 3 号线&lt;a class=&#34;headerlink&#34; href=&#34;#3&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：模拟坐广州 3 号线地铁上车的小游戏。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://3669d814.pinme.dev/&#34;&gt;https://3669d814.pinme.dev/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/8c/ff/8cff3e484f186187b86c4f4f00b1a7dc6bfd73bf664dd27b18b939421ba3aa0b.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;better-sf-symbols&#34;&gt;Better SF Symbols&lt;a class=&#34;headerlink&#34; href=&#34;#better-sf-symbols&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：帮苹果开发者挑选合适的图标。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://sfsymbols.terryhu.workers.dev/&#34;&gt;https://sfsymbols.terryhu.workers.dev/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/05/97/059773671ab2910ea11cd33b2d5347d217602476f0bcf944a68bea2ce9f1dbfd.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;capso&#34;&gt;Capso&lt;a class=&#34;headerlink&#34; href=&#34;#capso&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：开源的 macOS 截图与录屏工具。一个免费、原生的 CleanShot X 替代品，使用 Swift 6.0 和 SwiftUI 构建，支持 macOS 15.0+。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/lzhgus/Capso&#34;&gt;https://github.com/lzhgus/Capso&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://www.awesomemacapp.com/app/capso&#34;&gt;https://www.awesomemacapp.com/app/capso&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/41/17/41176f83f032383501b9324505f069b9722d5114a121d886481e11b836ed7396.gif&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;我用的是 PixPin，免费版的就够用了。追求原生应用的小伙伴，可以尝试 Capso。&lt;/p&gt;
+&lt;h3 id=&#34;_6&#34;&gt;造物矩阵&lt;a class=&#34;headerlink&#34; href=&#34;#_6&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：找到持续创造的个人与组织，以及他们最值得先看的内容。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://zaowujuzhen.com/bip/makers&#34;&gt;https://zaowujuzhen.com/bip/makers&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/29/ad/29adcfe9f35d32469bc4a6f7f1097f9ae1cabc7c0cb17e928148abeed0bb7cdf.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;keepassxc&#34;&gt;KeePassXC&lt;a class=&#34;headerlink&#34; href=&#34;#keepassxc&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：&lt;strong&gt;开源、本地优先、跨平台密码管理器（GPLv3）&lt;/strong&gt;，是 KeePassX 的社区复刻分支（KeePassX 已经停止维护），基于 C++/Qt 开发，Windows/macOS/Linux 原生客户端&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/keepassxreboot/keepassxc&#34;&gt;https://github.com/keepassxreboot/keepassxc&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://keepassxc.org/&#34;&gt;https://keepassxc.org/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/6c/de/6cde8962acb5db7c56fe5b9759ca0bef60a0e56421c137ade999631c45c8b760.jpg&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;我一直在用的是 Bitwarden，它的公共版已经满足我的所有需求：跨平台，支持浏览器和自动填充。如果有极致追求本地优先的小伙伴，建议用 KeePassXC。&lt;/p&gt;
+&lt;h3 id=&#34;zip0&#34;&gt;zip0&lt;a class=&#34;headerlink&#34; href=&#34;#zip0&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：在线影视搜索，找到就直接播放。无需下载，一次搜索多个影视来源。快速查找电影、电视剧、综艺和动漫，比较结果后即可选集播放。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://zip0.com/&#34;&gt;https://zip0.com/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/b6/d8/b6d85b924164f129467a6c5993b8d1d9a6b7a59b8a93139ce2b0e5c57f31f17a.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;rss&#34;&gt;RSS 合集&lt;a class=&#34;headerlink&#34; href=&#34;#rss&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：RSS 是一种主动订阅内容的方式，让你在一个阅读器里看自己关注的资讯、博客、公众号和 YouTube 更新、听播客，没有平台插入的信息流广告；在信息茧房时代，它把选择优质信息源、接触不同观点的主动权交回你手里。把真正值得长期订阅的内容，整理成可以直接导入阅读器的 RSS 合集。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/fuxiaoai/tidings-rss&#34;&gt;https://github.com/fuxiaoai/tidings-rss&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-10-16_06-34-43-2f63d2d3.jpg&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;我现在就基于 Folo 有一套自己喜欢的 RSS 合集。这个主观比较强，还是要按照自己需求来。&lt;/p&gt;</description>
       <link>https://swhl.github.io/latest/weekly/20261010-20261017-weekly/</link>
       <pubDate>Sat, 17 Oct 2026 00:00:00 +0000</pubDate>
       <source url="https://swhl.github.io/latest/feed_rss_created.xml">SWHL</source>
@@ -258,7 +1024,109 @@
       
       
       
-      <description></description>
+      <description>&lt;!-- more --&gt;
+
+&lt;h2 id=&#34;_1&#34;&gt;封面图&lt;a class=&#34;headerlink&#34; href=&#34;#_1&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;figure&gt;
+  &lt;img alt=&#34;电影《明日之战》&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-10-11_09-43-00-0ed0d0bb.png&#34; /&gt;
+&lt;br /&gt;
+&lt;figcaption&gt; 电影《明日之战》&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id=&#34;_2&#34;&gt;本周动态&lt;a class=&#34;headerlink&#34; href=&#34;#_2&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;发布 &lt;code&gt;rapidocr&lt;/code&gt; v3.10.0 版本，修复了诸多问题，并提升性能。详情：&lt;a href=&#34;https://rapidai.github.io/RapidOCRDocs/latest/changelog/v3.10.0/&#34;&gt;更新日志&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;发布 WenDispatch v0.0.6 版本，支持封面上传。安装使用：&lt;a href=&#34;https://chromewebstore.google.com/detail/wendispatch/gcedbdplemlecjmdahpoomibchnfdmld?hl=zh-CN&#34;&gt;link&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;_3&#34;&gt;摘录&lt;a class=&#34;headerlink&#34; href=&#34;#_3&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;h3 id=&#34;_4&#34;&gt;一些感想&lt;a class=&#34;headerlink&#34; href=&#34;#_4&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;我们在职场上是不是也经常犯这个错？总想把自己的意志强加给别人，结果撞得头破血流。其实最高级的控制，是让对方觉得那是他自己的主意。孔子说的：己所不欲，勿施于人。看似简单，却是最难的。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;我们总是想的太多，做的太少。总是以为在假期中可以做很多事情。其实结果往往是：效率很低，甚至很多事情不会开始。&lt;/p&gt;
+&lt;p&gt;这其实是一个循环：你越是「什么都不做」，越是用消遣和娱乐来消磨时间、解除疲劳，你就会越来越感到「对什么都不感兴趣」，从而陷入一个恶性循环里面。&lt;/p&gt;
+&lt;p&gt;反过来，你开始行动，开始去做一些事情，开始从行动里面得到反馈、奖励、获得感，它们就会形成一个强大的动力，为你每一天注入能量和热情。&lt;/p&gt;
+&lt;p&gt;在做的过程中，就能逐渐发现自己的爱好。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;教授他人是最好的学习方法。&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-10-11_10-03-34-a6112c53.png&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;这和我之前读的《费曼思考法》有异曲同工之妙。&lt;/p&gt;
+&lt;p&gt;首先，真知的唯一试金石是“简单”。&lt;/p&gt;
+&lt;p&gt;当你能够用自己的、平实的语言，将一个复杂的概念解释清楚时，它才真正属于你。&lt;/p&gt;
+&lt;p&gt;请将这个标准作为你未来所有学习过程中的自我检验工具，用它来对抗“懂了的错觉”，戳破“熟悉的幻觉”。&lt;/p&gt;
+&lt;p&gt;其次，学习的本质是“主动”。&lt;/p&gt;
+&lt;p&gt;不要再满足于被动地划线、记笔记和反复阅读。&lt;/p&gt;
+&lt;p&gt;请勇敢地合上书本，用“以教为学”的方式，去主动地提取、重构和生成知识。&lt;/p&gt;
+&lt;p&gt;这个过程虽然更费力，但它所带来的回报将是数倍于被动学习的深刻与持久。&lt;/p&gt;
+&lt;p&gt;最后，思考的动力是“乐趣”。&lt;/p&gt;
+&lt;p&gt;请努力在你所做的事情中，找到那个能让你感到兴奋的“谜题”，无论是工作中的一个难题，还是生活中的一个困惑。
+当你把挑战看作游戏，把探索当作冒险时，你的思维将变得前所未有的自由和强大。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;如果你想真正理解某件事情，你就必须把它转化为自己的语言。思考既要在自己的脑子里进行，也要在纸上进行。&lt;/p&gt;
+&lt;p&gt;怎么样做才算是自己的语言呢？是我和他人讲解时，也是按照这件事情来讲，自己也认可，就算是了吗？&lt;/p&gt;
+&lt;p&gt;拿观点来举例，我赞同这个观点，能从自身经历来找到支撑它的论据，这应该就是自己的语言了吧！&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;看到一样新事物、学到一个新东西，第一反应去追问：这个东西我能如何把它用上来？&lt;/p&gt;
+&lt;p&gt;这个习惯很有用。&lt;/p&gt;
+&lt;h3 id=&#34;_5&#34;&gt;&lt;a href=&#34;https://baoyu.io/translations/2026-03-05/the-brand-age-pg&#34;&gt;品牌时代&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#_5&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;技术没有差异后，品牌到底有多大作用？让我想到的是手机代工工厂。他们难道就没有想过做自己的品牌产品吗？还有台积电？&lt;/p&gt;
+&lt;p&gt;还有小米汽车，大家对于小米汽车，第一反应就是互联网出来的，技术并没有那么扎实，品牌发挥的作用更大一些。&lt;/p&gt;
+&lt;h3 id=&#34;ai&#34;&gt;&lt;a href=&#34;https://finance.sina.com.cn/tech/roll/2026-03-12/doc-inhqtcut4879018.shtml&#34;&gt;成都程序员自研车辆违章自动举报程序 AI 识别车牌自动上传&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#ai&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;四川一位程序员，手搓了一个违章停车自动举报 APP，骑车路过的违停车辆，都会自动拍照自动上传到交管系统，奖金就会源源不断进账。待项目成熟就会开放下载，各地网友可凭此赚取收益。&lt;/p&gt;
+&lt;p&gt;技术实现起来并不复杂，这个就是容易被人打。&lt;/p&gt;
+&lt;h3 id=&#34;kagi-small-web-ai&#34;&gt;&lt;a href=&#34;https://www.oschina.net/news/411568&#34;&gt;Kagi 推出“Small Web”移动应用，对抗 AI 内容泛滥&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#kagi-small-web-ai&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;在 AI 生成内容席卷互联网的背景下，搜索引擎公司 Kagi 正在尝试“反潮流”路径。据 TechCrunch 报道，Kagi 正式将其“Small Web”项目扩展至 iOS 和 Android，推出移动端应用，主打“纯人类创作内容”的发现体验。&lt;/p&gt;
+&lt;p&gt;反向操作：构造一个全部为人工创作内容的平台。&lt;/p&gt;
+&lt;p&gt;之前看到一个异曲同工的观点：在线 debug 工程师。这类工程师是有人付费让他们帮自己调 bug。因为大部分代码都是 AI 写的了。AI 实在修改不动了，这时候可以让人类介入。&lt;/p&gt;
+&lt;p&gt;不过，我担心的是：这时候的人能看得过来 AI 写的代码吗？&lt;/p&gt;
+&lt;p&gt;联想到比较火的 AI 陪伴赛道，这个倒是一个蓝海。有很多事，和朋友说太重，和家人说怕担心，和 AI 说倒是一个理想的出口。&lt;/p&gt;
+&lt;h2 id=&#34;_6&#34;&gt;值得关注的产品 / 工具&lt;a class=&#34;headerlink&#34; href=&#34;#_6&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;h3 id=&#34;_7&#34;&gt;墨亭&lt;a class=&#34;headerlink&#34; href=&#34;#_7&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：从本地选择一本想读的书。添进书房后，就能直接打开阅读。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://tingread.cn/&#34;&gt;https://tingread.cn/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-10-11_09-58-42-96c9da82.jpg&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;想要读书，读的方式并不重要。&lt;/p&gt;
+&lt;h3 id=&#34;clip&#34;&gt;clip&lt;a class=&#34;headerlink&#34; href=&#34;#clip&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：简单好用的跨平台 RSS 阅读器 —— 支持 macOS / Windows，专注于快速浏览与阅读。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/clip-rss/clip&#34;&gt;https://github.com/clip-rss/clip&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-10-11_09-55-52-3c904dfe.png&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;市场上不缺 RSS 阅读器，再加之现在 AI 模型能力提升，更多的 RSS 阅读器涌现。真正能解决问题和长期维护的都在少数，大部分都是个人的小玩具。我现在在用的是 Folo。优点是移动端、PC 端和网页端自动同步。&lt;/p&gt;
+&lt;h3 id=&#34;-&#34;&gt;小猫开源- 在线考试系统&lt;a class=&#34;headerlink&#34; href=&#34;#-&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：适用于中小型企业：候选人扫码答题，面试官提前了解候选人的基础能力；部门内部考试，管理者及时了解员工欠缺的知识。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://gitee.com/qq1247/xmky-exam&#34;&gt;https://gitee.com/qq1247/xmky-exam&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;http://www.xiaomaokaiyuan.com/&#34;&gt;http://www.xiaomaokaiyuan.com/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-10-11_09-54-10-fc6ca742.jpg&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;企业内部想要降本的同时，快速了解员工的欠缺知识，这个系统不失为一个更好的选择。&lt;/p&gt;
+&lt;h3 id=&#34;axwoo&#34;&gt;AXWOO&lt;a class=&#34;headerlink&#34; href=&#34;#axwoo&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：免费，匿名的信息发布平台&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://axwoo.com/&#34;&gt;https://axwoo.com/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-10-11_09-49-36-0ee32be3.jpg&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;这个就像一个大广场，大家都可以来逛逛。&lt;/p&gt;
+&lt;h3 id=&#34;crisp&#34;&gt;Crisp&lt;a class=&#34;headerlink&#34; href=&#34;#crisp&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：一款 macOS 外接显示器控制面板：HiDPI 缩放、DDC 亮度、预设，连 BetterDisplay 和 Lunar 的部分收费功能也免费。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/didriksg/Crisp&#34;&gt;https://github.com/didriksg/Crisp&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://crispmac.app/zh.html&#34;&gt;https://crispmac.app/zh.html&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-10-11_09-46-48-5679271e.jpg&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;macOS 上这三个付费显示器 App，都把最好用的功能锁在了付费版里：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;BetterDisplay：基础功能免费，但灵活的 HiDPI 缩放、EDID 覆写、XDR/HDR 增强、画中画都要 Pro（约 21.99 美元）。&lt;/li&gt;
+&lt;li&gt;Lunar：主打亮度，免费版每天只能调 100 次，自适应亮度要 Pro（约 23 美元）。&lt;/li&gt;
+&lt;li&gt;MonitorControl：真正免费开源，但只做亮度和音量，没有 HiDPI、预设、排列。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Crisp 把灵活的 HiDPI 缩放、DDC 亮度、预设、排列全都给你，没有 Pro 分层、没有授权码、没有每天次数限制，整个 App 以 MIT 协议开源。&lt;/p&gt;
+&lt;h3 id=&#34;veloop&#34;&gt;Veloop&lt;a class=&#34;headerlink&#34; href=&#34;#veloop&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：让本地剪贴板历史自然出现在当前输入位置。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/talentdedcat/Veloop&#34;&gt;https://github.com/talentdedcat/Veloop&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-10-09_22-34-07-80dd26b4.gif&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;据我观察，AI 编程模型能力变强之后，macOS 的剪贴板工具是社区开发最多的，功能都大差不差。&lt;/p&gt;
+&lt;h3 id=&#34;flowpick&#34;&gt;FlowPick&lt;a class=&#34;headerlink&#34; href=&#34;#flowpick&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：隐私优先的免费浏览器扩展，自动检测网页上的 M3U8/HLS, MPD/DASH 流媒体及 MP4, WebM 视频、音频和图片。分片本地合并，全程不上传、无需 FFmpeg。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/ezwebtools/flowpick&#34;&gt;https://github.com/ezwebtools/flowpick&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://flowpick.net/zh-Hans&#34;&gt;https://flowpick.net/zh-Hans&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-10-09_22-13-18-b1fcf312.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;1&#34;&gt;植物大战僵尸 1 在线&lt;a class=&#34;headerlink&#34; href=&#34;#1&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://pvz.heheda.top/&#34;&gt;https://pvz.heheda.top/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-10-09_22-07-08-bcceb19d.jpg&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;最近想着重温这个经典游戏了，找到上面这个在线版本，玩下来体验还不错。同时，我找到了一个 iOS 端的植物大战僵尸 2，发现第 2 部是国内公司二次开发的，试完了几关，发现这个商业化味道太浓了。&lt;/p&gt;
+&lt;p&gt;最直接的就是：倭瓜不能直接获得，需要参与活动，收集碎片之类的来获得。真是服了，果断弃坑了。&lt;/p&gt;</description>
       <link>https://swhl.github.io/latest/weekly/20261004-20261011-weekly/</link>
       <pubDate>Sun, 11 Oct 2026 00:00:00 +0000</pubDate>
       <source url="https://swhl.github.io/latest/feed_rss_created.xml">SWHL</source>
@@ -277,7 +1145,94 @@
       
       
       
-      <description></description>
+      <description>&lt;!-- more --&gt;
+
+&lt;h2 id=&#34;_1&#34;&gt;封面图&lt;a class=&#34;headerlink&#34; href=&#34;#_1&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;figure&gt;
+  &lt;img alt=&#34;电影《变脸》&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-10-02_08-42-00-681983a1.png&#34; /&gt;
+&lt;br /&gt;
+&lt;figcaption&gt; 电影《变脸》&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id=&#34;_2&#34;&gt;本周动态&lt;a class=&#34;headerlink&#34; href=&#34;#_2&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;发布 &lt;a href=&#34;https://github.com/SWHL/WenDispatch&#34;&gt;WenDispatch&lt;/a&gt; （面向中文用户的多平台博客发布助手：一次编辑，便捷发布到多个常用平台） v0.0.6 版本，支持上传封面、添加首部声明和尾部标注以及修复其他小的逻辑问题。目前该版本基本稳定了，已经提交到 Chrome 审核了。&lt;/li&gt;
+&lt;li&gt;RapidOCR 下个版本正在抽空更新着。最近事情比较多，请大家耐心等待。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;_3&#34;&gt;摘录&lt;a class=&#34;headerlink&#34; href=&#34;#_3&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;h3 id=&#34;6&#34;&gt;&lt;a href=&#34;https://www.36kr.com/p/4005799439929475&#34;&gt;中国版巴菲特+芒格双双离世：给了 6 亿女性体面，却没人记得名字&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#6&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;比较有触动的：一个好的搭档，未必是跟你想法完全一样的人，而是能在你冲动时踩一脚刹车、在你犹豫时推你一把的人。&lt;/p&gt;
+&lt;h3 id=&#34;_4&#34;&gt;&lt;a href=&#34;https://www.36kr.com/p/3963176848522629&#34;&gt;如何记住所有学过的知识&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#_4&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;想要真正吃透所学内容，关键只有一个：提取练习。&lt;/p&gt;
+&lt;p&gt;如何进行提取练习&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;坚持自我检测&lt;/li&gt;
+&lt;li&gt;使用闪卡学习工具&lt;/li&gt;
+&lt;li&gt;合上笔记、总结材料，回忆学过的内容&lt;/li&gt;
+&lt;li&gt;围绕学习内容，提出并回答“是什么、怎么样、为什么”&lt;/li&gt;
+&lt;li&gt;借助 AI 生成测试题，摸清自身掌握情况&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;但如果你真的想要记住所学，那么提取练习必须纳入日常学习流程。下面两个方法，可以直接融入你的学习当中。&lt;/p&gt;
+&lt;p&gt;方法一：自由回忆&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;合上书本&lt;/li&gt;
+&lt;li&gt;不看资料，尽可能回忆学过的全部内容&lt;/li&gt;
+&lt;li&gt;对照标准答案查漏补缺&lt;/li&gt;
+&lt;li&gt;分清自己掌握和薄弱的部分&lt;/li&gt;
+&lt;li&gt;重复练习&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;方法二：闪卡训练&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;根据学习内容制作闪卡&lt;/li&gt;
+&lt;li&gt;不偷看答案，如实作答&lt;/li&gt;
+&lt;li&gt;完成自测，核对反馈&lt;/li&gt;
+&lt;li&gt;明确掌握与薄弱知识点&lt;/li&gt;
+&lt;li&gt;重复练习&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;可以借助 AI，我们给它所有的知识点，让它给我们出模拟卷，这样我可以快速查漏补缺。&lt;/p&gt;
+&lt;h3 id=&#34;_5&#34;&gt;&lt;a href=&#34;https://zhuanlan.zhihu.com/p/683509086&#34;&gt;为什么打字总出错？以及应对打字总出错的练习方法&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#_5&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;人体保健的一个基本规律就是，不要过长时间总保持一个固定的姿势。&lt;/p&gt;
+&lt;p&gt;一切人体肢体运动技巧（包括手指）通过练习而增长其技巧水平的最基本规律就是————无数次的重复。包括乐器练习、包括篮球排球足球等等体育运动中“精细的技巧成分”、包括骑自行车和小孩子练习使用筷子等等，当然也包括打字。&lt;/p&gt;
+&lt;p&gt;钢琴家都知道这样一个理论：&lt;strong&gt;提速只能建立在准确的基础之上，准确的击键练习久了，速度也会跟着提升，而错误百出的练习，即使是根本就不在乎有多少错误的击键，其提速的范围也非常有限，对这一点应当有正确的认识：“速度只是准确的副产品”&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;任何一个看似普通的地方，只要你常出错，就应当把这个地方分析出来具体的位置，然后开展专项练习。比如 liang（量）字，常常打成 laing，你就应该对它专门展开慢练。而不要因为这个东西看似太普通而不重视。&lt;/p&gt;
+&lt;p&gt;慢练：&lt;strong&gt;解决打字总是错的问题。一个人把自己想象成弱智，然后把手指轻轻地放在键盘上，这样子开始慢慢练。&lt;/strong&gt;&lt;/p&gt;
+&lt;h3 id=&#34;_6&#34;&gt;书籍《原则》&lt;a class=&#34;headerlink&#34; href=&#34;#_6&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;要更关注发言人的推理过程，而非其结论。在对话中，很常见的情况是，人们会分享其结论，而非他们所得结论背后的逻辑。所以说，人们对自己的烂主意深信不疑的情形屡见不鲜。&lt;/p&gt;
+&lt;p&gt;推理过程总是被我忽略。&lt;/p&gt;
+&lt;h2 id=&#34;_7&#34;&gt;值得关注的产品 / 工具&lt;a class=&#34;headerlink&#34; href=&#34;#_7&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;h3 id=&#34;tinycast&#34;&gt;tinycast&lt;a class=&#34;headerlink&#34; href=&#34;#tinycast&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：Raycast 的 tiny 版，从功能来看，基本实现平替，且可以运行 Raycast 的插件。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/abue-ammar/tinycast&#34;&gt;https://github.com/abue-ammar/tinycast&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-10-02_11-11-40-c20b4fe3.png&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;_8&#34;&gt;彩票概率实验室&lt;a class=&#34;headerlink&#34; href=&#34;#_8&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：等到一等奖需要多久？&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://cpglsys.com/&#34;&gt;https://cpglsys.com/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-10-02_11-09-34-2d9a6bfe.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;reverse-skill&#34;&gt;reverse-skill&lt;a class=&#34;headerlink&#34; href=&#34;#reverse-skill&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：逆向 / 渗透 / 安全技能路由包 — AI 自动路由 · 按需自举工具链 · 自动进化经验库&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/zhaoxuya520/reverse-skill&#34;&gt;https://github.com/zhaoxuya520/reverse-skill&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-10-02_10-28-43-a6f66edc.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;code-beautify&#34;&gt;Code Beautify&lt;a class=&#34;headerlink&#34; href=&#34;#code-beautify&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：在线格式化代码&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://codebeautify.org/&#34;&gt;https://codebeautify.org/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-10-02_10-26-18-b0d4db38.jpg&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;还有一个常用的格式化 json 的在线工具：&lt;a href=&#34;https://jsonformatter.org/&#34;&gt;https://jsonformatter.org/&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id=&#34;temp-mail&#34;&gt;Temp Mail&lt;a class=&#34;headerlink&#34; href=&#34;#temp-mail&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：Temp Mail 提供临时、安全、匿名、免费的一次性电子邮件地址。不用再担心垃圾邮件，广告邮件，黑客和机器人攻击。让您真实的邮箱保持干净和安全。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://temp-mail.org/zh/&#34;&gt;https://temp-mail.org/zh/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-10-02_08-58-41-ff57958b.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;carbon&#34;&gt;Carbon&lt;a class=&#34;headerlink&#34; href=&#34;#carbon&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：生成好看的代码块图。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://carbon.now.sh/&#34;&gt;https://carbon.now.sh/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-10-02_08-57-37-132f676b.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;alternativeto&#34;&gt;AlternativeTo&lt;a class=&#34;headerlink&#34; href=&#34;#alternativeto&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：一个由用户共同创建的免费网站，帮助你找到更好的应用程序和服务。立即注册，帮助他人发现优质应用！&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://alternativeto.net/&#34;&gt;https://alternativeto.net/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-10-02_08-51-47-21a810c7.jpg&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;这个网站不错，我搜了一下 PDF 软件，它竟然有 PDF-XChange Viewer 这款软件（上图）。这个软件是大学时，院长推荐给我的，轻量小巧，Windows 平台必备。&lt;/p&gt;
+&lt;h3 id=&#34;internet-archive&#34;&gt;Internet Archive（网页档案馆）&lt;a class=&#34;headerlink&#34; href=&#34;#internet-archive&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：一个非营利性图书馆，拥有数百万份免费的文本、电影、软件、音乐、网站等内容。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://archive.org/&#34;&gt;https://archive.org/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-10-02_08-56-10-211bdab1.jpg&#34; /&gt;&lt;/p&gt;</description>
       <link>https://swhl.github.io/latest/weekly/20260925-20261002-weekly/</link>
       <pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
       <source url="https://swhl.github.io/latest/feed_rss_created.xml">SWHL</source>
@@ -296,7 +1251,71 @@
       
       
       
-      <description></description>
+      <description>&lt;!-- more --&gt;
+
+&lt;h2 id=&#34;_1&#34;&gt;封面图&lt;a class=&#34;headerlink&#34; href=&#34;#_1&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;figure&gt;
+  &lt;img alt=&#34;电影《末路狂花钱》&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-25_16-41-35-fa21d91a.png&#34; /&gt;
+&lt;br /&gt;
+&lt;figcaption&gt; 电影《末路狂花钱》&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id=&#34;_2&#34;&gt;本周动态&lt;a class=&#34;headerlink&#34; href=&#34;#_2&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://github.com/SWHL/WenDispatch&#34;&gt;WenDispatch&lt;/a&gt; 正式上线 Chrome 插件市场。点击 &lt;a href=&#34;https://chromewebstore.google.com/detail/wendispatch/gcedbdplemlecjmdahpoomibchnfdmld?hl=zh-CN&#34;&gt;link&lt;/a&gt; 即可跳转下载使用。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;_3&#34;&gt;摘录&lt;a class=&#34;headerlink&#34; href=&#34;#_3&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;h3 id=&#34;2015-ai&#34;&gt;&lt;a href=&#34;https://www.oschina.net/news/501954&#34;&gt;「选择无聊的技术」这篇 2015 年的文章，AI 时代突然又火了&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#2015-ai&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;维护一个系统长期运行的成本，远远超过构建它时遇到的任何不便。&lt;/p&gt;
+&lt;h3 id=&#34;_4&#34;&gt;&lt;a href=&#34;https://mp.weixin.qq.com/s/nX2Uxr7ttOzwPDTZF7Rl3A&#34;&gt;盗尸、解剖学与丧葬改革&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#_4&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;盗尸现象源于英国一个非常特殊的背景。1540 年，亨利八世授予理发师和外科医生公会一份皇家特许状，规定他们每年只能获得 4 具尸体用于解剖和解剖学研究，而解剖是医学培训的重要组成部分。解剖被视为亵渎神灵的行为，因为它会危及肉体复活的希望。尸体只能取自那些被绞死的人，因为他们的罪行使他们丧失了获得妥善安葬的权利。两百年后，尽管外科医生的数量大幅增加，但这一规定却只允许他们获得 6 具尸体。&lt;/p&gt;
+&lt;p&gt;因此这个，尸体就变为了商品。&lt;/p&gt;
+&lt;h3 id=&#34;cat-wu-pm-ai&#34;&gt;&lt;a href=&#34;https://baoyu.io/blog/building-agi-pilled-products-cat-wu-head-of-product-claude-code&#34;&gt;Cat Wu 面试了几百个 PM 候选人，几乎没人答对一个问题：AI 产品经理到底应该干什么？&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#cat-wu-pm-ai&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;她给了一个很有画面感的描述：周日晚上出了一个 P0（最高优先级事故），周一又来一个 P0，周一下午来了个 P0000，“你会想，天啊，我居然还为周日那个 P0 担心过。”
+她的应对方式很实际：承认你能做的事有限，睡好觉才能第二天做好决策，暴力排优先级，允许产品不够完美。有些发布确实不够打磨，但只要不影响核心场景，就接受它，等反馈，下个版本修。&lt;/p&gt;
+&lt;p&gt;承认自己能力有限，是一件很难能可贵的事情。&lt;/p&gt;
+&lt;h2 id=&#34;_5&#34;&gt;值得关注的产品 / 工具&lt;a class=&#34;headerlink&#34; href=&#34;#_5&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;h3 id=&#34;pdf&#34;&gt;PDF 爱好者的在线工具&lt;a class=&#34;headerlink&#34; href=&#34;#pdf&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：完全免费、易于使用、丰富的 PDF 处理工具，包括：合并、拆分、压缩、转换、旋转和解锁 PDF 文件，以及给 PDF 文件添加水印的工具等。仅需几秒钟即可完成。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://www.ilovepdf.com/zh-cn&#34;&gt;https://www.ilovepdf.com/zh-cn&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-25_16-45-38-35e66ba8.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;figures4papers&#34;&gt;figures4papers&lt;a class=&#34;headerlink&#34; href=&#34;#figures4papers&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：AI 会议和期刊中绘图脚本&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/ChenLiu-1996/figures4papers&#34;&gt;https://github.com/ChenLiu-1996/figures4papers&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-26_22-06-26-fe3d8b0f.png&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;还有一个制作论文 PPT 的仓库：&lt;a href=&#34;https://github.com/dream-rec/dreampaper&#34;&gt;https://github.com/dream-rec/dreampaper&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id=&#34;brollysh&#34;&gt;brolly.sh&lt;a class=&#34;headerlink&#34; href=&#34;#brollysh&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：纯文本形式的天气预报&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://brolly.sh/forecast/yBmsNNeh&#34;&gt;https://brolly.sh/forecast/yBmsNNeh&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-26_22-10-28-538208e6.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;file-viewer&#34;&gt;File Viewer&lt;a class=&#34;headerlink&#34; href=&#34;#file-viewer&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：Office, PDF, CAD、压缩包与更多文件，一个组件即可预览。浏览器原生、离线优先，让文件留在你的环境里，让体验融入你的产品。&lt;/p&gt;
+&lt;p&gt;项目地址：&lt;a href=&#34;https://github.com/flyfish-dev/file-viewer&#34;&gt;https://github.com/flyfish-dev/file-viewer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://file-viewer.app/&#34;&gt;https://file-viewer.app/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-26_22-12-06-2cd1d31d.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;cuecast&#34;&gt;回演 CueCast&lt;a class=&#34;headerlink&#34; href=&#34;#cuecast&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：在真实业务页面录制操作，沉淀可维护、可重复执行的测试资产。支持从页面、执行计划、API, CI/CD 或 AI 智能体发起回归，结果与历史统一保存在 CueCast。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://www.icuecast.com/index.html&#34;&gt;https://www.icuecast.com/index.html&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-26_22-15-44-98cf5c17.jpg&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;与之对标的就是 Selenium 和 Playwright。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Selenium 是成熟的代码自动化框架，适合具备自动化工程能力的团队。&lt;/li&gt;
+&lt;li&gt;Playwright 是现代端到端测试框架，适合研发与自动化团队构建稳定的代码测试体系。&lt;/li&gt;
+&lt;li&gt;回演 CueCast 是零代码录制回放平台，适合将真实业务流程沉淀为可维护、可回放、可追溯的测试资产。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;how2drawanimals&#34;&gt;How2DrawAnimals&lt;a class=&#34;headerlink&#34; href=&#34;#how2drawanimals&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：画动物的教学视频和分步说明网站。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://how2drawanimals.com/&#34;&gt;https://how2drawanimals.com/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-26_22-45-48-d28b7756.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;sketch-book&#34;&gt;sketch book&lt;a class=&#34;headerlink&#34; href=&#34;#sketch-book&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：好看的素描书&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/MengTo/sketchbook&#34;&gt;https://github.com/MengTo/sketchbook&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://mengto.com/&#34;&gt;https://mengto.com/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-26_22-47-11-e70bb4bb.png&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;shadcn&#34;&gt;Shadcn 管理后台&lt;a class=&#34;headerlink&#34; href=&#34;#shadcn&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：仪表盘用户系统。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/satnaing/shadcn-admin&#34;&gt;https://github.com/satnaing/shadcn-admin&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://shadcn-admin.netlify.app/&#34;&gt;https://shadcn-admin.netlify.app/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-26_22-48-20-ea461892.png&#34; /&gt;&lt;/p&gt;</description>
       <link>https://swhl.github.io/latest/weekly/20260918-20260925-weekly/</link>
       <pubDate>Fri, 25 Sep 2026 00:00:00 +0000</pubDate>
       <source url="https://swhl.github.io/latest/feed_rss_created.xml">SWHL</source>
@@ -315,7 +1334,42 @@
       
       
       
-      <description></description>
+      <description>&lt;!-- more --&gt;
+
+&lt;h3 id=&#34;_1&#34;&gt;更新&lt;a class=&#34;headerlink&#34; href=&#34;#_1&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;如果 Ubuntu 可以满足第二操作系统的需要，优先推荐安装 Ubuntu 系统。原因主要是轻量、快和灵活。Win11 系统里面有内置太多软件，我们删除不了。于我而言，我就需要 VSCode 和 Chrome 浏览器就能解决问题，Ubuntu 是最好的选择了。&lt;/p&gt;
+&lt;h3 id=&#34;_2&#34;&gt;引言&lt;a class=&#34;headerlink&#34; href=&#34;#_2&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;9 月 15 号，苹果发布了 macOS 27 系统。我在自己本上升级到这个版本。当使用 Parallel Desktop 时，发现打不开了。查阅资料才发现，Parallel Desktop 27 版本才能在 macOS 27 上运行。&lt;/p&gt;
+&lt;p&gt;无奈，暂时先放弃这个 Paralle Desktop 软件，即使体验很好。&lt;/p&gt;
+&lt;p&gt;很久之前，我就知道了 VMware Fusion。在 2023 年博通收购 VMware 之后，在 2024 年 5 月宣布 Workstation Pro, Fusion Pro 个人使用免费。同年 11 月 Workstation Pro, Fusion Pro 全部免费，个人 / 教育 / 商用都可以免费用，不再售卖付费许可证。&lt;/p&gt;
+&lt;p&gt;现在，可以重新来考虑这个软件了。经过两天的折腾，VMware + Win11 总算都跑通了。下面是我的一些经验，希望可以帮助到大家。&lt;/p&gt;
+&lt;h3 id=&#34;_3&#34;&gt;在哪里下载安装包？&lt;a class=&#34;headerlink&#34; href=&#34;#_3&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;下载地址：&lt;a href=&#34;https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware+Fusion&amp;amp;displayGroup=VMware+Fusion+26H1&amp;amp;freeDownloads=true&amp;amp;tab=Products&#34;&gt;link&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;注意：需要注册博通账号。&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-19_20-14-59-896f8b8e.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;win11&#34;&gt;Win11 镜像在哪里下载？&lt;a class=&#34;headerlink&#34; href=&#34;#win11&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;官网下载地址：&lt;a href=&#34;https://www.microsoft.com/zh-cn/software-download/windows11&#34;&gt;https://www.microsoft.com/zh-cn/software-download/windows11&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;⚠️注意：我的电脑是 Apple M1 Pro，因此下载的是 Arm64 的。&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-19_20-17-22-9c51651c.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;win11_1&#34;&gt;安装 Win11&lt;a class=&#34;headerlink&#34; href=&#34;#win11_1&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;现在，VMware Fusion 已经安装好，Win11 ISO 已经下载好，ISO 大概 7～8 GB，注意根据官网给出的 SHA256 校验是否下载的完整。&lt;/p&gt;
+&lt;p&gt;在新建并选择 iso 镜像后，一直进不去系统安装程序，这时需要选择一下从 CD/DVD 启动，就可以了。&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-19_20-24-48-f39e9ca2.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;_4&#34;&gt;如何让系统自动适配屏幕？&lt;a class=&#34;headerlink&#34; href=&#34;#_4&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;需要安装 VMware Tools 来实现。&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-19_20-25-55-3da26d83.jpg&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;安装步骤：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;看 Mac 顶部菜单栏，找到 &lt;strong&gt;虚拟机 (Virtual Machine)&lt;/strong&gt; → 点 &lt;strong&gt;安装 VMware Tools&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;Windows 里面会弹出一个 DVD 盘符（VMware Tools 光盘），打开，运行 &lt;code&gt;setup.exe&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;一路【下一步】，选择 &lt;strong&gt;典型安装&lt;/strong&gt;，等待安装完成，&lt;strong&gt;重启 Windows 虚拟机&lt;/strong&gt;。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3 id=&#34;_5&#34;&gt;日常使用建议&lt;a class=&#34;headerlink&#34; href=&#34;#_5&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;用完之后，先正常关闭 Win11 系统，再关闭 VMware Fusion 软件。一般不选挂起，因为 Win11 系统挂起，再启动也不会快多少。&lt;/li&gt;
+&lt;li&gt;虚拟机内存选 6 GB，基本够用。默认是 4 GB。我的电脑是 16 GB。&lt;/li&gt;
+&lt;li&gt;清理 Win11 中不用的软件，关闭不用的更新，具体可以问问大模型。只安装自己必须的有限软件。毕竟虚拟机就是一个临时使用的场景。&lt;/li&gt;
+&lt;/ul&gt;</description>
       <link>https://swhl.github.io/latest/blog/macos-27-install-vmware-fusion-win11/</link>
       <pubDate>Sat, 19 Sep 2026 00:00:00 +0000</pubDate>
       <source url="https://swhl.github.io/latest/feed_rss_created.xml">SWHL</source>
@@ -334,7 +1388,111 @@
       
       
       
-      <description></description>
+      <description>&lt;!-- more --&gt;
+
+&lt;h2 id=&#34;_1&#34;&gt;封面图&lt;a class=&#34;headerlink&#34; href=&#34;#_1&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;figure&gt;
+  &lt;img alt=&#34;电影《犯罪都市》&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-19_19-54-45-60f1b58e.png&#34; /&gt;
+&lt;br /&gt;
+&lt;figcaption&gt; 电影《犯罪都市》&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id=&#34;_2&#34;&gt;本周动态&lt;a class=&#34;headerlink&#34; href=&#34;#_2&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;发布 Chrome 插件：&lt;a href=&#34;https://github.com/SWHL/WenDispatch&#34;&gt;WenDispatch&lt;/a&gt;（正在审核中）。插件定位是：面向中文用户的多平台博客发布助手：一次编辑，便捷发布到多个常用平台。目前仅支持知乎、CSDN、博客园、稀土掘金和公众号。整合自 &lt;a href=&#34;https://github.com/RyanYipeng/SyncCaster&#34;&gt;SyncCaster&lt;/a&gt;、&lt;a href=&#34;https://github.com/wechatsync/Wechatsync&#34;&gt;文章同步助手&lt;/a&gt; 和 &lt;a href=&#34;https://markdown.com.cn/wechat/&#34;&gt;在线 markdown 编辑器&lt;/a&gt;。&lt;/li&gt;
+&lt;li&gt;发布博客：&lt;a href=&#34;https://swhl.github.io/latest/blog/macos-27-install-vmware-fusion-win11/&#34;&gt;macOS 27 安装 VMware Fusion 和 Win11 经验&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;_3&#34;&gt;摘录&lt;a class=&#34;headerlink&#34; href=&#34;#_3&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;h3 id=&#34;_4&#34;&gt;观察&lt;a class=&#34;headerlink&#34; href=&#34;#_4&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;我想在 Windows 系统上安装一个谷歌浏览器，于是就用自带的 Edge 浏览器，在 Bing 中搜了谷歌浏览器安装包。我找到了官网，但是死活找不到下载安装包的链接。同样的，我在 macOS 系统上打开谷歌浏览器官网下载界面，竟然就有安装包的链接。真是朴实无华的商战呢！而且 Edge 是焊死在 windows 中的，不能轻易卸载掉。一招不慎，就可能导致系统某些组件损坏。微软的惯用伎俩，这招真是屡试不爽啊！&lt;/p&gt;
+&lt;h3 id=&#34;_5&#34;&gt;电影《我，许可》&lt;a class=&#34;headerlink&#34; href=&#34;#_5&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;我说，许可呀！&lt;/p&gt;
+&lt;p&gt;痛了是可以哭的，不用非得笑哈！&lt;/p&gt;
+&lt;p&gt;这句台词让我有些触动。从小到大，我们被教育的是要坚强、要勇敢。从来没被教育的是接纳自己的情绪、允许自己的情绪发生、以及最重要的认识和接纳自己。&lt;/p&gt;
+&lt;h3 id=&#34;_6&#34;&gt;&lt;a href=&#34;https://www.36kr.com/p/3959002521779593&#34;&gt;大脑没有变老，只是你在按部就班给它“投毒”&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#_6&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;我们不是老了，而是我们自己给它投毒了。作者给了 5 个伪习惯，我读完还是蛮受启发的。&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;大脑尚未清醒，便已交给了手机&lt;/strong&gt;。这个最典型了。每天睡醒第一件事就是看手机，一是看有没有错过的消息，二是下意识就会打开短视频，朋友圈等等多巴胺的刺激。对策就是：将手机放到离自己远的地方，将手机就是看作一个能打电话的老年机，等清醒过来了，统一查看有无重要消息就可以了。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;习惯多任务并行。&lt;/strong&gt; 任务切换存在隐性代偿成本。每次切换新的任务时，一部分注意力仍会滞留在上一个任务中，永远无法全神贯注做一件事。应对方法：可以主动关闭打扰，一段时间内专注做一件事。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;外包自己的记忆力。&lt;/strong&gt; 不再费心记电话号码，不再心算，赖得在搜索前回忆事实。这些累加起来就构成了“认知卸载“，扼杀了“考试效应”：当信息被直接喂到嘴边时，记忆并不会增强；唯有当你费力去主动提取它时，记忆才会变得牢固。应对方法：动手搜索之前或张口询问之前，都给自己 30 秒时间去努力回忆，哪怕只有一点点，我们也逼着大脑完成了提取尝试，大脑机能在这个过程中就会得到强化。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;哄骗自己睡够五小时就够了。&lt;/strong&gt; 深度睡眠是大脑“清洁工“上岗作业的时候。具体来说：一个被称为“脑部胶质淋巴系统”的排污通路，会负责冲刷在清醒时代堆积的代谢废物，其中包括与认知衰退直接相关的致病蛋白。这套系统绝大部分时间都在睡眠中完成。应对方法：保证充足睡眠至关重要。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;任由自己的社交圈萎缩。&lt;/strong&gt; 越到中年，慢慢地感觉会孤独。职业生涯画上句号、朋友各奔东西、旧同僚渐行渐远。真正的面对面交谈——那种没有预设脚本、需要实时理解对方意图的互动——是一场绝佳的大脑认知锻炼，没有任何手段能够替代。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;没人会在醒来时主动决定去加速大脑的衰老；你只是在太多的时刻选择了那条最省力的捷径，日积月累，便将最终的恶果视为了“不可抗拒的自然规律”。&lt;/p&gt;
+&lt;h3 id=&#34;_7&#34;&gt;&lt;a href=&#34;https://daily.zhihu.com/story/9792407&#34;&gt;为什么牧羊犬能指挥羊群进退？&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#_7&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;自私牧群理论（Selfish herd theory）。这套理论最早是由进化生物学家威廉·汉密尔顿（W.D.Hamilton）在 1971 年一篇题为《自私牧群的几何学》中提出来的。&lt;/p&gt;
+&lt;p&gt;羊之类的群居动物中的每一个个体都是自私的。&lt;/p&gt;
+&lt;p&gt;当羊们聚集在一起时，每一只羊都会本能地往羊群中心移动，以此来降低自己被袭击、吃掉的概率。&lt;/p&gt;
+&lt;p&gt;加之牧羊犬天生自带的本能：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;围猎本能的变体。狗祖先捕猎时，会绕到猎物侧面 / 后方包围。牧羊犬保留了这个：喜欢绕圈、盯着羊群、追移动的东西、控制群体。&lt;/li&gt;
+&lt;li&gt;凝视眼：边牧很典型，会盯着羊，用眼神威慑羊群，让羊不敢乱跑。&lt;/li&gt;
+&lt;li&gt;趋群欲望：天生就像把散开的东西“拢到一起“，看到分散的动物就去聚拢。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;但是牧羊犬真要工作，还需要训练，包括听懂指令、学会克制（不能咬羊、不能吓到母羊和小羊）、判断场景和服从主人。&lt;/p&gt;
+&lt;h3 id=&#34;ai&#34;&gt;&lt;a href=&#34;https://www.huxiu.com/article/4890094.html?f=rss&#34;&gt;乡村教师与 AI&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#ai&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;“如果交给 AI 批改，只要字形大体相近，就会给出正向评价，很难识别笔顺、字体结构上的细节问题，它只看重最终成品，忽视练习过程中养成的坏习惯。”&lt;/p&gt;
+&lt;p&gt;真正的因材施教，需要建立在熟悉学生性格的基础之上。郑妮说，内向敏感的学生犯错后适合温和引导；天性调皮的学生，一味夸奖反而容易滋生骄傲浮躁。&lt;/p&gt;
+&lt;p&gt;人工智能无法识别学生的个体性格差异，输出的是千篇一律的正向话术。学生的性格、当下的情绪、行为背后潜藏的问题，这些细腻的观察与判断，只能依靠朝夕相处的老师去发现。&lt;/p&gt;
+&lt;p&gt;在看到这篇文章前，当前时代下，我并不是很清楚人与人面对面的沟通还有多大的意义。因为现有技术几乎可以解决一切了。现在看来，教育场景中的人文关怀、师生之间的情感联结，是现有技术给不了的。
+我希望后续技术的发展，能够让我们更加有时间去线下面对面交流。&lt;/p&gt;
+&lt;h2 id=&#34;_8&#34;&gt;值得关注的产品 / 工具&lt;a class=&#34;headerlink&#34; href=&#34;#_8&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;h3 id=&#34;pdf-seal-stamp&#34;&gt;pdf-seal-stamp&lt;a class=&#34;headerlink&#34; href=&#34;#pdf-seal-stamp&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：PDF 骑缝章工具 - 基于 Web 的 PDF 骑缝章自动切割与盖章工具&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/foxgaudi/pdf-seal-stamp&#34;&gt;https://github.com/foxgaudi/pdf-seal-stamp&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-19_20-55-05-de734ce5.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;webfem&#34;&gt;Webfem 拼豆图纸生成器&lt;a class=&#34;headerlink&#34; href=&#34;#webfem&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：上传照片即可免费生成拼豆图纸，自动匹配 MARD, COCO、漫漫、盼盼、咪小窝等品牌色号，统计每种颜色的拼豆颗数，并导出可打印的高清图纸。图片仅在当前浏览器处理，无需注册。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://webfem.com/tools/pindou/&#34;&gt;https://webfem.com/tools/pindou/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-19_20-56-25-648dadd5.jpg&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;没搞懂为啥拼豆火了，我之前更喜欢做数独来感受专注的乐趣。&lt;/p&gt;
+&lt;h3 id=&#34;_9&#34;&gt;舒尔特方格&lt;a class=&#34;headerlink&#34; href=&#34;#_9&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：这是一个专注力训练游戏。&lt;/p&gt;
+&lt;p&gt;游戏规则&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;眼睛盯着方格，不要用手指指着读（进阶要求），视线快速扫。&lt;/li&gt;
+&lt;li&gt;按从小到大顺序找到数字：1→2→3……依次念出来。&lt;/li&gt;
+&lt;li&gt;计时！记录完整读完一遍的时间。&lt;/li&gt;
+&lt;li&gt;要求：头部不动，只用眼球转动，不要歪头来回扫整张表。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;提示：每练习一次要换新表格，不要反复用同一张（记住位置就不是练注意力了）&lt;/p&gt;
+&lt;p&gt;参考达标标准（5×5，25 格）&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;儿童 7–12 岁：优秀＜30 秒；合格 30–40 秒；＞45 秒注意力偏弱&lt;/li&gt;
+&lt;li&gt;成年人：优秀＜20 秒；合格 20–30 秒；＞35 秒偏弱&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;练习建议&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;每天 1～3 组，每组之间休息 1 分钟，不要长时间狂练，容易视觉疲劳。&lt;/li&gt;
+&lt;li&gt;循序渐进：先 4×4，熟练后再 5×5, 6×6。&lt;/li&gt;
+&lt;li&gt;坐姿端正，距离表格 30–40 厘米，光线充足。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/Debbl/schulte-grid&#34;&gt;https://github.com/Debbl/schulte-grid&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://schulte-grid.netlify.app/&#34;&gt;https://schulte-grid.netlify.app/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-19_21-11-12-6c4507c6.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;_10&#34;&gt;拍哇哇&lt;a class=&#34;headerlink&#34; href=&#34;#_10&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：境外势力在各地布置了一批「辱 WAWA」厕所路牌。你的任务是拍下箭头确实指向 WAWA 的错位构图，为清理行动留下证据。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://paiwawa.site/&#34;&gt;https://paiwawa.site/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-19_20-58-47-4454bfcb.jpg&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;随着大模型能力的增强，这种有趣的小游戏 / 小工具会越来越多。大家积攒的很多想法，都可以拿出来做一做。这里面肯定有商机，只不过需要慧眼去挖掘。&lt;/p&gt;
+&lt;h3 id=&#34;_11&#34;&gt;殆知阁古代文献&lt;a class=&#34;headerlink&#34; href=&#34;#_11&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：「中国古典文献全文检索引擎」是一个专门用于检索中华传统典籍的现代化搜索平台。我们致力于让古代智慧在数字时代焕发新的光彩，为研究者、学者和传统文化爱好者提供便捷、精准的文献检索服务。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/daizhige-org/daizhigev20/&#34;&gt;https://github.com/daizhige-org/daizhigev20/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://daizhige.org/&#34;&gt;https://daizhige.org/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-19_21-05-04-522ac8bf.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;winboat&#34;&gt;winboat&lt;a class=&#34;headerlink&#34; href=&#34;#winboat&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：在 Linux 中跑 Windows 应用&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/winboat-org/winboat&#34;&gt;https://github.com/winboat-org/winboat&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-19_21-06-52-cf180412.png&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;_12&#34;&gt;人生进阶指南&lt;a class=&#34;headerlink&#34; href=&#34;#_12&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：AI 时代终身学习指南。这是一份持续更新的书稿，从英语这扇具体的门出发，写到 AI 学习、真实项目、创业失败、身体恢复，以及一个普通人怎样把生活一点点交还给自己。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/byoungd/up&#34;&gt;https://github.com/byoungd/up&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://byoungd.github.io/up/&#34;&gt;https://byoungd.github.io/up/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-19_21-13-28-55a76401.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;bloub&#34;&gt;bloub&lt;a class=&#34;headerlink&#34; href=&#34;#bloub&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：一个 SVG 版本的 x.ai 机器人头像：一个填充黑色的形状，在 14 种状态之间变换，两个白色形状作为眼睛，可独立变换，背景为纯色。无动画库。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/jeremy-prt/bloub&#34;&gt;https://github.com/jeremy-prt/bloub&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://bloub.vercel.app/&#34;&gt;https://bloub.vercel.app/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-19_21-15-41-441dc0fa.jpg&#34; /&gt;&lt;/p&gt;</description>
       <link>https://swhl.github.io/latest/weekly/20260912-20260919-weekly/</link>
       <pubDate>Sat, 19 Sep 2026 00:00:00 +0000</pubDate>
       <source url="https://swhl.github.io/latest/feed_rss_created.xml">SWHL</source>
@@ -353,7 +1511,81 @@
       
       
       
-      <description></description>
+      <description>&lt;!-- more --&gt;
+
+&lt;h2 id=&#34;_1&#34;&gt;封面图&lt;a class=&#34;headerlink&#34; href=&#34;#_1&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;figure&gt;
+  &lt;img alt=&#34;电影《我，许可》&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-09_16-36-34-723bd98b.png&#34; /&gt;
+&lt;br /&gt;
+&lt;figcaption&gt; 电影《我，许可》&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id=&#34;_2&#34;&gt;本周动态&lt;a class=&#34;headerlink&#34; href=&#34;#_2&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;发布 &lt;a href=&#34;https://github.com/SWHL/GitPaste&#34;&gt;GitPaste&lt;/a&gt; 三个版本（v0.5.0, v0.6.0 和 v0.6.1），主要是优化上传过程的交互和增加右击删除已插入图像功能。（更新日志：&lt;a href=&#34;https://github.com/SWHL/GitPaste/blob/main/CHANGELOG.md&#34;&gt;changelog&lt;/a&gt;）&lt;/li&gt;
+&lt;li&gt;发布 &lt;a href=&#34;https://github.com/SWHL/markdown-auto-space&#34;&gt;markdown-auto-space&lt;/a&gt; v0.0.9 版本，修复 MAS009 问题诊断未能及时清除的问题。（更新日志：&lt;a href=&#34;https://github.com/SWHL/markdown-auto-space/releases/tag/v0.0.9&#34;&gt;changelog&lt;/a&gt;）&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;_3&#34;&gt;摘录&lt;a class=&#34;headerlink&#34; href=&#34;#_3&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;h3 id=&#34;_4&#34;&gt;受助者恶意&lt;a class=&#34;headerlink&#34; href=&#34;#_4&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;心理学上有个说法，叫做受助者恶意。从惯性思维讲，我们总认为，越是帮助一个人，这个人越会对帮助者感恩戴德，但事实上并非如此，如果给予一个人过多的帮助，对方不仅不会更加珍惜，反而会在潜意识中生发出恶意，演变出对帮助者的轻视、冷淡，甚至攻击。&lt;/p&gt;
+&lt;p&gt;升米恩，斗米仇，异曲同工。&lt;/p&gt;
+&lt;h3 id=&#34;codex-spec-10&#34;&gt;&lt;a href=&#34;https://baoyu.io/blog/2026-04-06/how-openais-codex-team-builds-with-codex&#34;&gt;访谈｜Codex 团队如何用自己的产品构建产品——整个 Spec 只有 10 个要点&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#codex-spec-10&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;产品规划不再是人类先想清楚再写文档，而是人和 AI Agent 一起在代码层面探索可能性。&lt;/p&gt;
+&lt;p&gt;很多时候，和 Agent 探索过程中，就更加清楚了。人的认知毕竟是有限的，而 Agent 则是接入了海量知识的超级大脑。&lt;/p&gt;
+&lt;p&gt;现在可以快速做出 MVP（Minimum Viable Product，最小可行产品），有了这个，之前想不清的事情都可以清楚了，我们也可以快速做出抉择。&lt;/p&gt;
+&lt;h3 id=&#34;protect-your-shed&#34;&gt;&lt;a href=&#34;https://dylanbutler.dev/blog/protect-your-shed/&#34;&gt;Protect Your Shed&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#protect-your-shed&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;The enterprise work taught me how to engineer at scale, but it was the personal projects that kept me an engineer.&lt;/p&gt;
+&lt;p&gt;企业教会了我如何大规模工程，但真正让我一直做工程师的是个人项目。&lt;/p&gt;
+&lt;p&gt;自己就有很多个人项目，很多项目都是 AI 大模型效果很好之前做的。自己很享受做的过程，因此我和他人说的我的爱好是编程，确切来说是打造自己的个人项目。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;Personal projects are where you go to remember that building software is actually fun.&lt;/p&gt;
+&lt;p&gt;个人项目，能让你重新想起：写软件这件事本身其实充满乐趣。&lt;/p&gt;
+&lt;p&gt;其实，这个不仅限于程序员的个人项目。任何个人项目都能让你发现事情本身的乐趣。&lt;/p&gt;
+&lt;h3 id=&#34;17-5-985&#34;&gt;&lt;a href=&#34;https://www.guokr.com/article/468797/&#34;&gt;“17 岁工龄 5 年”，提前上班的“超级中学生”快把 985 研究生卷懵了&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#17-5-985&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;2014 年是一个关键的时间节点。经济学者江小涓在博鳌亚洲论坛上指出：“2014 年之前，全球最前沿的大模型约 60% 来自高校；而 2014 年之后，这一比例反转。90% 的前沿大模型由平台大企业提出。”&lt;/p&gt;
+&lt;p&gt;知识生产的中心从大学转移到企业，人才筛选的入口也随之改变。企业开始不再等待大学“生产”人才，而是直接去找人。&lt;/p&gt;
+&lt;p&gt;2025 年，美国数据分析巨头 Palantir 直接面向全球招聘顶尖高中生，并在转正后给出约 119 万元人民币的年薪。&lt;/p&gt;
+&lt;p&gt;真不知是好事，还是坏事。我就担心后续大家还有耐心做一些不那么热门的，但是需要长期投入的研究吗？&lt;/p&gt;
+&lt;h3 id=&#34;ai-slop-ai&#34;&gt;AI Slop (AI 泔水)&lt;a class=&#34;headerlink&#34; href=&#34;#ai-slop-ai&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;在寄希望于借助 AI 致富的人群中，纯粹的创作者少之又少，绝大多数是奔着赚钱来的，所以他们自然就缺乏耐心。而这类人则是“AI slop”（AI 泔水）的主要贡献者，同时也是微信公众号打击的对象，正儿八经的 AI 创作者只能算是池鱼之殃。&lt;/p&gt;
+&lt;p&gt;AI Slop 这个词用得好。一心致富的人是不太可能静下心来打磨作品的。大概率他们自己都不太会看。&lt;/p&gt;
+&lt;h2 id=&#34;_5&#34;&gt;值得关注的产品 / 工具&lt;a class=&#34;headerlink&#34; href=&#34;#_5&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;h3 id=&#34;wapic&#34;&gt;Wapic&lt;a class=&#34;headerlink&#34; href=&#34;#wapic&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：是对 Wapiti 的 C++17 重构实现，面向序列标注任务提供线性链 CRF，SGD-L1 与 L-BFGS/OWL-QN 训练、BMES 解码、批量推理和 Python API。本仓库带有一个中文分词 CRF 模型。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/Ismantic/Wapic&#34;&gt;https://github.com/Ismantic/Wapic&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-10_16-54-50-e9aa252b.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;_6&#34;&gt;汉字编码器&lt;a class=&#34;headerlink&#34; href=&#34;#_6&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：任意文字转换为神秘汉字，随时完整还原。所有处理都在你的浏览器中完成。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://6e2b180d.pinme.dev/&#34;&gt;https://6e2b180d.pinme.dev/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-10_16-47-33-95da315a.jpg&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;让我想起学生时代，有些同学会搞一个独特的字典，加密彼此的通信。&lt;/p&gt;
+&lt;h3 id=&#34;maigret&#34;&gt;Maigret&lt;a class=&#34;headerlink&#34; href=&#34;#maigret&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：仅凭一个用户名，就能在大量站点上查找其账号，并从网页中收集所有可获取的公开信息，为目标人物生成一份档案。无需任何 API 密钥。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/soxoj/maigret&#34;&gt;https://github.com/soxoj/maigret&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://maigret.app/gh&#34;&gt;https://maigret.app/gh&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-10_16-45-00-f0eac2fc.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;c1&#34;&gt;半挂车倒车模拟器 C1&lt;a class=&#34;headerlink&#34; href=&#34;#c1&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://semi-trailer-parking.tankxu.com/&#34;&gt;https://semi-trailer-parking.tankxu.com/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://semi-trailer-parking.tankxu.com/&#34;&gt;https://semi-trailer-parking.tankxu.com/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-10_16-39-37-654ca120.png&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;codesucker&#34;&gt;CodeSucker&lt;a class=&#34;headerlink&#34; href=&#34;#codesucker&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：软著代码整理器。特点：一键生成软著代码审核材料，全程离线、代码不出本机、规范内置、导出前自动校验。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/littleben803/CodeSucker&#34;&gt;https://github.com/littleben803/CodeSucker&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-10_16-37-24-18e74bc1.png&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;ipaste&#34;&gt;iPaste&lt;a class=&#34;headerlink&#34; href=&#34;#ipaste&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：定期导出密码管理器的密钥加密备份，发送到邮箱。所有操作在浏览器本地进行，无服务器参与。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/Lorem3/webecc&#34;&gt;https://github.com/Lorem3/webecc&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://ipaste.pages.dev/&#34;&gt;https://ipaste.pages.dev/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-10_15-15-46-163e6f69.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;swiftlist&#34;&gt;SwiftList&lt;a class=&#34;headerlink&#34; href=&#34;#swiftlist&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：一款基于 .NET 10 (WPF) 打造的超轻量、极速、高度可扩展的 Windows 全局搜索与效率启动工具，是 Everything 和 Listary 的现代化开源替代——通过读取 NTFS USN 日志与 MFT 直接索引本地磁盘，实现毫秒级、低资源占用的检索体验。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/SwiftList/SwiftList&#34;&gt;https://github.com/SwiftList/SwiftList&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://swiftlist.github.io/&#34;&gt;https://swiftlist.github.io/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-10_15-12-47-3afe10a9.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;pdf&#34;&gt;让 PDF 变成扫描件的效果&lt;a class=&#34;headerlink&#34; href=&#34;#pdf&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：直接在浏览器中将 PDF 变成逼真的扫描件。无需真实的物理扫描仪，即可一键添加轻微倾斜、纸张色调、模糊、颗粒噪点、边缘阴影等效果，并导出为基于图像的 PDF。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://makelookscanned.com/zh&#34;&gt;https://makelookscanned.com/zh&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-10_15-09-51-32c190ef.jpg&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;生活中的确有一些场景要用到扫描件。我一般都是用手机拍摄的照片放到 PDF 中，充当扫描件。有几次对方就和我说，你这不是扫描件，需要重新扫描。话说到底是什么场景一定要用扫描件呢？&lt;/p&gt;</description>
       <link>https://swhl.github.io/latest/weekly/20260905-20260911-weekly/</link>
       <pubDate>Fri, 11 Sep 2026 00:00:00 +0000</pubDate>
       <source url="https://swhl.github.io/latest/feed_rss_created.xml">SWHL</source>
@@ -372,7 +1604,93 @@
       
       
       
-      <description></description>
+      <description>&lt;!-- more --&gt;
+
+&lt;h2 id=&#34;_1&#34;&gt;封面图&lt;a class=&#34;headerlink&#34; href=&#34;#_1&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;figure&gt;
+  &lt;img alt=&#34;电影《蜘蛛侠：英雄远征》&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-03_17-29-56-0c84f8a9.png&#34; /&gt;
+&lt;br /&gt;
+&lt;figcaption&gt; 电影《蜘蛛侠：英雄远征》&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id=&#34;_2&#34;&gt;本周动态&lt;a class=&#34;headerlink&#34; href=&#34;#_2&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;支持 giscus 在 mkdocs‑material 实现：跟随站点自动切换明暗主题、同步站点字体，以及自动切换中英语言。详细设置可参见源码：&lt;a href=&#34;https://github.com/SWHL/SWHL.github.io/commit/5b4cb698b7fcccb01ddda29fa3fc17a349d33388&#34;&gt;source&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;在着手优化 RapidOCR 中 &lt;code&gt;lang_type&lt;/code&gt; 混乱问题。（issue &lt;a href=&#34;https://github.com/RapidAI/RapidOCR/issues/729&#34;&gt;#729&lt;/a&gt;）&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;_3&#34;&gt;摘录&lt;a class=&#34;headerlink&#34; href=&#34;#_3&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;h3 id=&#34;_4&#34;&gt;书籍《认知觉醒》周岭&lt;a class=&#34;headerlink&#34; href=&#34;#_4&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;作者引用《这样读书就够了》一书中，赵周提出了读书的三个步骤：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;用自己的语言重述信息，即找到触动自己的信息点；&lt;/li&gt;
+&lt;li&gt;描述自己的相关经验，即关联生活中的其他知识；&lt;/li&gt;
+&lt;li&gt;我的应用，即转化为行动，让自己切实改变。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;这也是深度学习的三个层次。每天我们总是面对海量的信息，内心总是害怕错过什么，可去看却又不知道去看什么。上述就回答了这两个问题。&lt;/p&gt;
+&lt;p&gt;我们只需要找到触动我们的点就行了。哪怕一本书中只有一句话让你有触动也是可以的。&lt;/p&gt;
+&lt;h3 id=&#34;ai-70&#34;&gt;&lt;a href=&#34;https://mp.weixin.qq.com/s/AaGUtq4b9AbmM_HJeE9-xA?scene=334&#34;&gt;让 AI 替人写代码这件事，人类已经尝试了 70 年&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#ai-70&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;之前实现 AI 替人写代码的思路，称为“程序员学徒”：拥有一个明确的知识库（计划库）和一个形式化的推理系统（计划演算）。它的目标是像人类专家一样，通过识别和操纵已知的模式来推理程序。然而，它最终因组合爆炸问题而失败，这正是许多大规模 GOFAI 项目普遍遭遇的脆弱性和可扩展性问题的典型案例。&lt;/p&gt;
+&lt;p&gt;“程序员学徒”思路试图从第一性原理和手工知识库中演绎出程序的语义；而现代 AI 工具则从海量代码数据中统计推断出语义。&lt;/p&gt;
+&lt;p&gt;“程序员学徒”项目正确地指出了目的地，但科学家和工程师最终走了一条截然不同的路（统计机器学习）才到达那里。&lt;/p&gt;
+&lt;h3 id=&#34;x-daxinu1&#34;&gt;来自 X 网友 @daxinu1&lt;a class=&#34;headerlink&#34; href=&#34;#x-daxinu1&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;你若是学习学不尽力，玩又玩不尽兴，没有扎实基础却渴望出类拔萃。&lt;/p&gt;
+&lt;p&gt;看见别人勤奋就焦虑不安，自己行动时却总是“明天再说”。&lt;/p&gt;
+&lt;p&gt;你不甘堕落却又不思进取，既痛恨自己的拖延，又沉迷眼前的安逸。&lt;/p&gt;
+&lt;p&gt;那最后的结果一定是你什么都得不到。&lt;/p&gt;
+&lt;h3 id=&#34;12306&#34;&gt;12306 候补车票订单越早提交，成功概率越大&lt;a class=&#34;headerlink&#34; href=&#34;#12306&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;铁路 12306 按照购票人提交的候补订单生效的时间顺序，由系统自动排队为其兑现。&lt;/p&gt;
+&lt;p&gt;当有退票、改签或增加运力、票额裂解等产生新票额，并与候补订单的日期、车次、区间、席别、购票数量相匹配时，系统会按候补订单排队顺序自动兑现车票，&lt;strong&gt;按照“先到先得”原则将新增的票额优先满足已提交候补订单的购票人。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;旅客越早提交候补订单，提交的“车次 + 日期”组合越多，相当于在多个车次队列中排队，同时在提交候补订单时选择“接受新增列车”，在售票起始阶段、动态调整阶段、敞开发售等各阶段，兑现与候补订单需求相匹配车票的成功率就越高，兑现等待时间也越短。&lt;/p&gt;
+&lt;p&gt;💡小技巧：如果想要保留自己所有的车票记录，12306 官方仅保留 30 天内的购票记录，我们可以给所有的车票开电子发票，这样就会都有记录了。等年终总结时，我们就可以很方便看到一年去了哪些地方了。&lt;/p&gt;
+&lt;p&gt;具体操作：&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-03_22-20-45-b8b98034.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;_5&#34;&gt;书籍《活出乐观的自己》&lt;a class=&#34;headerlink&#34; href=&#34;#_5&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;艾利斯认为，所谓的精神冲突其实只是不合理的信念，他让患者不要再去想自己哪里做错了和哪里不好，而是去想哪里好。&lt;/p&gt;
+&lt;p&gt;让我想到在电影《三傻大闹宝莱坞》中的经典台词：All is well。下面是当时的台词：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;我们村以前有个守夜老人夜巡的时候 他会大喊“All is Well 一切顺利” 我们就睡得很香，后来还是发生了被盗情况。原来那守夜人晚上什么都看不见，不过他总是在喊“All is Well 一切顺利”，我们就感到安全了。&lt;/p&gt;
+&lt;p&gt;那天我懂了 心很脆弱 你得学会哄它 不管碰到多大困难 告诉你的心 “All is Well 一切顺利”&lt;/p&gt;
+&lt;p&gt;那能解决问题么？&lt;/p&gt;
+&lt;p&gt;不能啊 但你得到了面对问题的勇气 学着点 兄弟 在这里我们将非常需要它&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h3 id=&#34;_6&#34;&gt;&lt;a href=&#34;https://sspai.com/post/108977&#34;&gt;开车期间，司机能不能跟乘客聊天呢？&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#_6&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;犹他大学团队后来还真做了一个研究，对比了司机「和车里乘客聊天」和「免提聊电话」这两种行为 (Drews et al., 2008)。&lt;/p&gt;
+&lt;p&gt;研究表明，&lt;strong&gt;司机和车内乘客闲聊风险很低&lt;/strong&gt;。因为乘客和你同处在一个空间，当前方有突发状况时，乘客会本能地停止说话，让司机全心全意驾驶。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;用电话闲聊就危险多了&lt;/strong&gt;。因为对方无法感知你的实时路况，在你需要全神贯注开车时，对方还会和你正常交流，从而拉扯到你的注意力。&lt;/p&gt;
+&lt;h2 id=&#34;_7&#34;&gt;值得关注的产品 / 工具&lt;a class=&#34;headerlink&#34; href=&#34;#_7&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;h3 id=&#34;_8&#34;&gt;【微信小程序】随形拍&lt;a class=&#34;headerlink&#34; href=&#34;#_8&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：汇集各类人像拍照姿势模板，自拍、外景、氛围感姿势全覆盖，拍照不会摆姿势？打开模板照着摆，轻松拍出氛围感大片。&lt;/p&gt;
+&lt;p&gt;官网：微信搜“随形拍“&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-03_22-33-43-5f633942.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;neko-master&#34;&gt;Neko Master&lt;a class=&#34;headerlink&#34; href=&#34;#neko-master&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：网络流量分析与可视化工具，用于展示与统计本地网关的流量数据。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/foru17/neko-master&#34;&gt;https://github.com/foru17/neko-master&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-03_22-35-53-9685aed0.png&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;_9&#34;&gt;涂色页生成&lt;a class=&#34;headerlink&#34; href=&#34;#_9&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：输入任意主题或上传照片,几秒得到干净、可打印的涂色页。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://trazia.art/zh&#34;&gt;https://trazia.art/zh&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-03_22-37-45-07dcee46.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;uniclipboard&#34;&gt;UniClipboard&lt;a class=&#34;headerlink&#34; href=&#34;#uniclipboard&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：开源、端到端加密的通用剪贴板。文本、图片、文件在 Mac, Windows, Linux, iPhone 与 Android 之间实时同步——无需账号，也不经过任何第三方服务器。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/UniClipboard/UniClipboard&#34;&gt;https://github.com/UniClipboard/UniClipboard&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://www.uniclipboard.app/zh&#34;&gt;https://www.uniclipboard.app/zh&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-03_22-40-57-f0603b7b.png&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;wloc&#34;&gt;wloc&lt;a class=&#34;headerlink&#34; href=&#34;#wloc&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：修改 Apple 网络定位服务 (WiFi/ 基站) 返回的坐标，实现 iOS 网络定位虚拟定位。打开在线选点页面选位置即可生效，无需手动填经纬度。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/Yu9191/wloc/&#34;&gt;https://github.com/Yu9191/wloc/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://wloc-pages.pages.dev/&#34;&gt;https://wloc-pages.pages.dev/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-03_22-42-54-8421f0c6.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;chinese-independent-developer&#34;&gt;chinese-independent-developer&lt;a class=&#34;headerlink&#34; href=&#34;#chinese-independent-developer&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：中国独立开发者项目列表，列出了开发者都在做什么业余项目，不管目的是做到盈利 / 玩票 / 试试看。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/1c7/chinese-independent-developer&#34;&gt;https://github.com/1c7/chinese-independent-developer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-03_22-45-48-752e2778.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;filewizard&#34;&gt;filewizard&lt;a class=&#34;headerlink&#34; href=&#34;#filewizard&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：自托管文件转换服务，支持 OCR，翻译等&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/LoredCast/filewizard&#34;&gt;https://github.com/LoredCast/filewizard&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-03_22-47-14-5d39ba74.png&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;_10&#34;&gt;谷歌浏览器书签清理器&lt;a class=&#34;headerlink&#34; href=&#34;#_10&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：不是一个很常规的书签扩展，会把新标签页变成书签整理队列。每次打开新标签页时，它会显示一个保存超过 30 天的旧书签，你可以选择打开、保留或删除，适合慢慢清理长期积累的书签。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/wuxiangcoding/del-or-keep&#34;&gt;https://github.com/wuxiangcoding/del-or-keep&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-03_22-50-10-e4b90ada.png&#34; /&gt;&lt;/p&gt;</description>
       <link>https://swhl.github.io/latest/weekly/20260827-20260904-weekly/</link>
       <pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate>
       <source url="https://swhl.github.io/latest/feed_rss_created.xml">SWHL</source>
@@ -391,7 +1709,86 @@
       
       
       
-      <description></description>
+      <description>&lt;!-- more --&gt;
+
+&lt;h2 id=&#34;_1&#34;&gt;封面图&lt;a class=&#34;headerlink&#34; href=&#34;#_1&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;figure&gt;
+  &lt;img alt=&#34;电影《辩护人》&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-28_08-13-58-2d88ce6d.png&#34; /&gt;
+&lt;br /&gt;
+&lt;figcaption&gt; 电影《辩护人》&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id=&#34;_2&#34;&gt;本周动态&lt;a class=&#34;headerlink&#34; href=&#34;#_2&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;发布博客：&lt;a href=&#34;https://swhl.github.io/latest/blog/vscode-remote-ssh-problem/&#34;&gt;VSCode Remote SSH 插件不要安装 v0.126.0&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;为 Raycast 中 Obisidian 插件增加显示具体搜索内容，定位跳转到关键词所在位置功能。不久之后应该就会上线了 &lt;a href=&#34;https://github.com/raycast/extensions/pull/30150&#34;&gt;PR #30150&lt;/a&gt;。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;_3&#34;&gt;摘录&lt;a class=&#34;headerlink&#34; href=&#34;#_3&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;h3 id=&#34;ai&#34;&gt;&lt;a href=&#34;https://www.piglei.com/articles/a-simple-ai-coding-guide-for-engineers/&#34;&gt;一份关于 AI 编程的简明行为指南&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#ai&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;如何判断自己是不是真的理解某件事？“费曼学习法”——你是否能向其他没有背景的人解释它？&lt;/p&gt;
+&lt;p&gt;我在《认知觉醒》一书中也看到过同样说法。深度学习的开始就是你必须动用已有的知识去解释新知识，当你能够把新学的知识解释清楚时，就意味着把它纳入了自己的知识体系，同时达到了可以教授他人的水平，并可能创造新的知识。&lt;/p&gt;
+&lt;p&gt;《暗时间》的作者刘未鹏说：“教”是最好的“学”，如果一件事你不能讲清楚，十有八九你还没有完全理解。当然，教的最高境界是用最简洁的话让一个外行人明白你讲的东西。&lt;/p&gt;
+&lt;h3 id=&#34;iso&#34;&gt;冷知识：ISO 名称由来&lt;a class=&#34;headerlink&#34; href=&#34;#iso&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;ISO：国际标准化组织（International Organization for Standardization） 是全球各国共同参与的非政府国际组织，专门制定各行各业的国际标准，总部瑞士日内瓦。&lt;/p&gt;
+&lt;p&gt;小知识点：缩写为什么不是 IOS？不是取自英文首字母，来自希腊语 isos，含义 “平等”，所以统一叫 ISO。&lt;/p&gt;
+&lt;h3 id=&#34;ai_1&#34;&gt;&lt;a href=&#34;https://www.wyr.me/post/769&#34;&gt;企业业务本体与 AI 落地&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#ai_1&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;文章中见到了 Agent 在业务中是如何应用的。作者提到的经验非常值得学习。本质上是了解 Agent 擅长哪些事情，可以做到什么程度。企业落地时，让 Agent 先在有限场景尝试，有效果后再逐步扩展。&lt;/p&gt;
+&lt;p&gt;作者给出了在企业业务落地时，各个阶段工具的角色分配：&lt;/p&gt;
+&lt;p&gt;AgentFS 留住对象、规则和项目中学到的经验；多 Agent 把提取、判断和复核拆给不同角色；Workflow 决定哪些步骤可以灵活处理，哪些条件过不了就要停；Tool 和 MCP 连接真实系统；权限与 Human Gate 管住有副作用的动作；回执把当时发生的事情带回来。&lt;/p&gt;
+&lt;h3 id=&#34;ai_2&#34;&gt;&lt;a href=&#34;https://baoyu.io/blog/2026-08-24/ai-native-dev-workflow&#34;&gt;我的 AI 原生开发流程：一个真实案例的完整复盘&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#ai_2&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;文章介绍了作者用 AI 给 App 添加一个新功能的过程记录。其中比较有启发的是：设计文档的重要性。因为每个 session 上下文是有限的。将设计思路让模型沉淀为文档，可以在新开 session 时，快速了解上下文。但是需要注意，文档一定要及时更新。&lt;/p&gt;
+&lt;p&gt;我之前始终都在一个 会话（session）中问所有的问题，随着询问次数的增加，很快发现上下文放不下了。模型虽然会自动压缩，但效果远不如沉淀成文档。&lt;/p&gt;
+&lt;h3 id=&#34;ai_3&#34;&gt;&lt;a href=&#34;https://www.36kr.com/p/3950175530270084&#34;&gt;越会用 AI 的人，学习能力退化得越快&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#ai_3&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;麻省理工媒体实验室去年 6 月的脑电实验里，54 名学生戴着电极帽写作文。用 ChatGPT 那组的神经连接强度垫底，比纯靠自己写的那组最多低了 55%；写完不久，83% 的人连自己文章里的一句话都复述不出来。&lt;/p&gt;
+&lt;p&gt;研究团队给这个现象起了个名字：认知负债。&lt;/p&gt;
+&lt;p&gt;的确如此，自己现在在做事情时，第一反应就是问问 AI，看看它能提供哪些思路，自己完全不会主动思考有哪些可能方案。正确协作的方式应该是：自己先产出一部分思路，再交给 AI 探讨可行性，共同推进工作。&lt;/p&gt;
+&lt;h3 id=&#34;tex-latex&#34;&gt;趣味知识：Tex 和 LaTex&lt;a class=&#34;headerlink&#34; href=&#34;#tex-latex&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;TeX 通常指的是 TeX 排版系统，是由斯坦福大学计算机教授高德纳（Donald Knuth）在 1978 年发布的。TeX 将数学公式视为由“盒子（Boxes）”和“胶水（Glue）”组成，通过精确的数学算法来决定每一个符号、上标、下标和积分号的间距，从而让数字排版达到了手工铅字印刷的巅峰。&lt;/p&gt;
+&lt;p&gt;LaTeX 是美国计算机科学家莱斯利·兰伯特（Leslie Lamport）在 TeX 的基础上，开发了一套更高级的宏包，极大地简化了排版流程，用户不再关心复杂的底层排版逻辑，只需使用诸如 &lt;code&gt;\alpha&lt;/code&gt;、&lt;code&gt;\frac{}{}&lt;/code&gt; 这类直观的文本描述命令，系统就会自动渲染出完美的数学公式。&lt;/p&gt;
+&lt;p&gt;举个例子，下面这个复杂的公式，结合了矩阵、微积分、无穷级数和连分数，如果想要在 Word 中写出来，恐怕要费些功夫。&lt;/p&gt;
+&lt;div class=&#34;arithmatex&#34;&gt;\[ \mathcal{L}_{\text{LaTeX}} = \int_{-\infty}^{+\infty} \begin{pmatrix} \frac{\partial^2 \Psi}{\partial x^2} &amp;amp; \sqrt{1 + \eta^2} \\ \sum_{n=1}^{\infty} \frac{1}{n^s} &amp;amp; \frac{1}{1 + \frac{1}{2 + \frac{1}{3 + \dots}}} \end{pmatrix} e^{-i \omega t} \, dt \]&lt;/div&gt;
+&lt;p&gt;但是用 LaTeX 就简单很多了，直接输入下面这段代码就能渲染出来：&lt;/p&gt;
+&lt;div class=&#34;language-latex highlight&#34;&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;&lt;span id=&#34;__span-0-1&#34;&gt;&lt;a id=&#34;__codelineno-0-1&#34; name=&#34;__codelineno-0-1&#34; href=&#34;#__codelineno-0-1&#34;&gt;&lt;/a&gt;&lt;span class=&#34;sb&#34;&gt;$$&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt; &lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\mathcal&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;{L}_{&lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\text&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;{LaTeX}} &lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt; &lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\int&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;_{&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;-&lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\infty&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;}^{&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;+&lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\infty&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;} &lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\begin&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;{pmatrix} &lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\frac&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;{&lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\partial&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;^&lt;/span&gt;&lt;span class=&#34;m&#34;&gt;2&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt; &lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\Psi&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;}{&lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\partial&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt; x^&lt;/span&gt;&lt;span class=&#34;m&#34;&gt;2&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;} &amp;amp; &lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\sqrt&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;{&lt;/span&gt;&lt;span class=&#34;m&#34;&gt;1&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt; &lt;/span&gt;&lt;span class=&#34;o&#34;&gt;+&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt; &lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\eta&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;^&lt;/span&gt;&lt;span class=&#34;m&#34;&gt;2&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;} &lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\\&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt; &lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\sum&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;_{n&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;m&#34;&gt;1&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;}^{&lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\infty&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;} &lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\frac&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;{&lt;/span&gt;&lt;span class=&#34;m&#34;&gt;1&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;}{n^s} &amp;amp; &lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\frac&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;{&lt;/span&gt;&lt;span class=&#34;m&#34;&gt;1&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;}{&lt;/span&gt;&lt;span class=&#34;m&#34;&gt;1&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt; &lt;/span&gt;&lt;span class=&#34;o&#34;&gt;+&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt; &lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\frac&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;{&lt;/span&gt;&lt;span class=&#34;m&#34;&gt;1&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;}{&lt;/span&gt;&lt;span class=&#34;m&#34;&gt;2&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt; &lt;/span&gt;&lt;span class=&#34;o&#34;&gt;+&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt; &lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\frac&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;{&lt;/span&gt;&lt;span class=&#34;m&#34;&gt;1&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;}{&lt;/span&gt;&lt;span class=&#34;m&#34;&gt;3&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt; &lt;/span&gt;&lt;span class=&#34;o&#34;&gt;+&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt; &lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\dots&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;}}} &lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\end&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;{pmatrix} e^{&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;-&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;i &lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\omega&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt; t} &lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\,&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt; dt &lt;/span&gt;&lt;span class=&#34;s&#34;&gt;$$&lt;/span&gt;
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;p&gt;在线渲染 LaTeX 数学公式网站：&lt;a href=&#34;https://www.latexlive.com/&#34;&gt;https://www.latexlive.com/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Word 自带功能输入 LaTeX 公式步骤 (Windows 系统)&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;按下快捷键 Alt + = 打开 Word 的公式框。&lt;/li&gt;
+&lt;li&gt;在公式框内直接输入你的 LaTeX 代码。&lt;/li&gt;
+&lt;li&gt;可以输入 &lt;code&gt;\alpha&lt;/code&gt; 试试，应该显示 &lt;span class=&#34;arithmatex&#34;&gt;\(\alpha\)&lt;/span&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;_4&#34;&gt;值得关注的产品 / 工具&lt;a class=&#34;headerlink&#34; href=&#34;#_4&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;h3 id=&#34;cybersecurity-projects&#34;&gt;Cybersecurity-Projects&lt;a class=&#34;headerlink&#34; href=&#34;#cybersecurity-projects&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：构建了 70 个项目，涵盖从入门到高级的各个级别，任何人都可以从中学习、拓展、用作参考，甚至直接复制。寓教于乐的网络安全学习&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/CarterPerez-dev/Cybersecurity-Projects&#34;&gt;https://github.com/CarterPerez-dev/Cybersecurity-Projects&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://certgames.com/&#34;&gt;https://certgames.com/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-28_09-51-58-182c28a8.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;_5&#34;&gt;可交互的二维码&lt;a class=&#34;headerlink&#34; href=&#34;#_5&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：将文本变为可以交互的 3D 二维码。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://tree.icqr.com/?q=MDJodHRwczovL3N3aGwuZ2l0aHViLmlvLw&#34;&gt;https://tree.icqr.com/?q=MDJodHRwczovL3N3aGwuZ2l0aHViLmlvLw&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-28_09-56-18-2af1d5cb.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;_6&#34;&gt;线性代数应该这么学&lt;a class=&#34;headerlink&#34; href=&#34;#_6&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：适合已经学过一遍线性代数的读者，口碑极佳，有中文版。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://linear.axler.net/&#34;&gt;https://linear.axler.net/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-28_10-00-48-f8021578.png&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;_7&#34;&gt;在线学钢琴&lt;a class=&#34;headerlink&#34; href=&#34;#_7&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：按你自己的节奏学钢琴。载入你喜欢的乐谱，连接你的数码钢琴，边弹边获得实时指导。没有压力，完全按你自己的节奏。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://midipiano.app/zh/&#34;&gt;https://midipiano.app/zh/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-28_10-01-53-a1be9204.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;3d-3d&#34;&gt;史前 3D 动物博物馆 和 3D 昆虫世界&lt;a class=&#34;headerlink&#34; href=&#34;#3d-3d&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：史前 3D 动物博物馆。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://leon-made-this.work/museum/zh-CN/animals/stegosaurus/&#34;&gt;https://leon-made-this.work/museum/zh-CN/animals/stegosaurus/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-28_10-03-50-52b2a9c5.jpg&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;还有一个 3D 昆虫世界：&lt;a href=&#34;https://insect-world.pages.dev/&#34;&gt;https://insect-world.pages.dev/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-28_10-04-34-e242ed3c.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;_8&#34;&gt;头像生成器&lt;a class=&#34;headerlink&#34; href=&#34;#_8&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;小怪兽头像生成器：&lt;a href=&#34;https://b9b04cdf.pinme.dev/?seed=shy-creature-124&#34;&gt;https://b9b04cdf.pinme.dev/?seed=shy-creature-124&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-28_10-06-25-dbb8fc5c.jpg&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;随机人物肖像生成器：&lt;a href=&#34;https://73f8b456.pinme.dev/?v=1&amp;amp;seed=9OELEXURJD8N&#34;&gt;https://73f8b456.pinme.dev/?v=1&amp;amp;seed=9OELEXURJD8N&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-28_10-06-57-7db09377.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;_9&#34;&gt;移除图像背景&lt;a class=&#34;headerlink&#34; href=&#34;#_9&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：上传图像，移除背景，保存为透明的 PNG 图像。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://rmbg.dev/&#34;&gt;https://rmbg.dev/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-28_10-08-40-3f573288.jpg&#34; /&gt;&lt;/p&gt;</description>
       <link>https://swhl.github.io/latest/weekly/20260821-20260828-weekly/</link>
       <pubDate>Fri, 28 Aug 2026 00:00:00 +0000</pubDate>
       <source url="https://swhl.github.io/latest/feed_rss_created.xml">SWHL</source>
@@ -410,7 +1807,14 @@
       
       
       
-      <description></description>
+      <description>&lt;!-- more --&gt;
+
+&lt;p&gt;VSCode 的远程连接插件 Remote-SSH 在升级到 v0.126.0 时，会遇到以下不能连接问题：&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-26_10-26-11-012a2ffd.png&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;我在 Remote-SSH 仓库 issue 中也看到已经有小伙伴遇到了同样的问题：&lt;a href=&#34;https://github.com/Microsoft/vscode-remote-release/issues/11810&#34;&gt;#11810&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;目前解决方案是降到版本到 v0.124.0。安装指定版本方法如下：&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-26_10-28-32-832e570c.jpg&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;选择 v0.124.0 即可。&lt;/p&gt;</description>
       <link>https://swhl.github.io/latest/blog/vscode-remote-ssh-problem/</link>
       <pubDate>Wed, 26 Aug 2026 00:00:00 +0000</pubDate>
       <source url="https://swhl.github.io/latest/feed_rss_created.xml">SWHL</source>
