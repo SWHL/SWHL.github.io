@@ -1,5 +1,5 @@
 site_name: SWHL
-site_url: https://swhl.github.io/latest/
+site_url: https://swhl.github.io/
 site_author: SWHL
 site_description:
   折腾 AI、OCR 与开源项目，记录工具、阅读和生活
@@ -85,6 +85,8 @@ theme:
       quote: material/format-quote-close
 
 plugins:
+  - mike:
+      canonical_version: latest
   - rss:
         feed_description: "折腾 AI、OCR 与开源项目，记录工具、阅读和生活"
         image: https://github.com/SWHL.png
