@@ -1,14 +1,14 @@
 ---
 title: "找 iOS URL Scheme 太麻烦，所以我做了个索引站"
-canonical_url: "https://swhl.github.io/latest/main/blog/building-an-ios-url-scheme-index/"
-markdown_url: "https://swhl.github.io/latest/main/blog/building-an-ios-url-scheme-index.md"
+canonical_url: "https://swhl.github.io/latest/blog/building-an-ios-url-scheme-index/"
+markdown_url: "https://swhl.github.io/latest/blog/building-an-ios-url-scheme-index.md"
 description: "本篇文章是构建这个站点的 GPT-5.5 撰写的。"
 ---
 
 # 找 iOS URL Scheme 太麻烦，所以我做了个索引站
 
-> Canonical URL: https://swhl.github.io/latest/main/blog/building-an-ios-url-scheme-index/
-> Markdown URL: https://swhl.github.io/latest/main/blog/building-an-ios-url-scheme-index.md
+> Canonical URL: https://swhl.github.io/latest/blog/building-an-ios-url-scheme-index/
+> Markdown URL: https://swhl.github.io/latest/blog/building-an-ios-url-scheme-index.md
 
 <!-- more -->
 

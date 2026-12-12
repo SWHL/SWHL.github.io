@@ -1,14 +1,14 @@
 ---
 title: "写在前面"
-canonical_url: "https://swhl.github.io/latest/main/life/movies/"
-markdown_url: "https://swhl.github.io/latest/main/life/movies.md"
+canonical_url: "https://swhl.github.io/latest/life/movies/"
+markdown_url: "https://swhl.github.io/latest/life/movies.md"
 description: "光影变化间，遇见另一个世界。"
 ---
 
 # 写在前面
 
-> Canonical URL: https://swhl.github.io/latest/main/life/movies/
-> Markdown URL: https://swhl.github.io/latest/main/life/movies.md
+> Canonical URL: https://swhl.github.io/latest/life/movies/
+> Markdown URL: https://swhl.github.io/latest/life/movies.md
 
 !!! note
 

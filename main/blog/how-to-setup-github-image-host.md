@@ -1,14 +1,14 @@
 ---
 title: "如何使用Github作为博客图床？"
-canonical_url: "https://swhl.github.io/latest/main/blog/how-to-setup-github-image-host/"
-markdown_url: "https://swhl.github.io/latest/main/blog/how-to-setup-github-image-host.md"
+canonical_url: "https://swhl.github.io/latest/blog/how-to-setup-github-image-host/"
+markdown_url: "https://swhl.github.io/latest/blog/how-to-setup-github-image-host.md"
 description: "近来，一直有写周报，遇到一个问题：想将相关资源附上对应的配图。因为有配图，文章更加生动一些。"
 ---
 
 # 如何使用Github作为博客图床？
 
-> Canonical URL: https://swhl.github.io/latest/main/blog/how-to-setup-github-image-host/
-> Markdown URL: https://swhl.github.io/latest/main/blog/how-to-setup-github-image-host.md
+> Canonical URL: https://swhl.github.io/latest/blog/how-to-setup-github-image-host/
+> Markdown URL: https://swhl.github.io/latest/blog/how-to-setup-github-image-host.md
 
 <!-- more -->
 

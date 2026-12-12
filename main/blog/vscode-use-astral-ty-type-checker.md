@@ -1,14 +1,14 @@
 ---
 title: "VSCode 中如何使用 Astral 的 ty 类型检查器"
-canonical_url: "https://swhl.github.io/latest/main/blog/vscode-use-astral-ty-type-checker/"
-markdown_url: "https://swhl.github.io/latest/main/blog/vscode-use-astral-ty-type-checker.md"
+canonical_url: "https://swhl.github.io/latest/blog/vscode-use-astral-ty-type-checker/"
+markdown_url: "https://swhl.github.io/latest/blog/vscode-use-astral-ty-type-checker.md"
 description: "在 12 月 1 号 时，Astral 团队发布了博客：ty 1.0，标志着 ty 这个工具初步步入成熟阶段。对于我来说，1.0 版本也是可以尝鲜使用了。"
 ---
 
 # VSCode 中如何使用 Astral 的 ty 类型检查器
 
-> Canonical URL: https://swhl.github.io/latest/main/blog/vscode-use-astral-ty-type-checker/
-> Markdown URL: https://swhl.github.io/latest/main/blog/vscode-use-astral-ty-type-checker.md
+> Canonical URL: https://swhl.github.io/latest/blog/vscode-use-astral-ty-type-checker/
+> Markdown URL: https://swhl.github.io/latest/blog/vscode-use-astral-ty-type-checker.md
 
 <!-- more -->
 

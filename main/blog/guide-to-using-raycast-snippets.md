@@ -1,14 +1,14 @@
 ---
 title: "使用 Raycast Snippets 指南"
-canonical_url: "https://swhl.github.io/latest/main/blog/guide-to-using-raycast-snippets/"
-markdown_url: "https://swhl.github.io/latest/main/blog/guide-to-using-raycast-snippets.md"
+canonical_url: "https://swhl.github.io/latest/blog/guide-to-using-raycast-snippets/"
+markdown_url: "https://swhl.github.io/latest/blog/guide-to-using-raycast-snippets.md"
 description: "最近从 Alfred 5 换到了 Raycast，本着只用自己必须功能的想法，我就自动忽略了 Raycast 内置的一些功能，有点舍近求远了。我发现其 Snippets 功能正是我需要的。"
 ---
 
 # 使用 Raycast Snippets 指南
 
-> Canonical URL: https://swhl.github.io/latest/main/blog/guide-to-using-raycast-snippets/
-> Markdown URL: https://swhl.github.io/latest/main/blog/guide-to-using-raycast-snippets.md
+> Canonical URL: https://swhl.github.io/latest/blog/guide-to-using-raycast-snippets/
+> Markdown URL: https://swhl.github.io/latest/blog/guide-to-using-raycast-snippets.md
 
 <!-- more -->
 

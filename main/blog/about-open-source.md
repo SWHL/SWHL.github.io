@@ -1,14 +1,14 @@
 ---
 title: "关于开源"
-canonical_url: "https://swhl.github.io/latest/main/blog/about-open-source/"
-markdown_url: "https://swhl.github.io/latest/main/blog/about-open-source.md"
+canonical_url: "https://swhl.github.io/latest/blog/about-open-source/"
+markdown_url: "https://swhl.github.io/latest/blog/about-open-source.md"
 description: "开源随想"
 ---
 
 # 关于开源
 
-> Canonical URL: https://swhl.github.io/latest/main/blog/about-open-source/
-> Markdown URL: https://swhl.github.io/latest/main/blog/about-open-source.md
+> Canonical URL: https://swhl.github.io/latest/blog/about-open-source/
+> Markdown URL: https://swhl.github.io/latest/blog/about-open-source.md
 
 开源随想
 

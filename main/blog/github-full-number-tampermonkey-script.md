@@ -1,14 +1,14 @@
 ---
 title: "让Github Star、Fork 和 Watching 显示完整数字的油猴脚本"
-canonical_url: "https://swhl.github.io/latest/main/blog/github-full-number-tampermonkey-script/"
-markdown_url: "https://swhl.github.io/latest/main/blog/github-full-number-tampermonkey-script.md"
+canonical_url: "https://swhl.github.io/latest/blog/github-full-number-tampermonkey-script/"
+markdown_url: "https://swhl.github.io/latest/blog/github-full-number-tampermonkey-script.md"
 description: "自己有个小习惯，早起会看一下开源项目的 Star 是否有变化。这就像发了条朋友圈，总是去看有没有人点赞一样。"
 ---
 
 # 让Github Star、Fork 和 Watching 显示完整数字的油猴脚本
 
-> Canonical URL: https://swhl.github.io/latest/main/blog/github-full-number-tampermonkey-script/
-> Markdown URL: https://swhl.github.io/latest/main/blog/github-full-number-tampermonkey-script.md
+> Canonical URL: https://swhl.github.io/latest/blog/github-full-number-tampermonkey-script/
+> Markdown URL: https://swhl.github.io/latest/blog/github-full-number-tampermonkey-script.md
 
 <!-- more -->
 

@@ -1,14 +1,14 @@
 ---
 title: "我使用的 RSS 工具链"
-canonical_url: "https://swhl.github.io/latest/main/blog/my-rss-tools/"
-markdown_url: "https://swhl.github.io/latest/main/blog/my-rss-tools.md"
+canonical_url: "https://swhl.github.io/latest/blog/my-rss-tools/"
+markdown_url: "https://swhl.github.io/latest/blog/my-rss-tools.md"
 description: "记录我所使用的 RSS 工具链"
 ---
 
 # 我使用的 RSS 工具链
 
-> Canonical URL: https://swhl.github.io/latest/main/blog/my-rss-tools/
-> Markdown URL: https://swhl.github.io/latest/main/blog/my-rss-tools.md
+> Canonical URL: https://swhl.github.io/latest/blog/my-rss-tools/
+> Markdown URL: https://swhl.github.io/latest/blog/my-rss-tools.md
 
 记录我所使用的 RSS 工具链
 

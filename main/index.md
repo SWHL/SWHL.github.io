@@ -1,14 +1,14 @@
 ---
 title: "你好，我是 SWHL"
-canonical_url: "https://swhl.github.io/latest/main/"
-markdown_url: "https://swhl.github.io/latest/main/index.md"
+canonical_url: "https://swhl.github.io/latest/"
+markdown_url: "https://swhl.github.io/latest/index.md"
 description: "我喜欢开源，喜欢 AI 技术，因为我认为开源和 AI 会为有需要的人带来方便和帮助，也会让这个世界变得更好。"
 ---
 
 # 你好，我是 SWHL
 
-> Canonical URL: https://swhl.github.io/latest/main/
-> Markdown URL: https://swhl.github.io/latest/main/index.md
+> Canonical URL: https://swhl.github.io/latest/
+> Markdown URL: https://swhl.github.io/latest/index.md
 
 <div class="home-hero" markdown>
 

@@ -1,14 +1,14 @@
 ---
 title: "从 Alfred 转到 Raycast"
-canonical_url: "https://swhl.github.io/latest/main/blog/from-alfred-to-raycast/"
-markdown_url: "https://swhl.github.io/latest/main/blog/from-alfred-to-raycast.md"
+canonical_url: "https://swhl.github.io/latest/blog/from-alfred-to-raycast/"
+markdown_url: "https://swhl.github.io/latest/blog/from-alfred-to-raycast.md"
 description: "记录从 Alfred 转到 Raycast 的过程。"
 ---
 
 # 从 Alfred 转到 Raycast
 
-> Canonical URL: https://swhl.github.io/latest/main/blog/from-alfred-to-raycast/
-> Markdown URL: https://swhl.github.io/latest/main/blog/from-alfred-to-raycast.md
+> Canonical URL: https://swhl.github.io/latest/blog/from-alfred-to-raycast/
+> Markdown URL: https://swhl.github.io/latest/blog/from-alfred-to-raycast.md
 
 记录从 Alfred 转到 Raycast 的过程。
 

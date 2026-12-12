@@ -1,14 +1,14 @@
 ---
 title: "论文速读：OvisOCR2"
-canonical_url: "https://swhl.github.io/latest/main/blog/ovisocr2/"
-markdown_url: "https://swhl.github.io/latest/main/blog/ovisocr2.md"
+canonical_url: "https://swhl.github.io/latest/blog/ovisocr2/"
+markdown_url: "https://swhl.github.io/latest/blog/ovisocr2.md"
 description: "论文地址：https://arxiv.org/abs/2607.13639v1"
 ---
 
 # 论文速读：OvisOCR2
 
-> Canonical URL: https://swhl.github.io/latest/main/blog/ovisocr2/
-> Markdown URL: https://swhl.github.io/latest/main/blog/ovisocr2.md
+> Canonical URL: https://swhl.github.io/latest/blog/ovisocr2/
+> Markdown URL: https://swhl.github.io/latest/blog/ovisocr2.md
 
 <!-- more -->
 

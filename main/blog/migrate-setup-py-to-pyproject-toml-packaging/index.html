@@ -12,7 +12,7 @@
         <meta name="author" content="SWHL">
       
       
-        <link rel="canonical" href="https://swhl.github.io/latest/main/blog/migrate-setup-py-to-pyproject-toml-packaging/">
+        <link rel="canonical" href="https://swhl.github.io/latest/blog/migrate-setup-py-to-pyproject-toml-packaging/">
       
       
         <link rel="prev" href="../wechat-input-voice-recognition/">
@@ -156,13 +156,13 @@
     
 
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-  <link rel="alternate" type="text/markdown" href="https://swhl.github.io/latest/main/blog/migrate-setup-py-to-pyproject-toml-packaging.md">
+  <link rel="alternate" type="text/markdown" href="https://swhl.github.io/latest/blog/migrate-setup-py-to-pyproject-toml-packaging.md">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="SWHL">
   <meta property="og:title" content="RapidOCR: 从 setup.py 迁移到 pyproject.toml 打包实践 - SWHL">
   <meta property="og:description" content="自 RapidOCR 有 whl 包以来，一直就使用 setuptools 来打包。在我看来，打包程序需要满足一个硬性条件：自动化版本号。根据 tag 来自动生成版本号。">
-  <meta property="og:url" content="https://swhl.github.io/latest/main/blog/migrate-setup-py-to-pyproject-toml-packaging/">
+  <meta property="og:url" content="https://swhl.github.io/latest/blog/migrate-setup-py-to-pyproject-toml-packaging/">
   
     <meta property="og:image" content="https://github.com/SWHL.png">
   
@@ -182,12 +182,12 @@
   
   <meta name="twitter:title" content="RapidOCR: 从 setup.py 迁移到 pyproject.toml 打包实践 - SWHL">
   <meta name="twitter:description" content="自 RapidOCR 有 whl 包以来，一直就使用 setuptools 来打包。在我看来，打包程序需要满足一个硬性条件：自动化版本号。根据 tag 来自动生成版本号。">
-  <meta name="twitter:url" content="https://swhl.github.io/latest/main/blog/migrate-setup-py-to-pyproject-toml-packaging/">
+  <meta name="twitter:url" content="https://swhl.github.io/latest/blog/migrate-setup-py-to-pyproject-toml-packaging/">
   
     <meta name="twitter:image" content="https://github.com/SWHL.png">
   
   <script type="application/ld+json">
-    {"@context": "https://schema.org", "@type": "BlogPosting", "headline": "RapidOCR: 从 setup.py 迁移到 pyproject.toml 打包实践", "name": "RapidOCR: 从 setup.py 迁移到 pyproject.toml 打包实践", "description": "自 RapidOCR 有 whl 包以来，一直就使用 setuptools 来打包。在我看来，打包程序需要满足一个硬性条件：自动化版本号。根据 tag 来自动生成版本号。", "url": "https://swhl.github.io/latest/main/blog/migrate-setup-py-to-pyproject-toml-packaging/", "inLanguage": "zh-CN", "author": {"@type": "Person", "name": "SWHL", "url": "https://github.com/SWHL", "sameAs": ["https://github.com/SWHL", "https://x.com/_SWHL", "https://space.bilibili.com/129456386", "https://www.youtube.com/@SWHL-W", "https://pypi.org/user/SWHL/"]}, "publisher": {"@type": "Person", "name": "SWHL", "url": "https://swhl.github.io/latest/main"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://swhl.github.io/latest/main/blog/migrate-setup-py-to-pyproject-toml-packaging/"}, "image": "https://github.com/SWHL.png", "datePublished": "2026-06-12T00:00:00+00:00", "dateModified": "2026-06-16T10:07:26", "keywords": "编程", "articleSection": "编程"}
+    {"@context": "https://schema.org", "@type": "BlogPosting", "headline": "RapidOCR: 从 setup.py 迁移到 pyproject.toml 打包实践", "name": "RapidOCR: 从 setup.py 迁移到 pyproject.toml 打包实践", "description": "自 RapidOCR 有 whl 包以来，一直就使用 setuptools 来打包。在我看来，打包程序需要满足一个硬性条件：自动化版本号。根据 tag 来自动生成版本号。", "url": "https://swhl.github.io/latest/blog/migrate-setup-py-to-pyproject-toml-packaging/", "inLanguage": "zh-CN", "author": {"@type": "Person", "name": "SWHL", "url": "https://github.com/SWHL", "sameAs": ["https://github.com/SWHL", "https://x.com/_SWHL", "https://space.bilibili.com/129456386", "https://www.youtube.com/@SWHL-W", "https://pypi.org/user/SWHL/"]}, "publisher": {"@type": "Person", "name": "SWHL", "url": "https://swhl.github.io/latest"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://swhl.github.io/latest/blog/migrate-setup-py-to-pyproject-toml-packaging/"}, "image": "https://github.com/SWHL.png", "datePublished": "2026-06-12T00:00:00+00:00", "dateModified": "2026-06-16T10:07:26", "keywords": "编程", "articleSection": "编程"}
   </script>
 
 <meta name="msvalidate.01" content="1794CFABF8AC58786D5B6A57B8A8AF41">
@@ -242,7 +242,7 @@
     
     <p class="banner">
         🎉 最新周刊：
-        <a href="https://swhl.github.io/latest/main/weekly/20261204-20261211-weekly/" target="_blank" rel="noopener">20261204-20261211 周刊</a>
+        <a href="https://swhl.github.io/latest/weekly/20261204-20261211-weekly/" target="_blank" rel="noopener">20261204-20261211 周刊</a>
     </p>
     
 

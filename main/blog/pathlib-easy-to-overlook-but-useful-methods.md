@@ -1,14 +1,14 @@
 ---
 title: "pathlib库中那些容易被忽略的好用方法"
-canonical_url: "https://swhl.github.io/latest/main/blog/pathlib-easy-to-overlook-but-useful-methods/"
-markdown_url: "https://swhl.github.io/latest/main/blog/pathlib-easy-to-overlook-but-useful-methods.md"
+canonical_url: "https://swhl.github.io/latest/blog/pathlib-easy-to-overlook-but-useful-methods/"
+markdown_url: "https://swhl.github.io/latest/blog/pathlib-easy-to-overlook-but-useful-methods.md"
 description: "这两个方法在 Python 3.5+ 中支持。官方文档：link"
 ---
 
 # pathlib库中那些容易被忽略的好用方法
 
-> Canonical URL: https://swhl.github.io/latest/main/blog/pathlib-easy-to-overlook-but-useful-methods/
-> Markdown URL: https://swhl.github.io/latest/main/blog/pathlib-easy-to-overlook-but-useful-methods.md
+> Canonical URL: https://swhl.github.io/latest/blog/pathlib-easy-to-overlook-but-useful-methods/
+> Markdown URL: https://swhl.github.io/latest/blog/pathlib-easy-to-overlook-but-useful-methods.md
 
 <!-- more -->
 

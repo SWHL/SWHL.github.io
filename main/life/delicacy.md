@@ -1,14 +1,14 @@
 ---
 title: "写在前面"
-canonical_url: "https://swhl.github.io/latest/main/life/delicacy/"
-markdown_url: "https://swhl.github.io/latest/main/life/delicacy.md"
+canonical_url: "https://swhl.github.io/latest/life/delicacy/"
+markdown_url: "https://swhl.github.io/latest/life/delicacy.md"
 description: "唯美食与爱不可辜负。"
 ---
 
 # 写在前面
 
-> Canonical URL: https://swhl.github.io/latest/main/life/delicacy/
-> Markdown URL: https://swhl.github.io/latest/main/life/delicacy.md
+> Canonical URL: https://swhl.github.io/latest/life/delicacy/
+> Markdown URL: https://swhl.github.io/latest/life/delicacy.md
 
 !!! note
 

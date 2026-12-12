@@ -1,14 +1,14 @@
 ---
 title: "论文速读：MonkeyOCRv2"
-canonical_url: "https://swhl.github.io/latest/main/blog/monkeyocrv2/"
-markdown_url: "https://swhl.github.io/latest/main/blog/monkeyocrv2.md"
+canonical_url: "https://swhl.github.io/latest/blog/monkeyocrv2/"
+markdown_url: "https://swhl.github.io/latest/blog/monkeyocrv2.md"
 description: "论文地址：https://arxiv.org/abs/2607.11562"
 ---
 
 # 论文速读：MonkeyOCRv2
 
-> Canonical URL: https://swhl.github.io/latest/main/blog/monkeyocrv2/
-> Markdown URL: https://swhl.github.io/latest/main/blog/monkeyocrv2.md
+> Canonical URL: https://swhl.github.io/latest/blog/monkeyocrv2/
+> Markdown URL: https://swhl.github.io/latest/blog/monkeyocrv2.md
 
 <!-- more -->
 

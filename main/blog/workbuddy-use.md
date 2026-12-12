@@ -1,14 +1,14 @@
 ---
 title: "WorkBuddy 初探"
-canonical_url: "https://swhl.github.io/latest/main/blog/workbuddy-use/"
-markdown_url: "https://swhl.github.io/latest/main/blog/workbuddy-use.md"
+canonical_url: "https://swhl.github.io/latest/blog/workbuddy-use/"
+markdown_url: "https://swhl.github.io/latest/blog/workbuddy-use.md"
 description: "最近没有了公司给的 CodeX 账号，导致一时手上还没有个趁手的工具了。"
 ---
 
 # WorkBuddy 初探
 
-> Canonical URL: https://swhl.github.io/latest/main/blog/workbuddy-use/
-> Markdown URL: https://swhl.github.io/latest/main/blog/workbuddy-use.md
+> Canonical URL: https://swhl.github.io/latest/blog/workbuddy-use/
+> Markdown URL: https://swhl.github.io/latest/blog/workbuddy-use.md
 
 <!-- more -->
 

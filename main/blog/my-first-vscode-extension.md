@@ -1,14 +1,14 @@
 ---
 title: "我开发的第一个 VSCode 插件"
-canonical_url: "https://swhl.github.io/latest/main/blog/my-first-vscode-extension/"
-markdown_url: "https://swhl.github.io/latest/main/blog/my-first-vscode-extension.md"
+canonical_url: "https://swhl.github.io/latest/blog/my-first-vscode-extension/"
+markdown_url: "https://swhl.github.io/latest/blog/my-first-vscode-extension.md"
 description: "记录借助 Cursor 工具开发第一个 VSCode 插件的过程"
 ---
 
 # 我开发的第一个 VSCode 插件
 
-> Canonical URL: https://swhl.github.io/latest/main/blog/my-first-vscode-extension/
-> Markdown URL: https://swhl.github.io/latest/main/blog/my-first-vscode-extension.md
+> Canonical URL: https://swhl.github.io/latest/blog/my-first-vscode-extension/
+> Markdown URL: https://swhl.github.io/latest/blog/my-first-vscode-extension.md
 
 记录借助 Cursor 工具开发第一个 VSCode 插件的过程
 

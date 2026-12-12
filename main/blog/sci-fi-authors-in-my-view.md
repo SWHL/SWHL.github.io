@@ -1,14 +1,14 @@
 ---
 title: "⁣⁠­‌⁣­⁠‌­​⁠⁣⁠­⁣‌­‍​‍​⁣​​​‌‌‍‍­‍‌​‌⁠⁣那些我看过作品的科幻作家"
-canonical_url: "https://swhl.github.io/latest/main/blog/sci-fi-authors-in-my-view/"
-markdown_url: "https://swhl.github.io/latest/main/blog/sci-fi-authors-in-my-view.md"
+canonical_url: "https://swhl.github.io/latest/blog/sci-fi-authors-in-my-view/"
+markdown_url: "https://swhl.github.io/latest/blog/sci-fi-authors-in-my-view.md"
 description: "最近在看姜峯楠的《你一生的故事》。想着将看过他们作品的科幻作家，梳理一下。"
 ---
 
 # ⁣⁠­‌⁣­⁠‌­​⁠⁣⁠­⁣‌­‍​‍​⁣​​​‌‌‍‍­‍‌​‌⁠⁣那些我看过作品的科幻作家
 
-> Canonical URL: https://swhl.github.io/latest/main/blog/sci-fi-authors-in-my-view/
-> Markdown URL: https://swhl.github.io/latest/main/blog/sci-fi-authors-in-my-view.md
+> Canonical URL: https://swhl.github.io/latest/blog/sci-fi-authors-in-my-view/
+> Markdown URL: https://swhl.github.io/latest/blog/sci-fi-authors-in-my-view.md
 
 <!-- more -->
 

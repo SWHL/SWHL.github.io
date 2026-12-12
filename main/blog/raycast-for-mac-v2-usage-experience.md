@@ -1,14 +1,14 @@
 ---
 title: "关于 Raycast for Mac v2 的使用体验"
-canonical_url: "https://swhl.github.io/latest/main/blog/raycast-for-mac-v2-usage-experience/"
-markdown_url: "https://swhl.github.io/latest/main/blog/raycast-for-mac-v2-usage-experience.md"
+canonical_url: "https://swhl.github.io/latest/blog/raycast-for-mac-v2-usage-experience/"
+markdown_url: "https://swhl.github.io/latest/blog/raycast-for-mac-v2-usage-experience.md"
 description: "最近发现了 Raycast 在 Mac 平台上出了 v2 beta 版本。相关更新链接：What's New in Raycast for Mac v2"
 ---
 
 # 关于 Raycast for Mac v2 的使用体验
 
-> Canonical URL: https://swhl.github.io/latest/main/blog/raycast-for-mac-v2-usage-experience/
-> Markdown URL: https://swhl.github.io/latest/main/blog/raycast-for-mac-v2-usage-experience.md
+> Canonical URL: https://swhl.github.io/latest/blog/raycast-for-mac-v2-usage-experience/
+> Markdown URL: https://swhl.github.io/latest/blog/raycast-for-mac-v2-usage-experience.md
 
 <!-- more -->
 

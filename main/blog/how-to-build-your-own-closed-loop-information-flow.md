@@ -1,14 +1,14 @@
 ---
 title: "如何构建自己的信息流闭环？"
-canonical_url: "https://swhl.github.io/latest/main/blog/how-to-build-your-own-closed-loop-information-flow/"
-markdown_url: "https://swhl.github.io/latest/main/blog/how-to-build-your-own-closed-loop-information-flow.md"
+canonical_url: "https://swhl.github.io/latest/blog/how-to-build-your-own-closed-loop-information-flow/"
+markdown_url: "https://swhl.github.io/latest/blog/how-to-build-your-own-closed-loop-information-flow.md"
 description: "记录一下自己是如何处理每天海量的信息的。"
 ---
 
 # 如何构建自己的信息流闭环？
 
-> Canonical URL: https://swhl.github.io/latest/main/blog/how-to-build-your-own-closed-loop-information-flow/
-> Markdown URL: https://swhl.github.io/latest/main/blog/how-to-build-your-own-closed-loop-information-flow.md
+> Canonical URL: https://swhl.github.io/latest/blog/how-to-build-your-own-closed-loop-information-flow/
+> Markdown URL: https://swhl.github.io/latest/blog/how-to-build-your-own-closed-loop-information-flow.md
 
 记录一下自己是如何处理每天海量的信息的。
 

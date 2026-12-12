@@ -1,14 +1,14 @@
 ---
 title: "教，而非告知"
-canonical_url: "https://swhl.github.io/latest/main/blog/teach-dont-tell/"
-markdown_url: "https://swhl.github.io/latest/main/blog/teach-dont-tell.md"
+canonical_url: "https://swhl.github.io/latest/blog/teach-dont-tell/"
+markdown_url: "https://swhl.github.io/latest/blog/teach-dont-tell.md"
 description: "本文讨论的是技术文档写作——更具体地说，是关于编程语言和库的文档编写。"
 ---
 
 # 教，而非告知
 
-> Canonical URL: https://swhl.github.io/latest/main/blog/teach-dont-tell/
-> Markdown URL: https://swhl.github.io/latest/main/blog/teach-dont-tell.md
+> Canonical URL: https://swhl.github.io/latest/blog/teach-dont-tell/
+> Markdown URL: https://swhl.github.io/latest/blog/teach-dont-tell.md
 
 本文讨论的是技术文档写作——更具体地说，是关于编程语言和库的文档编写。
 

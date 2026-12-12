@@ -1,14 +1,14 @@
 ---
 title: "微信输入法正在语音识别功能上狂奔"
-canonical_url: "https://swhl.github.io/latest/main/blog/wechat-input-voice-recognition/"
-markdown_url: "https://swhl.github.io/latest/main/blog/wechat-input-voice-recognition.md"
+canonical_url: "https://swhl.github.io/latest/blog/wechat-input-voice-recognition/"
+markdown_url: "https://swhl.github.io/latest/blog/wechat-input-voice-recognition.md"
 description: "也许微信输入法团队发现了语音输入这个功能有很大潜力成为特色，于是就开始疯狂加码。"
 ---
 
 # 微信输入法正在语音识别功能上狂奔
 
-> Canonical URL: https://swhl.github.io/latest/main/blog/wechat-input-voice-recognition/
-> Markdown URL: https://swhl.github.io/latest/main/blog/wechat-input-voice-recognition.md
+> Canonical URL: https://swhl.github.io/latest/blog/wechat-input-voice-recognition/
+> Markdown URL: https://swhl.github.io/latest/blog/wechat-input-voice-recognition.md
 
 <!-- more -->
 

@@ -1,14 +1,14 @@
 ---
 title: "RapidOCR: 从 setup.py 迁移到 pyproject.toml 打包实践"
-canonical_url: "https://swhl.github.io/latest/main/blog/migrate-setup-py-to-pyproject-toml-packaging/"
-markdown_url: "https://swhl.github.io/latest/main/blog/migrate-setup-py-to-pyproject-toml-packaging.md"
+canonical_url: "https://swhl.github.io/latest/blog/migrate-setup-py-to-pyproject-toml-packaging/"
+markdown_url: "https://swhl.github.io/latest/blog/migrate-setup-py-to-pyproject-toml-packaging.md"
 description: "自 RapidOCR 有 whl 包以来，一直就使用 setuptools 来打包。在我看来，打包程序需要满足一个硬性条件：自动化版本号。根据 tag 来自动生成版本号。"
 ---
 
 # RapidOCR: 从 setup.py 迁移到 pyproject.toml 打包实践
 
-> Canonical URL: https://swhl.github.io/latest/main/blog/migrate-setup-py-to-pyproject-toml-packaging/
-> Markdown URL: https://swhl.github.io/latest/main/blog/migrate-setup-py-to-pyproject-toml-packaging.md
+> Canonical URL: https://swhl.github.io/latest/blog/migrate-setup-py-to-pyproject-toml-packaging/
+> Markdown URL: https://swhl.github.io/latest/blog/migrate-setup-py-to-pyproject-toml-packaging.md
 
 <!-- more -->
 

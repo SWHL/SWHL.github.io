@@ -1,14 +1,14 @@
 ---
 title: "macOS 27 安装 VMware Fusion 和 Win11 经验"
-canonical_url: "https://swhl.github.io/latest/main/blog/macos-27-install-vmware-fusion-win11/"
-markdown_url: "https://swhl.github.io/latest/main/blog/macos-27-install-vmware-fusion-win11.md"
+canonical_url: "https://swhl.github.io/latest/blog/macos-27-install-vmware-fusion-win11/"
+markdown_url: "https://swhl.github.io/latest/blog/macos-27-install-vmware-fusion-win11.md"
 description: "如果 Ubuntu 可以满足第二操作系统的需要，优先推荐安装 Ubuntu 系统。原因主要是轻量、快和灵活。Win11 系统里面有内置太多软件，我们删除不了。于我而言，我就需要 VSCode 和 Chrome 浏览器就能解决问题，Ubuntu 是最好的选择了。"
 ---
 
 # macOS 27 安装 VMware Fusion 和 Win11 经验
 
-> Canonical URL: https://swhl.github.io/latest/main/blog/macos-27-install-vmware-fusion-win11/
-> Markdown URL: https://swhl.github.io/latest/main/blog/macos-27-install-vmware-fusion-win11.md
+> Canonical URL: https://swhl.github.io/latest/blog/macos-27-install-vmware-fusion-win11/
+> Markdown URL: https://swhl.github.io/latest/blog/macos-27-install-vmware-fusion-win11.md
 
 <!-- more -->
 

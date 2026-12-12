@@ -4,8 +4,8 @@
     
     <title>SWHL</title>
     <description>折腾 AI、OCR 与开源项目，记录工具、阅读和生活</description>
-    <link>https://swhl.github.io/latest/main/</link>
-    <atom:link href="https://swhl.github.io/latest/main/feed_rss_updated.xml" rel="self" type="application/rss+xml" />
+    <link>https://swhl.github.io/latest/</link>
+    <atom:link href="https://swhl.github.io/latest/feed_rss_updated.xml" rel="self" type="application/rss+xml" />
 
     
     <managingEditor>SWHL</managingEditor>
@@ -13,8 +13,8 @@
     <language>zh</language>
 
     
-    <pubDate>Fri, 11 Dec 2026 23:21:38 -0000</pubDate>
-    <lastBuildDate>Fri, 11 Dec 2026 23:21:38 -0000</lastBuildDate>
+    <pubDate>Sat, 12 Dec 2026 05:01:11 -0000</pubDate>
+    <lastBuildDate>Sat, 12 Dec 2026 05:01:11 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -25,7 +25,7 @@
     <image>
       <url>https://github.com/SWHL.png</url>
       <title>SWHL</title>
-      <link>https://swhl.github.io/latest/main/</link>
+      <link>https://swhl.github.io/latest/</link>
     </image>
     
 
@@ -42,11 +42,11 @@
       
       
       <description></description>
-      <link>https://swhl.github.io/latest/main/weekly/20261204-20261211-weekly/</link>
+      <link>https://swhl.github.io/latest/weekly/20261204-20261211-weekly/</link>
       <pubDate>Fri, 11 Dec 2026 23:20:57 +0000</pubDate>
-      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
+      <source url="https://swhl.github.io/latest/feed_rss_updated.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/latest/main/weekly/20261204-20261211-weekly/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/weekly/20261204-20261211-weekly/</guid>
       
     </item>
     
@@ -61,11 +61,11 @@
       
       
       <description></description>
-      <link>https://swhl.github.io/latest/main/blog/vscode-use-astral-ty-type-checker/</link>
+      <link>https://swhl.github.io/latest/blog/vscode-use-astral-ty-type-checker/</link>
       <pubDate>Fri, 11 Dec 2026 03:35:55 +0000</pubDate>
-      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
+      <source url="https://swhl.github.io/latest/feed_rss_updated.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/latest/main/blog/vscode-use-astral-ty-type-checker/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/blog/vscode-use-astral-ty-type-checker/</guid>
       
       <enclosure url="https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/ec/13/ec13642b73bb5a6e939da2d63d87e8f6af3bb515e04391c93bec1b39f0b026e5.jpg" type="image/jpeg" length="86757" />
       
@@ -82,11 +82,11 @@
       
       
       <description></description>
-      <link>https://swhl.github.io/latest/main/blog/workbuddy-use/</link>
+      <link>https://swhl.github.io/latest/blog/workbuddy-use/</link>
       <pubDate>Fri, 11 Dec 2026 03:35:55 +0000</pubDate>
-      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
+      <source url="https://swhl.github.io/latest/feed_rss_updated.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/latest/main/blog/workbuddy-use/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/blog/workbuddy-use/</guid>
       
       <enclosure url="https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/c1/f7/c1f75e382b175c775f00ec0f4ea0f5665083d298d73a23b1b75ca2d37b5b1cf8.png" type="image/png" length="198940" />
       
@@ -103,11 +103,11 @@
       
       
       <description></description>
-      <link>https://swhl.github.io/latest/main/weekly/20261120-20261127-weekly/</link>
+      <link>https://swhl.github.io/latest/weekly/20261120-20261127-weekly/</link>
       <pubDate>Fri, 11 Dec 2026 03:35:55 +0000</pubDate>
-      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
+      <source url="https://swhl.github.io/latest/feed_rss_updated.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/latest/main/weekly/20261120-20261127-weekly/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/weekly/20261120-20261127-weekly/</guid>
       
       <enclosure url="https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/c6/5c/c65c3c1ed864da1529e01c8c2d4a1a58267be1e89b62a60e9049299f6126af25.jpg" type="image/jpeg" length="341996" />
       
@@ -124,11 +124,11 @@
       
       
       <description></description>
-      <link>https://swhl.github.io/latest/main/weekly/20261127-20261204-weekly/</link>
+      <link>https://swhl.github.io/latest/weekly/20261127-20261204-weekly/</link>
       <pubDate>Fri, 11 Dec 2026 03:35:55 +0000</pubDate>
-      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
+      <source url="https://swhl.github.io/latest/feed_rss_updated.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/latest/main/weekly/20261127-20261204-weekly/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/weekly/20261127-20261204-weekly/</guid>
       
       <enclosure url="https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/dc/ac/dcac4dd7381343c0c4792a8fc79c42a2f9752a7cba250a5e9e6f4186c4419ff0.jpg" type="image/jpeg" length="126422" />
       
@@ -145,11 +145,11 @@
       
       
       <description>&lt;p&gt;开源随想&lt;/p&gt;</description>
-      <link>https://swhl.github.io/latest/main/blog/about-open-source/</link>
+      <link>https://swhl.github.io/latest/blog/about-open-source/</link>
       <pubDate>Fri, 11 Dec 2026 03:07:16 +0000</pubDate>
-      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
+      <source url="https://swhl.github.io/latest/feed_rss_updated.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/latest/main/blog/about-open-source/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/blog/about-open-source/</guid>
       
     </item>
     
@@ -164,11 +164,11 @@
       
       
       <description>&lt;p&gt;本文讨论的是技术文档写作——更具体地说，是关于编程语言和库的文档编写。&lt;/p&gt;</description>
-      <link>https://swhl.github.io/latest/main/blog/teach-dont-tell/</link>
+      <link>https://swhl.github.io/latest/blog/teach-dont-tell/</link>
       <pubDate>Fri, 11 Dec 2026 03:07:16 +0000</pubDate>
-      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
+      <source url="https://swhl.github.io/latest/feed_rss_updated.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/latest/main/blog/teach-dont-tell/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/blog/teach-dont-tell/</guid>
       
     </item>
     
@@ -183,11 +183,11 @@
       
       
       <description>&lt;p&gt;作为深度学习工程师，我们经常面临一个问题：如何在 Apple 设备上高效地部署已有的 ONNX 模型？本文将深入探讨两种主要方案，并通过实际测试给出详细的性能和精度对比。&lt;/p&gt;</description>
-      <link>https://swhl.github.io/latest/main/blog/accelerate-onnx-models-with-coreml-on-macos/</link>
+      <link>https://swhl.github.io/latest/blog/accelerate-onnx-models-with-coreml-on-macos/</link>
       <pubDate>Fri, 11 Dec 2026 03:07:16 +0000</pubDate>
-      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
+      <source url="https://swhl.github.io/latest/feed_rss_updated.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/latest/main/blog/accelerate-onnx-models-with-coreml-on-macos/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/blog/accelerate-onnx-models-with-coreml-on-macos/</guid>
       
     </item>
     
@@ -202,11 +202,11 @@
       
       
       <description></description>
-      <link>https://swhl.github.io/latest/main/blog/pathlib-easy-to-overlook-but-useful-methods/</link>
+      <link>https://swhl.github.io/latest/blog/pathlib-easy-to-overlook-but-useful-methods/</link>
       <pubDate>Fri, 11 Dec 2026 03:07:16 +0000</pubDate>
-      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
+      <source url="https://swhl.github.io/latest/feed_rss_updated.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/latest/main/blog/pathlib-easy-to-overlook-but-useful-methods/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/blog/pathlib-easy-to-overlook-but-useful-methods/</guid>
       
     </item>
     
@@ -221,11 +221,11 @@
       
       
       <description>&lt;p&gt;记录从 Alfred 转到 Raycast 的过程。&lt;/p&gt;</description>
-      <link>https://swhl.github.io/latest/main/blog/from-alfred-to-raycast/</link>
+      <link>https://swhl.github.io/latest/blog/from-alfred-to-raycast/</link>
       <pubDate>Fri, 11 Dec 2026 03:07:16 +0000</pubDate>
-      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
+      <source url="https://swhl.github.io/latest/feed_rss_updated.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/latest/main/blog/from-alfred-to-raycast/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/blog/from-alfred-to-raycast/</guid>
       
     </item>
     
@@ -240,11 +240,11 @@
       
       
       <description></description>
-      <link>https://swhl.github.io/latest/main/blog/gitpaste-light-alternative-to-vs-picgo/</link>
+      <link>https://swhl.github.io/latest/blog/gitpaste-light-alternative-to-vs-picgo/</link>
       <pubDate>Fri, 11 Dec 2026 03:07:16 +0000</pubDate>
-      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
+      <source url="https://swhl.github.io/latest/feed_rss_updated.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/latest/main/blog/gitpaste-light-alternative-to-vs-picgo/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/blog/gitpaste-light-alternative-to-vs-picgo/</guid>
       
     </item>
     
@@ -259,11 +259,11 @@
       
       
       <description>&lt;p&gt;推荐自己在 macOS 上常用的小软件&lt;/p&gt;</description>
-      <link>https://swhl.github.io/latest/main/blog/best-macos-apps/</link>
+      <link>https://swhl.github.io/latest/blog/best-macos-apps/</link>
       <pubDate>Fri, 11 Dec 2026 03:07:16 +0000</pubDate>
-      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
+      <source url="https://swhl.github.io/latest/feed_rss_updated.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/latest/main/blog/best-macos-apps/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/blog/best-macos-apps/</guid>
       
     </item>
     
@@ -278,11 +278,11 @@
       
       
       <description>&lt;p&gt;记录借助 Cursor 工具开发第一个 VSCode 插件的过程&lt;/p&gt;</description>
-      <link>https://swhl.github.io/latest/main/blog/my-first-vscode-extension/</link>
+      <link>https://swhl.github.io/latest/blog/my-first-vscode-extension/</link>
       <pubDate>Fri, 11 Dec 2026 03:07:16 +0000</pubDate>
-      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
+      <source url="https://swhl.github.io/latest/feed_rss_updated.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/latest/main/blog/my-first-vscode-extension/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/blog/my-first-vscode-extension/</guid>
       
     </item>
     
@@ -297,11 +297,11 @@
       
       
       <description>&lt;p&gt;记录我所使用的 RSS 工具链&lt;/p&gt;</description>
-      <link>https://swhl.github.io/latest/main/blog/my-rss-tools/</link>
+      <link>https://swhl.github.io/latest/blog/my-rss-tools/</link>
       <pubDate>Fri, 11 Dec 2026 03:07:16 +0000</pubDate>
-      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
+      <source url="https://swhl.github.io/latest/feed_rss_updated.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/latest/main/blog/my-rss-tools/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/blog/my-rss-tools/</guid>
       
     </item>
     
@@ -316,11 +316,11 @@
       
       
       <description></description>
-      <link>https://swhl.github.io/latest/main/blog/my-obsidian-plugins/</link>
+      <link>https://swhl.github.io/latest/blog/my-obsidian-plugins/</link>
       <pubDate>Fri, 11 Dec 2026 03:07:16 +0000</pubDate>
-      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
+      <source url="https://swhl.github.io/latest/feed_rss_updated.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/latest/main/blog/my-obsidian-plugins/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/blog/my-obsidian-plugins/</guid>
       
     </item>
     
@@ -335,11 +335,11 @@
       
       
       <description>&lt;p&gt;记录如何配置 Raycast 来快速其窗口中搜索 Obsidian 中的笔记。&lt;/p&gt;</description>
-      <link>https://swhl.github.io/latest/main/blog/raycast-with-obsidian/</link>
+      <link>https://swhl.github.io/latest/blog/raycast-with-obsidian/</link>
       <pubDate>Fri, 11 Dec 2026 03:07:16 +0000</pubDate>
-      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
+      <source url="https://swhl.github.io/latest/feed_rss_updated.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/latest/main/blog/raycast-with-obsidian/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/blog/raycast-with-obsidian/</guid>
       
     </item>
     
@@ -354,11 +354,11 @@
       
       
       <description>&lt;p&gt;记录日常使用到的 VSCode 插件&lt;/p&gt;</description>
-      <link>https://swhl.github.io/latest/main/blog/my-vscode-plugins/</link>
+      <link>https://swhl.github.io/latest/blog/my-vscode-plugins/</link>
       <pubDate>Fri, 11 Dec 2026 03:07:16 +0000</pubDate>
-      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
+      <source url="https://swhl.github.io/latest/feed_rss_updated.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/latest/main/blog/my-vscode-plugins/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/blog/my-vscode-plugins/</guid>
       
     </item>
     
@@ -373,11 +373,11 @@
       
       
       <description>&lt;p&gt;推荐自己在 Windows 上常用的小软件&lt;/p&gt;</description>
-      <link>https://swhl.github.io/latest/main/blog/best-windows-apps/</link>
+      <link>https://swhl.github.io/latest/blog/best-windows-apps/</link>
       <pubDate>Fri, 11 Dec 2026 03:07:16 +0000</pubDate>
-      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
+      <source url="https://swhl.github.io/latest/feed_rss_updated.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/latest/main/blog/best-windows-apps/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/blog/best-windows-apps/</guid>
       
     </item>
     
@@ -392,11 +392,11 @@
       
       
       <description></description>
-      <link>https://swhl.github.io/latest/main/weekly/20261115-20261122-weekly/</link>
+      <link>https://swhl.github.io/latest/weekly/20261115-20261122-weekly/</link>
       <pubDate>Sun, 22 Nov 2026 00:00:02 +0000</pubDate>
-      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
+      <source url="https://swhl.github.io/latest/feed_rss_updated.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/latest/main/weekly/20261115-20261122-weekly/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/weekly/20261115-20261122-weekly/</guid>
       
     </item>
     
@@ -411,11 +411,11 @@
       
       
       <description></description>
-      <link>https://swhl.github.io/latest/main/weekly/20261107-20261114-weekly/</link>
+      <link>https://swhl.github.io/latest/weekly/20261107-20261114-weekly/</link>
       <pubDate>Sat, 14 Nov 2026 00:15:46 +0000</pubDate>
-      <source url="https://swhl.github.io/latest/main/feed_rss_updated.xml">SWHL</source>
+      <source url="https://swhl.github.io/latest/feed_rss_updated.xml">SWHL</source>
       
-      <guid isPermaLink="true">https://swhl.github.io/latest/main/weekly/20261107-20261114-weekly/</guid>
+      <guid isPermaLink="true">https://swhl.github.io/latest/weekly/20261107-20261114-weekly/</guid>
       
     </item>
     

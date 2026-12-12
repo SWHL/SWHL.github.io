@@ -1,14 +1,14 @@
 ---
 title: "VS Code 自用插件汇总"
-canonical_url: "https://swhl.github.io/latest/main/blog/my-vscode-plugins/"
-markdown_url: "https://swhl.github.io/latest/main/blog/my-vscode-plugins.md"
+canonical_url: "https://swhl.github.io/latest/blog/my-vscode-plugins/"
+markdown_url: "https://swhl.github.io/latest/blog/my-vscode-plugins.md"
 description: "记录日常使用到的 VSCode 插件"
 ---
 
 # VS Code 自用插件汇总
 
-> Canonical URL: https://swhl.github.io/latest/main/blog/my-vscode-plugins/
-> Markdown URL: https://swhl.github.io/latest/main/blog/my-vscode-plugins.md
+> Canonical URL: https://swhl.github.io/latest/blog/my-vscode-plugins/
+> Markdown URL: https://swhl.github.io/latest/blog/my-vscode-plugins.md
 
 记录日常使用到的 VSCode 插件
 

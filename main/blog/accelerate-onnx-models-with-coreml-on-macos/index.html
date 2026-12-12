@@ -12,7 +12,7 @@
         <meta name="author" content="SWHL">
       
       
-        <link rel="canonical" href="https://swhl.github.io/latest/main/blog/accelerate-onnx-models-with-coreml-on-macos/">
+        <link rel="canonical" href="https://swhl.github.io/latest/blog/accelerate-onnx-models-with-coreml-on-macos/">
       
       
         <link rel="prev" href="../pathlib-easy-to-overlook-but-useful-methods/">
@@ -156,13 +156,13 @@
     
 
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-  <link rel="alternate" type="text/markdown" href="https://swhl.github.io/latest/main/blog/accelerate-onnx-models-with-coreml-on-macos.md">
+  <link rel="alternate" type="text/markdown" href="https://swhl.github.io/latest/blog/accelerate-onnx-models-with-coreml-on-macos.md">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="SWHL">
   <meta property="og:title" content="在 macOS 上使用 CoreML 加速 ONNX 模型推理：完全指南 - SWHL">
   <meta property="og:description" content="作为深度学习工程师，我们经常面临一个问题：如何在 Apple 设备上高效地部署已有的 ONNX 模型？本文将深入探讨两种主要方案，并通过实际测试给出详细的性能和精度对比。">
-  <meta property="og:url" content="https://swhl.github.io/latest/main/blog/accelerate-onnx-models-with-coreml-on-macos/">
+  <meta property="og:url" content="https://swhl.github.io/latest/blog/accelerate-onnx-models-with-coreml-on-macos/">
   
     <meta property="og:image" content="https://github.com/SWHL.png">
   
@@ -182,12 +182,12 @@
   
   <meta name="twitter:title" content="在 macOS 上使用 CoreML 加速 ONNX 模型推理：完全指南 - SWHL">
   <meta name="twitter:description" content="作为深度学习工程师，我们经常面临一个问题：如何在 Apple 设备上高效地部署已有的 ONNX 模型？本文将深入探讨两种主要方案，并通过实际测试给出详细的性能和精度对比。">
-  <meta name="twitter:url" content="https://swhl.github.io/latest/main/blog/accelerate-onnx-models-with-coreml-on-macos/">
+  <meta name="twitter:url" content="https://swhl.github.io/latest/blog/accelerate-onnx-models-with-coreml-on-macos/">
   
     <meta name="twitter:image" content="https://github.com/SWHL.png">
   
   <script type="application/ld+json">
-    {"@context": "https://schema.org", "@type": "BlogPosting", "headline": "在 macOS 上使用 CoreML 加速 ONNX 模型推理：完全指南", "name": "在 macOS 上使用 CoreML 加速 ONNX 模型推理：完全指南", "description": "作为深度学习工程师，我们经常面临一个问题：如何在 Apple 设备上高效地部署已有的 ONNX 模型？本文将深入探讨两种主要方案，并通过实际测试给出详细的性能和精度对比。", "url": "https://swhl.github.io/latest/main/blog/accelerate-onnx-models-with-coreml-on-macos/", "inLanguage": "zh-CN", "author": {"@type": "Person", "name": "SWHL", "url": "https://github.com/SWHL", "sameAs": ["https://github.com/SWHL", "https://x.com/_SWHL", "https://space.bilibili.com/129456386", "https://www.youtube.com/@SWHL-W", "https://pypi.org/user/SWHL/"]}, "publisher": {"@type": "Person", "name": "SWHL", "url": "https://swhl.github.io/latest/main"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://swhl.github.io/latest/main/blog/accelerate-onnx-models-with-coreml-on-macos/"}, "image": "https://github.com/SWHL.png", "datePublished": "2026-03-01T00:00:00+00:00", "dateModified": "2026-12-11T11:07:16", "keywords": "ONNXRuntime, CoreML, 编程", "articleSection": "编程"}
+    {"@context": "https://schema.org", "@type": "BlogPosting", "headline": "在 macOS 上使用 CoreML 加速 ONNX 模型推理：完全指南", "name": "在 macOS 上使用 CoreML 加速 ONNX 模型推理：完全指南", "description": "作为深度学习工程师，我们经常面临一个问题：如何在 Apple 设备上高效地部署已有的 ONNX 模型？本文将深入探讨两种主要方案，并通过实际测试给出详细的性能和精度对比。", "url": "https://swhl.github.io/latest/blog/accelerate-onnx-models-with-coreml-on-macos/", "inLanguage": "zh-CN", "author": {"@type": "Person", "name": "SWHL", "url": "https://github.com/SWHL", "sameAs": ["https://github.com/SWHL", "https://x.com/_SWHL", "https://space.bilibili.com/129456386", "https://www.youtube.com/@SWHL-W", "https://pypi.org/user/SWHL/"]}, "publisher": {"@type": "Person", "name": "SWHL", "url": "https://swhl.github.io/latest"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://swhl.github.io/latest/blog/accelerate-onnx-models-with-coreml-on-macos/"}, "image": "https://github.com/SWHL.png", "datePublished": "2026-03-01T00:00:00+00:00", "dateModified": "2026-12-11T11:07:16", "keywords": "ONNXRuntime, CoreML, 编程", "articleSection": "编程"}
   </script>
 
 <meta name="msvalidate.01" content="1794CFABF8AC58786D5B6A57B8A8AF41">
@@ -242,7 +242,7 @@
     
     <p class="banner">
         🎉 最新周刊：
-        <a href="https://swhl.github.io/latest/main/weekly/20261204-20261211-weekly/" target="_blank" rel="noopener">20261204-20261211 周刊</a>
+        <a href="https://swhl.github.io/latest/weekly/20261204-20261211-weekly/" target="_blank" rel="noopener">20261204-20261211 周刊</a>
     </p>
     
 

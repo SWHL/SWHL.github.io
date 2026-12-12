@@ -1,14 +1,14 @@
 ---
 title: "人们也许并不喜欢自动化"
-canonical_url: "https://swhl.github.io/latest/main/blog/people-do-not-yearn-for-autimation/"
-markdown_url: "https://swhl.github.io/latest/main/blog/people-do-not-yearn-for-autimation.md"
+canonical_url: "https://swhl.github.io/latest/blog/people-do-not-yearn-for-autimation/"
+markdown_url: "https://swhl.github.io/latest/blog/people-do-not-yearn-for-autimation.md"
 description: "题目来自 The people do not yearn for automation。"
 ---
 
 # 人们也许并不喜欢自动化
 
-> Canonical URL: https://swhl.github.io/latest/main/blog/people-do-not-yearn-for-autimation/
-> Markdown URL: https://swhl.github.io/latest/main/blog/people-do-not-yearn-for-autimation.md
+> Canonical URL: https://swhl.github.io/latest/blog/people-do-not-yearn-for-autimation/
+> Markdown URL: https://swhl.github.io/latest/blog/people-do-not-yearn-for-autimation.md
 
 <!-- more -->
 

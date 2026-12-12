@@ -1,8 +1,8 @@
 {
     "version": "https://jsonfeed.org/version/1.1",
     "title": "SWHL",
-    "home_page_url": "https://swhl.github.io/latest/main/",
-    "feed_url": "https://swhl.github.io/latest/main/feed_json_created.json",
+    "home_page_url": "https://swhl.github.io/latest/",
+    "feed_url": "https://swhl.github.io/latest/feed_json_created.json",
     "description": "\u6298\u817e AI\u3001OCR \u4e0e\u5f00\u6e90\u9879\u76ee\uff0c\u8bb0\u5f55\u5de5\u5177\u3001\u9605\u8bfb\u548c\u751f\u6d3b",
     "icon": "https://github.com/SWHL.png",
     "authors": [
@@ -13,8 +13,8 @@
     "language": "zh",
     "items": [
         {
-            "id": "https://swhl.github.io/latest/main/weekly/20261204-20261211-weekly/",
-            "url": "https://swhl.github.io/latest/main/weekly/20261204-20261211-weekly/",
+            "id": "https://swhl.github.io/latest/weekly/20261204-20261211-weekly/",
+            "url": "https://swhl.github.io/latest/weekly/20261204-20261211-weekly/",
             "title": "20261204-20261211 \u5468\u520a",
             "content_html": "",
             "image": null,
@@ -28,8 +28,8 @@
             "tags": null
         },
         {
-            "id": "https://swhl.github.io/latest/main/blog/vscode-use-astral-ty-type-checker/",
-            "url": "https://swhl.github.io/latest/main/blog/vscode-use-astral-ty-type-checker/",
+            "id": "https://swhl.github.io/latest/blog/vscode-use-astral-ty-type-checker/",
+            "url": "https://swhl.github.io/latest/blog/vscode-use-astral-ty-type-checker/",
             "title": "VSCode \u4e2d\u5982\u4f55\u4f7f\u7528 Astral \u7684 ty \u7c7b\u578b\u68c0\u67e5\u5668",
             "content_html": "",
             "image": "https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/ec/13/ec13642b73bb5a6e939da2d63d87e8f6af3bb515e04391c93bec1b39f0b026e5.jpg",
@@ -43,8 +43,8 @@
             "tags": null
         },
         {
-            "id": "https://swhl.github.io/latest/main/weekly/20261127-20261204-weekly/",
-            "url": "https://swhl.github.io/latest/main/weekly/20261127-20261204-weekly/",
+            "id": "https://swhl.github.io/latest/weekly/20261127-20261204-weekly/",
+            "url": "https://swhl.github.io/latest/weekly/20261127-20261204-weekly/",
             "title": "20261127-20261204 \u5468\u520a",
             "content_html": "",
             "image": "https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/dc/ac/dcac4dd7381343c0c4792a8fc79c42a2f9752a7cba250a5e9e6f4186c4419ff0.jpg",
@@ -58,8 +58,8 @@
             "tags": null
         },
         {
-            "id": "https://swhl.github.io/latest/main/weekly/20261120-20261127-weekly/",
-            "url": "https://swhl.github.io/latest/main/weekly/20261120-20261127-weekly/",
+            "id": "https://swhl.github.io/latest/weekly/20261120-20261127-weekly/",
+            "url": "https://swhl.github.io/latest/weekly/20261120-20261127-weekly/",
             "title": "20261120-20261127 \u5468\u520a",
             "content_html": "",
             "image": "https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/c6/5c/c65c3c1ed864da1529e01c8c2d4a1a58267be1e89b62a60e9049299f6126af25.jpg",
@@ -73,8 +73,8 @@
             "tags": null
         },
         {
-            "id": "https://swhl.github.io/latest/main/weekly/20261115-20261122-weekly/",
-            "url": "https://swhl.github.io/latest/main/weekly/20261115-20261122-weekly/",
+            "id": "https://swhl.github.io/latest/weekly/20261115-20261122-weekly/",
+            "url": "https://swhl.github.io/latest/weekly/20261115-20261122-weekly/",
             "title": "20261115-20261122 \u5468\u520a",
             "content_html": "",
             "image": null,
@@ -88,8 +88,8 @@
             "tags": null
         },
         {
-            "id": "https://swhl.github.io/latest/main/weekly/20261107-20261114-weekly/",
-            "url": "https://swhl.github.io/latest/main/weekly/20261107-20261114-weekly/",
+            "id": "https://swhl.github.io/latest/weekly/20261107-20261114-weekly/",
+            "url": "https://swhl.github.io/latest/weekly/20261107-20261114-weekly/",
             "title": "20261107-20261114 \u5468\u520a",
             "content_html": "",
             "image": null,
@@ -103,8 +103,8 @@
             "tags": null
         },
         {
-            "id": "https://swhl.github.io/latest/main/weekly/20261031-20261107-weekly/",
-            "url": "https://swhl.github.io/latest/main/weekly/20261031-20261107-weekly/",
+            "id": "https://swhl.github.io/latest/weekly/20261031-20261107-weekly/",
+            "url": "https://swhl.github.io/latest/weekly/20261031-20261107-weekly/",
             "title": "20261031-20261107 \u5468\u520a",
             "content_html": "",
             "image": null,
@@ -118,8 +118,8 @@
             "tags": null
         },
         {
-            "id": "https://swhl.github.io/latest/main/weekly/20261023-20261030-weekly/",
-            "url": "https://swhl.github.io/latest/main/weekly/20261023-20261030-weekly/",
+            "id": "https://swhl.github.io/latest/weekly/20261023-20261030-weekly/",
+            "url": "https://swhl.github.io/latest/weekly/20261023-20261030-weekly/",
             "title": "20261023-20261030 \u5468\u520a",
             "content_html": "",
             "image": null,
@@ -133,8 +133,8 @@
             "tags": null
         },
         {
-            "id": "https://swhl.github.io/latest/main/weekly/20261017-20261024-weekly/",
-            "url": "https://swhl.github.io/latest/main/weekly/20261017-20261024-weekly/",
+            "id": "https://swhl.github.io/latest/weekly/20261017-20261024-weekly/",
+            "url": "https://swhl.github.io/latest/weekly/20261017-20261024-weekly/",
             "title": "20261017-20261024 \u5468\u520a",
             "content_html": "",
             "image": null,
@@ -148,8 +148,8 @@
             "tags": null
         },
         {
-            "id": "https://swhl.github.io/latest/main/blog/workbuddy-use/",
-            "url": "https://swhl.github.io/latest/main/blog/workbuddy-use/",
+            "id": "https://swhl.github.io/latest/blog/workbuddy-use/",
+            "url": "https://swhl.github.io/latest/blog/workbuddy-use/",
             "title": "WorkBuddy \u521d\u63a2",
             "content_html": "",
             "image": "https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/c1/f7/c1f75e382b175c775f00ec0f4ea0f5665083d298d73a23b1b75ca2d37b5b1cf8.png",
@@ -163,8 +163,8 @@
             "tags": null
         },
         {
-            "id": "https://swhl.github.io/latest/main/weekly/20261010-20261017-weekly/",
-            "url": "https://swhl.github.io/latest/main/weekly/20261010-20261017-weekly/",
+            "id": "https://swhl.github.io/latest/weekly/20261010-20261017-weekly/",
+            "url": "https://swhl.github.io/latest/weekly/20261010-20261017-weekly/",
             "title": "20261010-20261017 \u5468\u520a",
             "content_html": "",
             "image": null,
@@ -178,8 +178,8 @@
             "tags": null
         },
         {
-            "id": "https://swhl.github.io/latest/main/weekly/20261004-20261011-weekly/",
-            "url": "https://swhl.github.io/latest/main/weekly/20261004-20261011-weekly/",
+            "id": "https://swhl.github.io/latest/weekly/20261004-20261011-weekly/",
+            "url": "https://swhl.github.io/latest/weekly/20261004-20261011-weekly/",
             "title": "20261004-20261011 \u5468\u520a",
             "content_html": "",
             "image": null,
@@ -193,8 +193,8 @@
             "tags": null
         },
         {
-            "id": "https://swhl.github.io/latest/main/weekly/20260925-20261002-weekly/",
-            "url": "https://swhl.github.io/latest/main/weekly/20260925-20261002-weekly/",
+            "id": "https://swhl.github.io/latest/weekly/20260925-20261002-weekly/",
+            "url": "https://swhl.github.io/latest/weekly/20260925-20261002-weekly/",
             "title": "20260925-20261002 \u5468\u520a",
             "content_html": "",
             "image": null,
@@ -208,8 +208,8 @@
             "tags": null
         },
         {
-            "id": "https://swhl.github.io/latest/main/weekly/20260918-20260925-weekly/",
-            "url": "https://swhl.github.io/latest/main/weekly/20260918-20260925-weekly/",
+            "id": "https://swhl.github.io/latest/weekly/20260918-20260925-weekly/",
+            "url": "https://swhl.github.io/latest/weekly/20260918-20260925-weekly/",
             "title": "20260918-20260925 \u5468\u520a",
             "content_html": "",
             "image": null,
@@ -223,8 +223,8 @@
             "tags": null
         },
         {
-            "id": "https://swhl.github.io/latest/main/blog/macos-27-install-vmware-fusion-win11/",
-            "url": "https://swhl.github.io/latest/main/blog/macos-27-install-vmware-fusion-win11/",
+            "id": "https://swhl.github.io/latest/blog/macos-27-install-vmware-fusion-win11/",
+            "url": "https://swhl.github.io/latest/blog/macos-27-install-vmware-fusion-win11/",
             "title": "macOS 27 \u5b89\u88c5 VMware Fusion \u548c Win11 \u7ecf\u9a8c",
             "content_html": "",
             "image": null,
@@ -238,8 +238,8 @@
             "tags": null
         },
         {
-            "id": "https://swhl.github.io/latest/main/weekly/20260912-20260919-weekly/",
-            "url": "https://swhl.github.io/latest/main/weekly/20260912-20260919-weekly/",
+            "id": "https://swhl.github.io/latest/weekly/20260912-20260919-weekly/",
+            "url": "https://swhl.github.io/latest/weekly/20260912-20260919-weekly/",
             "title": "20260912-20260919 \u5468\u520a",
             "content_html": "",
             "image": null,
@@ -253,8 +253,8 @@
             "tags": null
         },
         {
-            "id": "https://swhl.github.io/latest/main/weekly/20260905-20260911-weekly/",
-            "url": "https://swhl.github.io/latest/main/weekly/20260905-20260911-weekly/",
+            "id": "https://swhl.github.io/latest/weekly/20260905-20260911-weekly/",
+            "url": "https://swhl.github.io/latest/weekly/20260905-20260911-weekly/",
             "title": "20260905-20260911 \u5468\u520a",
             "content_html": "",
             "image": null,
@@ -268,8 +268,8 @@
             "tags": null
         },
         {
-            "id": "https://swhl.github.io/latest/main/weekly/20260827-20260904-weekly/",
-            "url": "https://swhl.github.io/latest/main/weekly/20260827-20260904-weekly/",
+            "id": "https://swhl.github.io/latest/weekly/20260827-20260904-weekly/",
+            "url": "https://swhl.github.io/latest/weekly/20260827-20260904-weekly/",
             "title": "20260827-20260904 \u5468\u520a",
             "content_html": "",
             "image": null,
@@ -283,8 +283,8 @@
             "tags": null
         },
         {
-            "id": "https://swhl.github.io/latest/main/weekly/20260821-20260828-weekly/",
-            "url": "https://swhl.github.io/latest/main/weekly/20260821-20260828-weekly/",
+            "id": "https://swhl.github.io/latest/weekly/20260821-20260828-weekly/",
+            "url": "https://swhl.github.io/latest/weekly/20260821-20260828-weekly/",
             "title": "20260821-20260828 \u5468\u520a",
             "content_html": "",
             "image": null,
@@ -298,8 +298,8 @@
             "tags": null
         },
         {
-            "id": "https://swhl.github.io/latest/main/blog/vscode-remote-ssh-problem/",
-            "url": "https://swhl.github.io/latest/main/blog/vscode-remote-ssh-problem/",
+            "id": "https://swhl.github.io/latest/blog/vscode-remote-ssh-problem/",
+            "url": "https://swhl.github.io/latest/blog/vscode-remote-ssh-problem/",
             "title": "VSCode Remote SSH\u63d2\u4ef6\u4e0d\u8981\u5b89\u88c5v0.126.0",
             "content_html": "",
             "image": null,

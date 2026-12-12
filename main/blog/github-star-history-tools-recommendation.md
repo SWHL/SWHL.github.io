@@ -1,14 +1,14 @@
 ---
 title: "Github Star History 趋势图工具推荐"
-canonical_url: "https://swhl.github.io/latest/main/blog/github-star-history-tools-recommendation/"
-markdown_url: "https://swhl.github.io/latest/main/blog/github-star-history-tools-recommendation.md"
+canonical_url: "https://swhl.github.io/latest/blog/github-star-history-tools-recommendation/"
+markdown_url: "https://swhl.github.io/latest/blog/github-star-history-tools-recommendation.md"
 description: "一直以来，在 RapidOCR 仓库中，用来显示 Github Star History 的都是 star-history 网站提供的趋势图。"
 ---
 
 # Github Star History 趋势图工具推荐
 
-> Canonical URL: https://swhl.github.io/latest/main/blog/github-star-history-tools-recommendation/
-> Markdown URL: https://swhl.github.io/latest/main/blog/github-star-history-tools-recommendation.md
+> Canonical URL: https://swhl.github.io/latest/blog/github-star-history-tools-recommendation/
+> Markdown URL: https://swhl.github.io/latest/blog/github-star-history-tools-recommendation.md
 
 <!-- more -->
 

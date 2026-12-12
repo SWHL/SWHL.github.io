@@ -1,14 +1,14 @@
 ---
 title: "使用 Raycast 快速在 Obsidian 笔记中搜索笔记"
-canonical_url: "https://swhl.github.io/latest/main/blog/raycast-with-obsidian/"
-markdown_url: "https://swhl.github.io/latest/main/blog/raycast-with-obsidian.md"
+canonical_url: "https://swhl.github.io/latest/blog/raycast-with-obsidian/"
+markdown_url: "https://swhl.github.io/latest/blog/raycast-with-obsidian.md"
 description: "记录如何配置 Raycast 来快速其窗口中搜索 Obsidian 中的笔记。"
 ---
 
 # 使用 Raycast 快速在 Obsidian 笔记中搜索笔记
 
-> Canonical URL: https://swhl.github.io/latest/main/blog/raycast-with-obsidian/
-> Markdown URL: https://swhl.github.io/latest/main/blog/raycast-with-obsidian.md
+> Canonical URL: https://swhl.github.io/latest/blog/raycast-with-obsidian/
+> Markdown URL: https://swhl.github.io/latest/blog/raycast-with-obsidian.md
 
 记录如何配置 Raycast 来快速其窗口中搜索 Obsidian 中的笔记。
 

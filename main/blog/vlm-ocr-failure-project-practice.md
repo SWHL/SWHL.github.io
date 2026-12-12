@@ -1,14 +1,14 @@
 ---
 title: "一次失败的 VLM-OCR 项目实践"
-canonical_url: "https://swhl.github.io/latest/main/blog/vlm-ocr-failure-project-practice/"
-markdown_url: "https://swhl.github.io/latest/main/blog/vlm-ocr-failure-project-practice.md"
+canonical_url: "https://swhl.github.io/latest/blog/vlm-ocr-failure-project-practice/"
+markdown_url: "https://swhl.github.io/latest/blog/vlm-ocr-failure-project-practice.md"
 description: "原本设想的是复用 transformers 前后处理 + vllm 作为推理引擎来统一最近出现的 VLM OCR 大模型。"
 ---
 
 # 一次失败的 VLM-OCR 项目实践
 
-> Canonical URL: https://swhl.github.io/latest/main/blog/vlm-ocr-failure-project-practice/
-> Markdown URL: https://swhl.github.io/latest/main/blog/vlm-ocr-failure-project-practice.md
+> Canonical URL: https://swhl.github.io/latest/blog/vlm-ocr-failure-project-practice/
+> Markdown URL: https://swhl.github.io/latest/blog/vlm-ocr-failure-project-practice.md
 
 <!-- more -->
 
