@@ -347,6 +347,12 @@
   color: #9ecbff;
 }
 
+.page-views {
+  color: var(--md-default-fg-color--light);
+  font-size: 0.8rem;
+  margin-top: -0.6rem;
+}
+
 @media (max-width: 60em) {
   .home-hero {
     padding: 1rem;

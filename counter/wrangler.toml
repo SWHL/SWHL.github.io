@@ -1,0 +1,14 @@
+name = "swhl-counter"
+main = "src/index.js"
+compatibility_date = "2026-12-14"
+
+# 历史基数：显示值 = 基数 + D1 实际计数
+# 例：旧站最后 PV=50000 / UV=12000 → 填 50000 / 12000；不知道就留 0
+[vars]
+BASE_PV = "0"
+BASE_UV = "0"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "swhl-counter"
+database_id = "34bbf14c-86e9-4b47-b3f6-69c6d411fe5d"
