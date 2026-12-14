@@ -8,7 +8,7 @@ slug: gitpaste-light-alternative-to-vs-picgo
 categories:
   - 工具
 tags:
-  - VS Code
+  - VSCode
 ---
 
 <!-- more -->

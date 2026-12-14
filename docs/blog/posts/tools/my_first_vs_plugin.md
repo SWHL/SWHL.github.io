@@ -8,7 +8,7 @@ slug: my-first-vscode-extension
 categories:
   - 工具
 tags:
-  - VS Code
+  - VSCode
   - markdown
 ---
 

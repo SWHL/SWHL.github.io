@@ -8,7 +8,7 @@ slug: my-vscode-plugins
 categories:
   - 工具
 tags:
- - VS Code
+ - VSCode
 ---
 
 记录日常使用到的 VSCode 插件
