@@ -5,7 +5,8 @@ import re
 
 def on_post_page(output_content: str, page, config, **kwargs) -> str:
     # 只处理文章页（有 h1 且属于 blog/weekly/life 文章路径）
-    src = (getattr(page, "src_uri", "") or "").replace("\\", "/")
+    # MkDocs 中 src_uri 挂在 page.file 上，不是 page 上
+    src = (getattr(getattr(page, "file", None), "src_uri", "") or "").replace("\\", "/")
     if not any(src.startswith(p) for p in ("blog/", "weekly/posts/", "life/")):
         return output_content
     if src.endswith("/index.md") and src.count("/") == 0:

@@ -101,13 +101,13 @@ export default {
         const uvRes = await env.DB.prepare(
           "INSERT OR IGNORE INTO visitors (vid) VALUES (?)"
         ).bind(digest).run();
-        const isNewVisitor = uvRes.changes() > 0;
+        const isNewVisitor = (uvRes.meta && uvRes.meta.changes) > 0;
 
         const pvRes = await env.DB.prepare(
           "INSERT OR IGNORE INTO views (view_id, vid, path) VALUES (?, ?, ?)"
         ).bind(view, digest, pagePath).run();
 
-        if (pvRes.changes() > 0) {
+        if ((pvRes.meta && pvRes.meta.changes) > 0) {
           await env.DB.prepare(
             "UPDATE site_stats SET pv = pv + 1, uv = uv + ? WHERE id = 1"
           ).bind(isNewVisitor ? 1 : 0).run();
