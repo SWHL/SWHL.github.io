@@ -1,7 +1,7 @@
 # -*- encoding: utf-8 -*-
 """在文章页注入阅读数占位元素，由 counter.js 填入实际数值。
 - 博客文章（blog/、weekly/posts/）：注入左侧「元数据」列表
-- 普通文章（life/）：注入文章底部
+- 普通文章（life/）：注入文末事实栏首位，与其他图标并列
 """
 import re
 
@@ -24,7 +24,15 @@ VIEW_META_ITEM = (
     '</li>'
 )
 
-# 文章底部形式（普通文章）
+# 文末事实栏形式（普通文章）
+VIEW_FACT = (
+    '<span class="md-source-file__fact">'
+    '<span class="md-icon" title="阅读数">' + EYE_SVG + '</span>'
+    '<span>阅读数：<span id="page-view-count">-</span> 次</span>'
+    '</span>'
+)
+
+# 无事实栏时的降级形式
 VIEW_BOTTOM = (
     '<p class="page-views page-views--bottom">'
     '<span class="md-icon" title="阅读数">' + EYE_SVG + '</span>'
@@ -46,11 +54,19 @@ def on_post_page(output_content: str, page, config, **kwargs) -> str:
     if any(src.startswith(p) for p in BLOG_PREFIXES):
         return _insert_meta(output_content)
 
-    # 普通文章 → 文章底部
+    # 普通文章 → 文末事实栏首位
     if any(src.startswith(p) for p in ARTICLE_PREFIXES):
-        return _insert_bottom(output_content)
+        return _insert_fact(output_content)
 
     return output_content
+
+
+def _insert_fact(output_content: str) -> str:
+    # 插到 md-source-file 开头，排在日期、贡献者等事实之前
+    match = re.search(r'(<aside class="md-source-file">)', output_content)
+    if match:
+        return output_content[: match.end()] + VIEW_FACT + output_content[match.end():]
+    return _insert_bottom(output_content)  # 页面结构缺失时降级
 
 
 def _insert_meta(output_content: str) -> str:

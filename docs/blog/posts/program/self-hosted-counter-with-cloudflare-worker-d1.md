@@ -201,7 +201,7 @@ npx wrangler deploy --config counter/wrangler.toml    # 部署 Worker
 curl https://swhl-counter.swhl.workers.dev/api        # 应返回 {"pv":0,"uv":0}
 ```
 
-前端 push 到 main，GitHub Actions 自动构建部署。文章阅读数由 `hooks/page_views.py` 在构建时注入：博客文章进左侧「元数据」，普通文章放到文末。
+前端 push 到 main，GitHub Actions 自动构建部署。文章阅读数由 `hooks/page_views.py` 在构建时注入：博客文章进左侧「元数据」，普通文章放到文末事实栏首位。
 
 ## 部署踩的坑
 
@@ -272,4 +272,4 @@ const isNewVisitor = (uvRes.meta && uvRes.meta.changes) > 0;
 
 一个免费的第三方服务，数据不在你手里，出问题时你连 "它到底是不是挂了" 都判断不了。从这个角度说，换成自建方案的意义不只是计数更准，而是 **你能看清楚发生了什么**。
 
-现在页脚数字在涨，博客文章左侧「元数据」里也多了一个眼睛图标和 "阅读数"，普通文章则放在文末。旧数字回不来，从今天开始记就是了。
+现在页脚数字在涨，博客文章左侧「元数据」里也多了一个眼睛图标和 "阅读数"，普通文章则放在文末事实栏首位。旧数字回不来，从今天开始记就是了。
