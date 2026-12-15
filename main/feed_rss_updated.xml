@@ -13,8 +13,8 @@
     <language>zh</language>
 
     
-    <pubDate>Tue, 15 Dec 2026 12:04:46 -0000</pubDate>
-    <lastBuildDate>Tue, 15 Dec 2026 12:04:46 -0000</lastBuildDate>
+    <pubDate>Tue, 15 Dec 2026 12:55:25 -0000</pubDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:55:25 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -248,7 +248,7 @@
 &lt;div class=&#34;language-bash highlight&#34;&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;&lt;span id=&#34;__span-6-1&#34;&gt;&lt;a id=&#34;__codelineno-6-1&#34; name=&#34;__codelineno-6-1&#34; href=&#34;#__codelineno-6-1&#34;&gt;&lt;/a&gt;npx&lt;span class=&#34;w&#34;&gt; &lt;/span&gt;wrangler&lt;span class=&#34;w&#34;&gt; &lt;/span&gt;deploy&lt;span class=&#34;w&#34;&gt; &lt;/span&gt;--config&lt;span class=&#34;w&#34;&gt; &lt;/span&gt;counter/wrangler.toml&lt;span class=&#34;w&#34;&gt;    &lt;/span&gt;&lt;span class=&#34;c1&#34;&gt;# 部署 Worker&lt;/span&gt;
 &lt;/span&gt;&lt;span id=&#34;__span-6-2&#34;&gt;&lt;a id=&#34;__codelineno-6-2&#34; name=&#34;__codelineno-6-2&#34; href=&#34;#__codelineno-6-2&#34;&gt;&lt;/a&gt;curl&lt;span class=&#34;w&#34;&gt; &lt;/span&gt;https://swhl-counter.swhl.workers.dev/api&lt;span class=&#34;w&#34;&gt;        &lt;/span&gt;&lt;span class=&#34;c1&#34;&gt;# 应返回 {&#34;pv&#34;:0,&#34;uv&#34;:0}&lt;/span&gt;
 &lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
-&lt;p&gt;前端 push 到 main，GitHub Actions 自动构建部署。文章阅读数由 &lt;code&gt;hooks/page_views.py&lt;/code&gt; 在构建时注入：博客文章进左侧「元数据」，普通文章放到文末。&lt;/p&gt;
+&lt;p&gt;前端 push 到 main，GitHub Actions 自动构建部署。文章阅读数由 &lt;code&gt;hooks/page_views.py&lt;/code&gt; 在构建时注入：博客文章进左侧「元数据」，普通文章放到文末事实栏首位。&lt;/p&gt;
 &lt;h2 id=&#34;_8&#34;&gt;部署踩的坑&lt;a class=&#34;headerlink&#34; href=&#34;#_8&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
 &lt;h3 id=&#34;1-workersdev&#34;&gt;1. workers.dev 子域名&lt;a class=&#34;headerlink&#34; href=&#34;#1-workersdev&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
 &lt;p&gt;&lt;code&gt;wrangler deploy&lt;/code&gt; 卡在子域名注册，要求去网页确认。网页打开一看是 &lt;strong&gt;买域名&lt;/strong&gt; 的页面，要 $8.20/ 年。&lt;/p&gt;
@@ -310,9 +310,9 @@
 &lt;h2 id=&#34;_11&#34;&gt;最后&lt;a class=&#34;headerlink&#34; href=&#34;#_11&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;这次绕的弯路，本质是同一个错误的两面：&lt;strong&gt;用自己环境的现象代替对服务本身的判断&lt;/strong&gt;。命令行访问不通，就断言服务挂了；单测对象造得不对，就断言代码没问题。&lt;/p&gt;
 &lt;p&gt;一个免费的第三方服务，数据不在你手里，出问题时你连 &#34;它到底是不是挂了&#34; 都判断不了。从这个角度说，换成自建方案的意义不只是计数更准，而是 &lt;strong&gt;你能看清楚发生了什么&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;现在页脚数字在涨，博客文章左侧「元数据」里也多了一个眼睛图标和 &#34;阅读数&#34;，普通文章则放在文末。旧数字回不来，从今天开始记就是了。&lt;/p&gt;</description>
+&lt;p&gt;现在页脚数字在涨，博客文章左侧「元数据」里也多了一个眼睛图标和 &#34;阅读数&#34;，普通文章则放在文末事实栏首位。旧数字回不来，从今天开始记就是了。&lt;/p&gt;</description>
       <link>https://swhl.github.io/latest/blog/self-hosted-counter-with-cloudflare-worker-d1/</link>
-      <pubDate>Tue, 15 Dec 2026 12:04:07 +0000</pubDate>
+      <pubDate>Tue, 15 Dec 2026 12:54:45 +0000</pubDate>
       <source url="https://swhl.github.io/latest/feed_rss_updated.xml">SWHL</source>
       
       <guid isPermaLink="true">https://swhl.github.io/latest/blog/self-hosted-counter-with-cloudflare-worker-d1/</guid>

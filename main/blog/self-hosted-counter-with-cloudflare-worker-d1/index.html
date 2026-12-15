@@ -169,7 +169,7 @@
       <meta property="article:published_time" content="2026-12-14T00:00:00+00:00">
     
     
-      <meta property="article:modified_time" content="2026-12-15T20:04:07">
+      <meta property="article:modified_time" content="2026-12-15T20:54:45">
     
     <meta property="article:author" content="SWHL">
   
@@ -185,7 +185,7 @@
     <meta name="twitter:image" content="https://github.com/SWHL.png">
   
   <script type="application/ld+json">
-    {"@context": "https://schema.org", "@type": "BlogPosting", "headline": "从页脚访问量消失，到自建 Cloudflare Worker + D1 计数器", "name": "从页脚访问量消失，到自建 Cloudflare Worker + D1 计数器", "description": "某天发现博客页脚的「本站总访问量」和「访客数」空了。", "url": "https://swhl.github.io/latest/blog/self-hosted-counter-with-cloudflare-worker-d1/", "inLanguage": "zh-CN", "author": {"@type": "Person", "name": "SWHL", "url": "https://github.com/SWHL", "sameAs": ["https://github.com/SWHL", "https://x.com/_SWHL", "https://space.bilibili.com/129456386", "https://www.youtube.com/@SWHL-W", "https://pypi.org/user/SWHL/"]}, "publisher": {"@type": "Person", "name": "SWHL", "url": "https://swhl.github.io/latest"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://swhl.github.io/latest/blog/self-hosted-counter-with-cloudflare-worker-d1/"}, "image": "https://github.com/SWHL.png", "datePublished": "2026-12-14T00:00:00+00:00", "dateModified": "2026-12-15T20:04:07", "keywords": "Cloudflare, GitHub Pages, AI辅助写作, 程序", "articleSection": "程序"}
+    {"@context": "https://schema.org", "@type": "BlogPosting", "headline": "从页脚访问量消失，到自建 Cloudflare Worker + D1 计数器", "name": "从页脚访问量消失，到自建 Cloudflare Worker + D1 计数器", "description": "某天发现博客页脚的「本站总访问量」和「访客数」空了。", "url": "https://swhl.github.io/latest/blog/self-hosted-counter-with-cloudflare-worker-d1/", "inLanguage": "zh-CN", "author": {"@type": "Person", "name": "SWHL", "url": "https://github.com/SWHL", "sameAs": ["https://github.com/SWHL", "https://x.com/_SWHL", "https://space.bilibili.com/129456386", "https://www.youtube.com/@SWHL-W", "https://pypi.org/user/SWHL/"]}, "publisher": {"@type": "Person", "name": "SWHL", "url": "https://swhl.github.io/latest"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://swhl.github.io/latest/blog/self-hosted-counter-with-cloudflare-worker-d1/"}, "image": "https://github.com/SWHL.png", "datePublished": "2026-12-14T00:00:00+00:00", "dateModified": "2026-12-15T20:54:45", "keywords": "Cloudflare, GitHub Pages, AI辅助写作, 程序", "articleSection": "程序"}
   </script>
 
 <meta name="msvalidate.01" content="1794CFABF8AC58786D5B6A57B8A8AF41">
@@ -3890,7 +3890,7 @@ You're not viewing the latest version.
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>npx<span class="w"> </span>wrangler<span class="w"> </span>deploy<span class="w"> </span>--config<span class="w"> </span>counter/wrangler.toml<span class="w">    </span><span class="c1"># 部署 Worker</span>
 </span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>curl<span class="w"> </span>https://swhl-counter.swhl.workers.dev/api<span class="w">        </span><span class="c1"># 应返回 {"pv":0,"uv":0}</span>
 </span></code></pre></div>
-<p>前端 push 到 main，GitHub Actions 自动构建部署。文章阅读数由 <code>hooks/page_views.py</code> 在构建时注入：博客文章进左侧「元数据」，普通文章放到文末。</p>
+<p>前端 push 到 main，GitHub Actions 自动构建部署。文章阅读数由 <code>hooks/page_views.py</code> 在构建时注入：博客文章进左侧「元数据」，普通文章放到文末事实栏首位。</p>
 <h2 id="_8">部署踩的坑<a class="headerlink" href="#_8" title="Permanent link">&para;</a></h2>
 <h3 id="1-workersdev">1. workers.dev 子域名<a class="headerlink" href="#1-workersdev" title="Permanent link">&para;</a></h3>
 <p><code>wrangler deploy</code> 卡在子域名注册，要求去网页确认。网页打开一看是 <strong>买域名</strong> 的页面，要 $8.20/ 年。</p>
@@ -3952,7 +3952,7 @@ You're not viewing the latest version.
 <h2 id="_11">最后<a class="headerlink" href="#_11" title="Permanent link">&para;</a></h2>
 <p>这次绕的弯路，本质是同一个错误的两面：<strong>用自己环境的现象代替对服务本身的判断</strong>。命令行访问不通，就断言服务挂了；单测对象造得不对，就断言代码没问题。</p>
 <p>一个免费的第三方服务，数据不在你手里，出问题时你连 "它到底是不是挂了" 都判断不了。从这个角度说，换成自建方案的意义不只是计数更准，而是 <strong>你能看清楚发生了什么</strong>。</p>
-<p>现在页脚数字在涨，博客文章左侧「元数据」里也多了一个眼睛图标和 "阅读数"，普通文章则放在文末。旧数字回不来，从今天开始记就是了。</p>
+<p>现在页脚数字在涨，博客文章左侧「元数据」里也多了一个眼睛图标和 "阅读数"，普通文章则放在文末事实栏首位。旧数字回不来，从今天开始记就是了。</p>
         
 
 
@@ -3975,7 +3975,7 @@ You're not viewing the latest version.
     <span class="md-icon" title="最后更新">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_datetime" title="2026年12月15日 20:04:07 CST">2026-12-15 20:04:07</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_datetime" title="2026年12月15日 20:54:45 CST">2026-12-15 20:54:45</span>
   </span>
 
     
