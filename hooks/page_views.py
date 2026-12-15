@@ -1,6 +1,6 @@
 # -*- encoding: utf-8 -*-
 """在文章页注入阅读数占位元素，由 counter.js 填入实际数值。
-- 博客文章（blog/、weekly/posts/）：注入元信息栏，与其他 fact 并列
+- 博客文章（blog/、weekly/posts/）：注入左侧「元数据」列表
 - 普通文章（life/）：注入文章底部
 """
 import re
@@ -14,12 +14,14 @@ EYE_SVG = (
     's1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"/></svg>'
 )
 
-# 元信息栏形式（博客文章）
-VIEW_FACT = (
-    '<span class="md-source-file__fact">'
-    '<span class="md-icon" title="阅读数">' + EYE_SVG + '</span>'
-    '<span>阅读数：<span id="page-view-count">-</span> 次</span>'
-    '</span>'
+# 侧边栏元数据列表形式（博客文章）
+VIEW_META_ITEM = (
+    '<li class="md-nav__item md-post__views">'
+    '<div class="md-nav__link">'
+    + EYE_SVG
+    + '<span class="md-ellipsis">阅读数：<span id="page-view-count">-</span> 次</span>'
+    '</div>'
+    '</li>'
 )
 
 # 文章底部形式（普通文章）
@@ -40,18 +42,27 @@ def on_post_page(output_content: str, page, config, **kwargs) -> str:
     if "page-view-count" in output_content:  # 幂等
         return output_content
 
-    # 博客文章 → 元信息栏
+    # 博客文章 → 左侧元数据列表
     if any(src.startswith(p) for p in BLOG_PREFIXES):
-        match = re.search(r'(<aside class="md-source-file">)', output_content)
-        if match:
-            return output_content[: match.end()] + VIEW_FACT + output_content[match.end():]
-        return _insert_bottom(output_content)  # 元信息栏缺失时降级
+        return _insert_meta(output_content)
 
     # 普通文章 → 文章底部
     if any(src.startswith(p) for p in ARTICLE_PREFIXES):
         return _insert_bottom(output_content)
 
     return output_content
+
+
+def _insert_meta(output_content: str) -> str:
+    # 插到 md-post__meta 内层列表末尾，与日期、分类、阅读时间并列
+    match = re.search(
+        r'(<ul class="md-post__meta md-nav__list">[\s\S]*?<ul class="md-nav__list">)'
+        r'([\s\S]*?)(</ul>)',
+        output_content,
+    )
+    if match:
+        return output_content[: match.start(3)] + VIEW_META_ITEM + output_content[match.start(3):]
+    return _insert_bottom(output_content)  # 页面结构缺失时降级
 
 
 def _insert_bottom(output_content: str) -> str:
