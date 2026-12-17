@@ -7,8 +7,11 @@
 }
 
 
+/* 正文可读性：加深正文/次要文字对比度，不触发合成加粗 */
 /*亮色样式*/
 [data-md-color-scheme="default"] {
+  --md-default-fg-color: rgba(0, 0, 0, 0.92);
+  --md-default-fg-color--light: rgba(0, 0, 0, 0.68);
   --md-primary-fg-color: rgba(255, 255, 255, 0.7);
   --md-header-bg-color: rgba(255, 255, 255, 0.7);
   --md-typeset-a-color: steelblue;
@@ -22,6 +25,8 @@
 
 /*暗色样式*/
 [data-md-color-scheme="slate"] {
+  --md-default-fg-color: rgba(255, 255, 255, 0.9);
+  --md-default-fg-color--light: rgba(255, 255, 255, 0.76);
   --md-primary-fg-color: rgba(17, 16, 17, 0.7);
   --md-header-bg-color: rgba(17, 16, 17, 0.7);
   --md-typeset-a-color: royalblue;
@@ -234,6 +239,20 @@
 .post-share-toast--visible {
   transform: translate(-50%, 0);
   opacity: 1;
+}
+
+/* 正文可读性：字号微增 + 字间距微调（保持 400 字重，不触发合成加粗） */
+.md-typeset p,
+.md-typeset li,
+.md-typeset blockquote {
+  font-size: 1.03em;
+  letter-spacing: 0.01em;
+}
+
+/* 代码保持等宽，不应用字间距 */
+.md-typeset code,
+.md-typeset pre {
+  letter-spacing: 0;
 }
 
 /* 标题层级：默认 Material 标题过轻、对比度不足 */
