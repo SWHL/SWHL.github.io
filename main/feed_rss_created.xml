@@ -13,8 +13,8 @@
     <language>zh</language>
 
     
-    <pubDate>Thu, 17 Dec 2026 01:35:13 -0000</pubDate>
-    <lastBuildDate>Thu, 17 Dec 2026 01:35:13 -0000</lastBuildDate>
+    <pubDate>Fri, 18 Dec 2026 22:41:25 -0000</pubDate>
+    <lastBuildDate>Fri, 18 Dec 2026 22:41:25 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -30,6 +30,105 @@
     
 
     
+    
+    <item>
+      <title>20261211-20261218 周刊</title>
+      
+      
+        
+      <author>SWHL</author>
+        
+      
+      
+      
+      <description>&lt;!-- more --&gt;
+
+&lt;h2 id=&#34;_1&#34;&gt;封面图&lt;a class=&#34;headerlink&#34; href=&#34;#_1&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;figure&gt;
+  &lt;img alt=&#34;电影《罗小黑战记2》&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/f7/9f/f79fb24349ff28e025cc3ecc06bd6578cff57046a9377fdf7848f64079f5c8fb.webp&#34; /&gt;
+&lt;br /&gt;
+&lt;figcaption&gt;电影《罗小黑战记2》&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;欢迎投稿：&lt;a href=&#34;https://github.com/SWHL/SWHL.github.io/issues&#34;&gt;https://github.com/SWHL/SWHL.github.io/issues&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id=&#34;_2&#34;&gt;本周动态&lt;a class=&#34;headerlink&#34; href=&#34;#_2&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;RapidOCRDocs 站点和本博客站点的访问计数器由不蒜子的改为了基于 Cloudflare Workder 的了。详情参见：&lt;a href=&#34;https://swhl.github.io/latest/blog/self-hosted-counter-with-cloudflare-worker-d1/&#34;&gt;从页脚访问量消失，到自建 Cloudflare Worker + D1 计数器&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id=&#34;_3&#34;&gt;摘录&lt;a class=&#34;headerlink&#34; href=&#34;#_3&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;h3 id=&#34;_4&#34;&gt;一些话语&lt;a class=&#34;headerlink&#34; href=&#34;#_4&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;全民 AI 办公时代，人人都在决策，却没有一个人在思考。这让我想到 Asier Sanz 画的一张老图:&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/c1/15/c115cea9e831b91d177a0ebadaa5cacc1b5da3605d9254a31371938189c4546a.png&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;过去软件和互联网行业创业还是个挺麻烦的事儿，组建团队、融资、招工程师和产品经理，熬过漫长开发阶段，才有资格接受市场毒打。现在简单多了：周五有个想法，周六产品上线，周日就可以考虑，用户在哪呢？&lt;/p&gt;
+&lt;p&gt;AI 能一天复刻一个工具软件，但却无法在一周内带来一个付费用户。它只是压缩了从想法到原型的距离，商业验证的步骤，一个都少不了。&lt;/p&gt;
+&lt;h3 id=&#34;423&#34;&gt;&lt;a href=&#34;http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html&#34;&gt;科技爱好者周刊（第 423 期）：密码学发生了什么事&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#423&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;世界使用量最大的数据库 SQLite，作者 D·理查德·希普:&lt;/p&gt;
+&lt;p&gt;&#34;你起床后，打开水龙头，就有了热水。你有没有想过这有多神奇？纵观世界历史，谁能像你一样，只需轻轻一拧旋钮就能享受到热水？&lt;/p&gt;
+&lt;p&gt;没人会想到这个问题，直到热水器坏了你才会想到！我希望 SQLite 也能如此。它就在那里，你用它，根本不会去想它。它默默地完成它的工作，不会出任何问题。&#34;&lt;/p&gt;
+&lt;h3 id=&#34;2026-app-ai&#34;&gt;&lt;a href=&#34;https://www.ifanr.com/1698237?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign&#34;&gt;2026 苹果年度 App 发布：AI 退居幕后，「古法手搓」获大奖&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#2026-app-ai&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;面对如今 AI 辅助编程的浪潮，Andy Allen 在与媒体交流时也聊了自己的看法。他表示团队确实也在尝试用 AI 工具做些探索、加快开发进度，但写代码本身从来不是最难的事：&lt;/p&gt;
+&lt;p&gt;真正困难的是决定什么值得去做，以及如何把这件事做对。&lt;/p&gt;
+&lt;p&gt;是的，编程本来就不是全部。&lt;/p&gt;
+&lt;h3 id=&#34;_5&#34;&gt;&lt;a href=&#34;https://www.huxiu.com/article/4912224.html?f=rss&#34;&gt;现在的年轻人，找对象到底有多能装？&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#_5&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;The Times 的作者 James Marriott 曾经在文章中提出一个略显极端的看法：未来的社会分化，可能发生在受屏幕支配的人和有能力无视屏幕的人之间。&lt;/p&gt;
+&lt;p&gt;翻译成大白话就是，上层人们可以自由控制自己看手机的时间，下层人则会越来越沉迷在快速信息流之中，最后走向个体的迷失。&lt;/p&gt;
+&lt;h3 id=&#34;_6&#34;&gt;&lt;a href=&#34;https://book.douban.com/subject/25833454/&#34;&gt;书籍《落脚城市》&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#_6&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;我们都是被城市化的一员，我们回不去故乡，也离不开城市。&lt;/p&gt;
+&lt;p&gt;经济学家森（Amartya Sen）最早意识到贫穷的根源不在于缺乏金钱、财产、才智或野心，而是欠缺“门路”——也就是成为真正的公民所需的工具或机会。……落脚城市居民改善生活的意志力最为强烈，但他们却也最欠缺门路，在经济的平滑悬崖上找不到能够抓握的凭借。&lt;/p&gt;
+&lt;h3 id=&#34;75&#34;&gt;&lt;a href=&#34;https://www.huxiu.com/article/4912952.html?f=rss&#34;&gt;毛利高达 75% 的娃娃机，为什么没人玩了？&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#75&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;赚钱秘诀也简单：控制并减少娃娃被抓到的概率。&lt;/p&gt;
+&lt;p&gt;通常机器在出厂时，会把概率设定在 20:1，如果玩家玩一把要花 2 块钱，20 次即 40 元才会被夹走一个单价 10 元的娃娃。&lt;/p&gt;
+&lt;h3 id=&#34;_7&#34;&gt;&lt;a href=&#34;https://anagnoraxis.com/builds/network-check/share-diagnostic-report/&#34;&gt;怎样安全分享网络检测报告？&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#_7&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;同事看到一句「访问超时」很难复现，直接转发全屏截图又可能带出公网地址、内部域名和设备信息。文中把要保留的复现条件和应当隐藏的字段分开，并分别解释截图、导出文件、分享链接要检查什么。&lt;/p&gt;
+&lt;p&gt;可以先这样写一条记录（虚构示例）：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;14:10–14:16（北京时间），同一台电脑、同一浏览器访问公开文档页 A。办公室 Wi-Fi 三次连接超时，手机热点三次均能打开。请同事在相同网络复测，附时间与错误原文。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;换网同时改变了多个条件，不能仅凭这个结果归因于 DNS。&lt;/p&gt;
+&lt;h2 id=&#34;_8&#34;&gt;值得关注的产品 / 工具&lt;a class=&#34;headerlink&#34; href=&#34;#_8&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;h3 id=&#34;_9&#34;&gt;在线撸猫和养狗&lt;a class=&#34;headerlink&#34; href=&#34;#_9&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;发现两个在线撸猫的游戏：&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://pet-the-cat.pages.dev/&#34;&gt;https://pet-the-cat.pages.dev/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/bb/f3/bbf396fe9c797d58a7dc4f92da4f75db6c85a53b9700757896831532c444b995.png&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://petthiscat.com/&#34;&gt;https://petthiscat.com/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/01/73/01735a8eb61ab32be08e30d9766e5409fcfa529ef2f8f08faaa937f10746f70d.jpg&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;一个在线养狗的游戏：&lt;a href=&#34;https://virtualpet.games/&#34;&gt;https://virtualpet.games/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/02/40/02400e49a0c063a34503297cad0007fb6fa75e394c49609298946b8c33340971.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;_10&#34;&gt;诗境&lt;a class=&#34;headerlink&#34; href=&#34;#_10&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：具象化诗&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://poem.ethanbuilds.app/&#34;&gt;https://poem.ethanbuilds.app/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/60/a6/60a625ab7dfd25c04fa2e30742cdd165b6f9bf8017b231daf1f22fe075314dfc.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;_11&#34;&gt;走进古诗里&lt;a class=&#34;headerlink&#34; href=&#34;#_11&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：让孩子走进古诗里。小学一至六年级古诗词原文与互动课堂作品，按诗名或教材查找，欢迎共创。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/leeloveloli/poetry-in-motion&#34;&gt;https://github.com/leeloveloli/poetry-in-motion&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://leeloveloli.github.io/poetry-in-motion/#titles&#34;&gt;https://leeloveloli.github.io/poetry-in-motion/#titles&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/45/c4/45c48a8b294a190aace428cba093bb6946b41656d9a9ff6c719f23b942103c0b.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;_12&#34;&gt;圣诞交互网页&lt;a class=&#34;headerlink&#34; href=&#34;#_12&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：圣诞将至，定制一个独属于你的圣诞祝福页吧！&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://joy.yayalu.top/&#34;&gt;https://joy.yayalu.top/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/f6/0b/f60b1e20ee08738ed2efff8056cdbde5ab99fcbff95692cbdba6e6c041552b4f.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;equarium&#34;&gt;Equarium&lt;a class=&#34;headerlink&#34; href=&#34;#equarium&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：浏览器的写实鱼缸&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://equarium.app/&#34;&gt;https://equarium.app/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/51/3d/513d621b5ec4ad8843edf5b6943997ef54beef1a38c520e4d6068e7bb252e6d1.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;mcp&#34;&gt;钉钉 MCP&lt;a class=&#34;headerlink&#34; href=&#34;#mcp&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：让 AI Agent 读懂你的钉钉：本地解密钉钉桌面版聊天记录与日程，提供 网页 + REST API + MCP，用于每日工作总结、互动统计、项目跟踪，并自动整理待办和待跟踪事项。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/qqshow/dingtalk-agent&#34;&gt;https://github.com/qqshow/dingtalk-agent&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/0b/04/0b04c39aed62f9bc3402a624c54b88d48bccd57db7977269ba0a4075266a3cab.png&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;_13&#34;&gt;复古收音机&lt;a class=&#34;headerlink&#34; href=&#34;#_13&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：一个可以在网页中收听各个电台的网站。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://www.zhaotab.com/radio&#34;&gt;https://www.zhaotab.com/radio&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/d8/45/d845cfef1171881500d8a9c934a81d9a265f5b6484828c19a2119f4992858c58.jpg&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;这个很有意思，现在的手机已经没有真正意义上的天线了，因此收音机也都是通过流量传过来的了。在上班路上，有时候想要随便找个电台，听听收音机。试过网易云音乐中的广播电台程序，体验非常差。这个小工具体验非常好，推荐。&lt;/p&gt;
+&lt;h3 id=&#34;galasphere-2027&#34;&gt;galasphere-2027&lt;a class=&#34;headerlink&#34; href=&#34;#galasphere-2027&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：企业年会纯离线 3D 球体抽奖大屏&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/Dreamt-Deer-Waking-Fish/galasphere-2027&#34;&gt;https://github.com/Dreamt-Deer-Waking-Fish/galasphere-2027&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://dreamt-deer-waking-fish.github.io/galasphere-2027/&#34;&gt;https://dreamt-deer-waking-fish.github.io/galasphere-2027/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/d4/38/d43838d31bd374e8728244137393904f0e45974ffaa4b353e15db3aa84a436c0.jpg&#34; /&gt;&lt;/p&gt;</description>
+      <link>https://swhl.github.io/latest/weekly/20261211-20261218-weekly/</link>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://swhl.github.io/latest/feed_rss_created.xml">SWHL</source>
+      
+      <guid isPermaLink="true">https://swhl.github.io/latest/weekly/20261211-20261218-weekly/</guid>
+      
+    </item>
     
     <item>
       <title>从页脚访问量消失，到自建 Cloudflare Worker + D1 计数器</title>
@@ -1986,104 +2085,6 @@
       <source url="https://swhl.github.io/latest/feed_rss_created.xml">SWHL</source>
       
       <guid isPermaLink="true">https://swhl.github.io/latest/weekly/20260827-20260904-weekly/</guid>
-      
-    </item>
-    
-    <item>
-      <title>20260821-20260828 周刊</title>
-      
-      
-        
-      <author>SWHL</author>
-        
-      
-      
-      
-      <description>&lt;!-- more --&gt;
-
-&lt;h2 id=&#34;_1&#34;&gt;封面图&lt;a class=&#34;headerlink&#34; href=&#34;#_1&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
-&lt;figure&gt;
-  &lt;img alt=&#34;电影《辩护人》&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-28_08-13-58-2d88ce6d.png&#34; /&gt;
-&lt;br /&gt;
-&lt;figcaption&gt; 电影《辩护人》&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;h2 id=&#34;_2&#34;&gt;本周动态&lt;a class=&#34;headerlink&#34; href=&#34;#_2&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;发布博客：&lt;a href=&#34;https://swhl.github.io/latest/blog/vscode-remote-ssh-problem/&#34;&gt;VSCode Remote SSH 插件不要安装 v0.126.0&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;为 Raycast 中 Obisidian 插件增加显示具体搜索内容，定位跳转到关键词所在位置功能。不久之后应该就会上线了 &lt;a href=&#34;https://github.com/raycast/extensions/pull/30150&#34;&gt;PR #30150&lt;/a&gt;。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id=&#34;_3&#34;&gt;摘录&lt;a class=&#34;headerlink&#34; href=&#34;#_3&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
-&lt;h3 id=&#34;ai&#34;&gt;&lt;a href=&#34;https://www.piglei.com/articles/a-simple-ai-coding-guide-for-engineers/&#34;&gt;一份关于 AI 编程的简明行为指南&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#ai&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;如何判断自己是不是真的理解某件事？“费曼学习法”——你是否能向其他没有背景的人解释它？&lt;/p&gt;
-&lt;p&gt;我在《认知觉醒》一书中也看到过同样说法。深度学习的开始就是你必须动用已有的知识去解释新知识，当你能够把新学的知识解释清楚时，就意味着把它纳入了自己的知识体系，同时达到了可以教授他人的水平，并可能创造新的知识。&lt;/p&gt;
-&lt;p&gt;《暗时间》的作者刘未鹏说：“教”是最好的“学”，如果一件事你不能讲清楚，十有八九你还没有完全理解。当然，教的最高境界是用最简洁的话让一个外行人明白你讲的东西。&lt;/p&gt;
-&lt;h3 id=&#34;iso&#34;&gt;冷知识：ISO 名称由来&lt;a class=&#34;headerlink&#34; href=&#34;#iso&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;ISO：国际标准化组织（International Organization for Standardization） 是全球各国共同参与的非政府国际组织，专门制定各行各业的国际标准，总部瑞士日内瓦。&lt;/p&gt;
-&lt;p&gt;小知识点：缩写为什么不是 IOS？不是取自英文首字母，来自希腊语 isos，含义 “平等”，所以统一叫 ISO。&lt;/p&gt;
-&lt;h3 id=&#34;ai_1&#34;&gt;&lt;a href=&#34;https://www.wyr.me/post/769&#34;&gt;企业业务本体与 AI 落地&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#ai_1&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;文章中见到了 Agent 在业务中是如何应用的。作者提到的经验非常值得学习。本质上是了解 Agent 擅长哪些事情，可以做到什么程度。企业落地时，让 Agent 先在有限场景尝试，有效果后再逐步扩展。&lt;/p&gt;
-&lt;p&gt;作者给出了在企业业务落地时，各个阶段工具的角色分配：&lt;/p&gt;
-&lt;p&gt;AgentFS 留住对象、规则和项目中学到的经验；多 Agent 把提取、判断和复核拆给不同角色；Workflow 决定哪些步骤可以灵活处理，哪些条件过不了就要停；Tool 和 MCP 连接真实系统；权限与 Human Gate 管住有副作用的动作；回执把当时发生的事情带回来。&lt;/p&gt;
-&lt;h3 id=&#34;ai_2&#34;&gt;&lt;a href=&#34;https://baoyu.io/blog/2026-08-24/ai-native-dev-workflow&#34;&gt;我的 AI 原生开发流程：一个真实案例的完整复盘&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#ai_2&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;文章介绍了作者用 AI 给 App 添加一个新功能的过程记录。其中比较有启发的是：设计文档的重要性。因为每个 session 上下文是有限的。将设计思路让模型沉淀为文档，可以在新开 session 时，快速了解上下文。但是需要注意，文档一定要及时更新。&lt;/p&gt;
-&lt;p&gt;我之前始终都在一个 会话（session）中问所有的问题，随着询问次数的增加，很快发现上下文放不下了。模型虽然会自动压缩，但效果远不如沉淀成文档。&lt;/p&gt;
-&lt;h3 id=&#34;ai_3&#34;&gt;&lt;a href=&#34;https://www.36kr.com/p/3950175530270084&#34;&gt;越会用 AI 的人，学习能力退化得越快&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#ai_3&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;麻省理工媒体实验室去年 6 月的脑电实验里，54 名学生戴着电极帽写作文。用 ChatGPT 那组的神经连接强度垫底，比纯靠自己写的那组最多低了 55%；写完不久，83% 的人连自己文章里的一句话都复述不出来。&lt;/p&gt;
-&lt;p&gt;研究团队给这个现象起了个名字：认知负债。&lt;/p&gt;
-&lt;p&gt;的确如此，自己现在在做事情时，第一反应就是问问 AI，看看它能提供哪些思路，自己完全不会主动思考有哪些可能方案。正确协作的方式应该是：自己先产出一部分思路，再交给 AI 探讨可行性，共同推进工作。&lt;/p&gt;
-&lt;h3 id=&#34;tex-latex&#34;&gt;趣味知识：Tex 和 LaTex&lt;a class=&#34;headerlink&#34; href=&#34;#tex-latex&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;TeX 通常指的是 TeX 排版系统，是由斯坦福大学计算机教授高德纳（Donald Knuth）在 1978 年发布的。TeX 将数学公式视为由“盒子（Boxes）”和“胶水（Glue）”组成，通过精确的数学算法来决定每一个符号、上标、下标和积分号的间距，从而让数字排版达到了手工铅字印刷的巅峰。&lt;/p&gt;
-&lt;p&gt;LaTeX 是美国计算机科学家莱斯利·兰伯特（Leslie Lamport）在 TeX 的基础上，开发了一套更高级的宏包，极大地简化了排版流程，用户不再关心复杂的底层排版逻辑，只需使用诸如 &lt;code&gt;\alpha&lt;/code&gt;、&lt;code&gt;\frac{}{}&lt;/code&gt; 这类直观的文本描述命令，系统就会自动渲染出完美的数学公式。&lt;/p&gt;
-&lt;p&gt;举个例子，下面这个复杂的公式，结合了矩阵、微积分、无穷级数和连分数，如果想要在 Word 中写出来，恐怕要费些功夫。&lt;/p&gt;
-&lt;div class=&#34;arithmatex&#34;&gt;\[ \mathcal{L}_{\text{LaTeX}} = \int_{-\infty}^{+\infty} \begin{pmatrix} \frac{\partial^2 \Psi}{\partial x^2} &amp;amp; \sqrt{1 + \eta^2} \\ \sum_{n=1}^{\infty} \frac{1}{n^s} &amp;amp; \frac{1}{1 + \frac{1}{2 + \frac{1}{3 + \dots}}} \end{pmatrix} e^{-i \omega t} \, dt \]&lt;/div&gt;
-&lt;p&gt;但是用 LaTeX 就简单很多了，直接输入下面这段代码就能渲染出来：&lt;/p&gt;
-&lt;div class=&#34;language-latex highlight&#34;&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;&lt;span id=&#34;__span-0-1&#34;&gt;&lt;a id=&#34;__codelineno-0-1&#34; name=&#34;__codelineno-0-1&#34; href=&#34;#__codelineno-0-1&#34;&gt;&lt;/a&gt;&lt;span class=&#34;sb&#34;&gt;$$&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt; &lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\mathcal&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;{L}_{&lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\text&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;{LaTeX}} &lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt; &lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\int&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;_{&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;-&lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\infty&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;}^{&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;+&lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\infty&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;} &lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\begin&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;{pmatrix} &lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\frac&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;{&lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\partial&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;^&lt;/span&gt;&lt;span class=&#34;m&#34;&gt;2&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt; &lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\Psi&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;}{&lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\partial&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt; x^&lt;/span&gt;&lt;span class=&#34;m&#34;&gt;2&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;} &amp;amp; &lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\sqrt&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;{&lt;/span&gt;&lt;span class=&#34;m&#34;&gt;1&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt; &lt;/span&gt;&lt;span class=&#34;o&#34;&gt;+&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt; &lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\eta&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;^&lt;/span&gt;&lt;span class=&#34;m&#34;&gt;2&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;} &lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\\&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt; &lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\sum&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;_{n&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;m&#34;&gt;1&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;}^{&lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\infty&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;} &lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\frac&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;{&lt;/span&gt;&lt;span class=&#34;m&#34;&gt;1&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;}{n^s} &amp;amp; &lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\frac&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;{&lt;/span&gt;&lt;span class=&#34;m&#34;&gt;1&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;}{&lt;/span&gt;&lt;span class=&#34;m&#34;&gt;1&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt; &lt;/span&gt;&lt;span class=&#34;o&#34;&gt;+&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt; &lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\frac&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;{&lt;/span&gt;&lt;span class=&#34;m&#34;&gt;1&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;}{&lt;/span&gt;&lt;span class=&#34;m&#34;&gt;2&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt; &lt;/span&gt;&lt;span class=&#34;o&#34;&gt;+&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt; &lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\frac&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;{&lt;/span&gt;&lt;span class=&#34;m&#34;&gt;1&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;}{&lt;/span&gt;&lt;span class=&#34;m&#34;&gt;3&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt; &lt;/span&gt;&lt;span class=&#34;o&#34;&gt;+&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt; &lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\dots&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;}}} &lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\end&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;{pmatrix} e^{&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;-&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;i &lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\omega&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt; t} &lt;/span&gt;&lt;span class=&#34;nv&#34;&gt;\,&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt; dt &lt;/span&gt;&lt;span class=&#34;s&#34;&gt;$$&lt;/span&gt;
-&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
-&lt;p&gt;在线渲染 LaTeX 数学公式网站：&lt;a href=&#34;https://www.latexlive.com/&#34;&gt;https://www.latexlive.com/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Word 自带功能输入 LaTeX 公式步骤 (Windows 系统)&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;按下快捷键 Alt + = 打开 Word 的公式框。&lt;/li&gt;
-&lt;li&gt;在公式框内直接输入你的 LaTeX 代码。&lt;/li&gt;
-&lt;li&gt;可以输入 &lt;code&gt;\alpha&lt;/code&gt; 试试，应该显示 &lt;span class=&#34;arithmatex&#34;&gt;\(\alpha\)&lt;/span&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id=&#34;_4&#34;&gt;值得关注的产品 / 工具&lt;a class=&#34;headerlink&#34; href=&#34;#_4&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
-&lt;h3 id=&#34;cybersecurity-projects&#34;&gt;Cybersecurity-Projects&lt;a class=&#34;headerlink&#34; href=&#34;#cybersecurity-projects&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;简介：构建了 70 个项目，涵盖从入门到高级的各个级别，任何人都可以从中学习、拓展、用作参考，甚至直接复制。寓教于乐的网络安全学习&lt;/p&gt;
-&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/CarterPerez-dev/Cybersecurity-Projects&#34;&gt;https://github.com/CarterPerez-dev/Cybersecurity-Projects&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;官网：&lt;a href=&#34;https://certgames.com/&#34;&gt;https://certgames.com/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-28_09-51-58-182c28a8.jpg&#34; /&gt;&lt;/p&gt;
-&lt;h3 id=&#34;_5&#34;&gt;可交互的二维码&lt;a class=&#34;headerlink&#34; href=&#34;#_5&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;简介：将文本变为可以交互的 3D 二维码。&lt;/p&gt;
-&lt;p&gt;官网：&lt;a href=&#34;https://tree.icqr.com/?q=MDJodHRwczovL3N3aGwuZ2l0aHViLmlvLw&#34;&gt;https://tree.icqr.com/?q=MDJodHRwczovL3N3aGwuZ2l0aHViLmlvLw&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-28_09-56-18-2af1d5cb.jpg&#34; /&gt;&lt;/p&gt;
-&lt;h3 id=&#34;_6&#34;&gt;线性代数应该这么学&lt;a class=&#34;headerlink&#34; href=&#34;#_6&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;简介：适合已经学过一遍线性代数的读者，口碑极佳，有中文版。&lt;/p&gt;
-&lt;p&gt;官网：&lt;a href=&#34;https://linear.axler.net/&#34;&gt;https://linear.axler.net/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-28_10-00-48-f8021578.png&#34; /&gt;&lt;/p&gt;
-&lt;h3 id=&#34;_7&#34;&gt;在线学钢琴&lt;a class=&#34;headerlink&#34; href=&#34;#_7&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;简介：按你自己的节奏学钢琴。载入你喜欢的乐谱，连接你的数码钢琴，边弹边获得实时指导。没有压力，完全按你自己的节奏。&lt;/p&gt;
-&lt;p&gt;官网：&lt;a href=&#34;https://midipiano.app/zh/&#34;&gt;https://midipiano.app/zh/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-28_10-01-53-a1be9204.jpg&#34; /&gt;&lt;/p&gt;
-&lt;h3 id=&#34;3d-3d&#34;&gt;史前 3D 动物博物馆 和 3D 昆虫世界&lt;a class=&#34;headerlink&#34; href=&#34;#3d-3d&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;简介：史前 3D 动物博物馆。&lt;/p&gt;
-&lt;p&gt;官网：&lt;a href=&#34;https://leon-made-this.work/museum/zh-CN/animals/stegosaurus/&#34;&gt;https://leon-made-this.work/museum/zh-CN/animals/stegosaurus/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-28_10-03-50-52b2a9c5.jpg&#34; /&gt;&lt;/p&gt;
-&lt;p&gt;还有一个 3D 昆虫世界：&lt;a href=&#34;https://insect-world.pages.dev/&#34;&gt;https://insect-world.pages.dev/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-28_10-04-34-e242ed3c.jpg&#34; /&gt;&lt;/p&gt;
-&lt;h3 id=&#34;_8&#34;&gt;头像生成器&lt;a class=&#34;headerlink&#34; href=&#34;#_8&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;小怪兽头像生成器：&lt;a href=&#34;https://b9b04cdf.pinme.dev/?seed=shy-creature-124&#34;&gt;https://b9b04cdf.pinme.dev/?seed=shy-creature-124&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-28_10-06-25-dbb8fc5c.jpg&#34; /&gt;&lt;/p&gt;
-&lt;p&gt;随机人物肖像生成器：&lt;a href=&#34;https://73f8b456.pinme.dev/?v=1&amp;amp;seed=9OELEXURJD8N&#34;&gt;https://73f8b456.pinme.dev/?v=1&amp;amp;seed=9OELEXURJD8N&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-28_10-06-57-7db09377.jpg&#34; /&gt;&lt;/p&gt;
-&lt;h3 id=&#34;_9&#34;&gt;移除图像背景&lt;a class=&#34;headerlink&#34; href=&#34;#_9&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;简介：上传图像，移除背景，保存为透明的 PNG 图像。&lt;/p&gt;
-&lt;p&gt;官网：&lt;a href=&#34;https://rmbg.dev/&#34;&gt;https://rmbg.dev/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-08-28_10-08-40-3f573288.jpg&#34; /&gt;&lt;/p&gt;</description>
-      <link>https://swhl.github.io/latest/weekly/20260821-20260828-weekly/</link>
-      <pubDate>Fri, 28 Aug 2026 00:00:00 +0000</pubDate>
-      <source url="https://swhl.github.io/latest/feed_rss_created.xml">SWHL</source>
-      
-      <guid isPermaLink="true">https://swhl.github.io/latest/weekly/20260821-20260828-weekly/</guid>
       
     </item>
     
