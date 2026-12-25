@@ -13,8 +13,8 @@
     <language>zh</language>
 
     
-    <pubDate>Wed, 23 Dec 2026 18:41:51 -0000</pubDate>
-    <lastBuildDate>Wed, 23 Dec 2026 18:41:51 -0000</lastBuildDate>
+    <pubDate>Fri, 25 Dec 2026 09:11:41 -0000</pubDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:11:41 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -30,6 +30,113 @@
     
 
     
+    
+    <item>
+      <title>20261218-20261225 周刊</title>
+      
+      
+        
+      <author>SWHL</author>
+        
+      
+      
+      
+      <description>&lt;!-- more --&gt;
+
+&lt;h2 id=&#34;_1&#34;&gt;封面图&lt;a class=&#34;headerlink&#34; href=&#34;#_1&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;figure&gt;
+  &lt;img alt=&#34;电影《超能塞豆隆》&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/aa/20/aa201ac36088c97698568bd07b9481eb33592559c9967798ff3cd0c544fac562.jpg&#34; /&gt;
+&lt;br /&gt;
+&lt;figcaption&gt;电影《超能塞豆隆》&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;欢迎投稿：&lt;a href=&#34;https://github.com/SWHL/SWHL.github.io/issues&#34;&gt;https://github.com/SWHL/SWHL.github.io/issues&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id=&#34;_2&#34;&gt;本周动态&lt;a class=&#34;headerlink&#34; href=&#34;#_2&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;最近工作和生活都比较忙碌，维护的开源项目暂时没有大的进展，但是一直有小的修复哈！&lt;/p&gt;
+&lt;h2 id=&#34;_3&#34;&gt;摘录&lt;a class=&#34;headerlink&#34; href=&#34;#_3&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;h3 id=&#34;csdn&#34;&gt;&lt;a href=&#34;https://mp.weixin.qq.com/s/qhAdF4gUeFV_RlTSyiy8Eg&#34;&gt;CSDN 创始人蒋涛：时间第一次可以被采购，开发者的红利在硅基时间里&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#csdn&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;由此，他给出两个“说出来会得罪人”的判断：所有现有软件都是落后生产力。凡是需要人逐屏操作、逐条搬运的交互方式，都在落后；App 正从流量容器退化成技能接口，屏幕只剩确认。只做传达的中层都可以压缩。“你给中间层讲清楚一件事的时间，AI 已经把这件事做完了。”&lt;/p&gt;
+&lt;p&gt;压缩的是搬运和转述。业务判断、跨部门协调、培养人、担责任——这样的中层，更值钱。&lt;/p&gt;
+&lt;h3 id=&#34;_4&#34;&gt;&lt;a href=&#34;https://oldj.net/posts/what-web-fiction-can-teach-us-about-indie-development&#34;&gt;从网文看独立开发&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#_4&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;一部流行的网文，写的往往并不是作者自己的故事，而是无数读者心中的故事，只是借这位作者的笔具象了出来。类似地，一款火爆的应用，也未必恰好满足开发者自己的需求，而是无数用户的需求，借这位开发者的手得到了实现。&lt;/p&gt;
+&lt;p&gt;这就是理想和现实的区别吧！作者自己写的故事大概率和无数读者心中的故事不尽相同。&lt;/p&gt;
+&lt;h3 id=&#34;ai&#34;&gt;&lt;a href=&#34;https://www.huxiu.com/article/4902183.html?f=rss&#34;&gt;拼多多不蹭 AI 热点，赌的是什么？&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#ai&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;你想想一件 9 块 9 包邮的纸巾是怎么来的。它不是因为工厂仁慈，是因为这个平台上有一千万个人在同一时间要买同一种纸巾，于是这个需求被压缩成了一个可预测的大订单。工厂拿到这个订单，才敢一次性备料、才敢单开一条产线、才敢把成本压到极致。&lt;/p&gt;
+&lt;p&gt;拼多多真正做的事，是把无数分散的、微小的、原本凑不起来的需求，聚合成一张可以让工厂下注的确定订单。这才是它的核心能力。&lt;/p&gt;
+&lt;p&gt;啊，我一直也以为便宜是核心竞争力，看来是表象。但是好多东西我是不会从拼多多上买的，担心质量问题。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;到目前为止，还没有任何一家公司能靠 AI 把一件 9 块 9 的商品做到 8 块 9。AI 优化的是信息和决策，不是物理搬运。只要商品还是要从工厂出发、经过干线、进分拨中心、最后由一个骑手送到你楼下，那这条链上的成本，就没法被大模型抹掉。&lt;/p&gt;
+&lt;p&gt;AI 优化的是信息和决策，不是物理搬运。这个很赞同。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;如果 AI 真的重构了 &#34;买东西&#34; 这件事呢？如果以后的人不再 &#34;逛&#34; 平台，而是直接对一个助手说 &#34;帮我把家里缺的东西补齐&#34;，那聚合需求这件事就轮不到平台做了。到那时候，拼多多的护城河会在一夜之间变成一条干掉的河床。&lt;/p&gt;
+&lt;p&gt;这个的确是。但是后续让一个助手购物的时候，也存在很多需求，是不是也可以聚合？只不过这时候的需求就不单存在一个地方了。需求仅存在助手所在的平台里了。豆包中推荐的酒店只能是抖音商城中的，不会是美团的。&lt;/p&gt;
+&lt;h3 id=&#34;_5&#34;&gt;&lt;a href=&#34;https://www.huxiu.com/article/4902240.html?f=rss&#34;&gt;理发店这个生意感觉比饭店还惨&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#_5&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;除了没有规模效应，理发店尤其是快剪店并没有品牌价值。&lt;/p&gt;
+&lt;p&gt;能够被称之为有品牌价值的品牌，意味着至少达到了两个目标：&lt;/p&gt;
+&lt;p&gt;①这个品牌是可以让消费者付出溢价的，也就是同样的产品 / 服务，只是贴了一个这个品牌的标，就可以让消费者自愿多掏出 10% 甚至是 100% 的溢价，比如苹果。&lt;/p&gt;
+&lt;p&gt;②品牌意味着会有一大批忠诚度高的用户，品牌方每年只需要支出非常少的营销费用就可以获得很多用户的复购，比如苹果。&lt;/p&gt;
+&lt;p&gt;苹果真是典型呀。&lt;/p&gt;
+&lt;h3 id=&#34;_6&#34;&gt;&lt;a href=&#34;https://www.jeffjade.com/2026/11/09/255-survivorship-bias/&#34;&gt;幸存者偏差&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#_6&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;每当你研究成功时，积极问自己：“我遗漏了什么？”&lt;/p&gt;
+&lt;p&gt;寻找失败和消失的例子来平衡可见的成功故事——否则你会系统性地高估成功需要什么。&lt;/p&gt;
+&lt;h3 id=&#34;c7&#34;&gt;&lt;a href=&#34;https://www.ifanr.com/1699340?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign&#34;&gt;乘联分会负责人：建议设 C7 驾照，给低速代步车用户多一种选择&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#c7&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;中国汽车流通协会乘联分会负责人崔东树建议，国内可制定经济型电动车统一标准，并为低功率车型增设 C7 专项驾照，用符合标准的微型电动车逐步替代俗称「老头乐」的低速代步车。&lt;/p&gt;
+&lt;p&gt;这个建议我觉得很好，毕竟现在老头乐处于一个监管盲区里。&lt;/p&gt;
+&lt;h3 id=&#34;datawhale-vs-code&#34;&gt;&lt;a href=&#34;https://mp.weixin.qq.com/s/pbrHzaJUYvX1NPwoF4FCwA&#34;&gt;Datawhale 独家对谈 VS Code 团队&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#datawhale-vs-code&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;他的妻子是双胞胎中的一个。有一次夫妻俩聊起来，Kai 才发现，自己一直没弄明白，双胞胎究竟是在怀孕的哪个阶段形成的。&lt;/p&gt;
+&lt;p&gt;于是，他和 ChatGPT 聊了整整半个小时的生物学。&lt;/p&gt;
+&lt;p&gt;Kai 说，换作以前，光是想想该从哪儿查起，可能就算了。久而久之，我们也习惯了对很多事情一知半解。&lt;/p&gt;
+&lt;p&gt;过去几年，我们写了很多关于 AI 的文章，经常会提到，AI 又帮人节省了多少时间。&lt;/p&gt;
+&lt;p&gt;可这一次，AI 让 Kai 心甘情愿地多花了半个小时，去弄明白一件他原本可以一辈子都不知道的事。&lt;/p&gt;
+&lt;p&gt;仔细想想，从小到大，我们对多少事情有过那么一瞬间的好奇，后来嫌麻烦，就这么算了。&lt;/p&gt;
+&lt;p&gt;有些甚至连自己曾经好奇过，都忘了。&lt;/p&gt;
+&lt;p&gt;是的，非常有同感。现在生活中有不懂的问题，之前的做法是百度一下，经过很多次的查找，勉强可以找到想要的答案。这种情况多了之后，往往就不愿意去查了。现在则不同，我直接问豆包就行了，我基本上可以片刻就能得到一个不错的回答。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;谈到普通人怎样才能跟上 AI，Kai 说，“积极参与并不意味着什么都知道。你一定会错过很多新进展，但只要一直参与，就不会被时代抛在后面。”&lt;/p&gt;
+&lt;p&gt;参与其中，就能在不知不觉中学到东西。很多时候，只要保证我们还在牌桌上就足够了。&lt;/p&gt;
+&lt;h2 id=&#34;_7&#34;&gt;值得关注的产品 / 工具&lt;a class=&#34;headerlink&#34; href=&#34;#_7&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;h3 id=&#34;_8&#34;&gt;在线人声分离&lt;a class=&#34;headerlink&#34; href=&#34;#_8&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：上传一首歌或视频，大约一分钟内就能获得两首干净音轨，分别是人声和纯音乐。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://duostem.app/&#34;&gt;https://duostem.app/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/7e/88/7e888550ef59214a9d50f44d5e444d473198a67802cf6d33d60141a8ee2228bf.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;tool3000&#34;&gt;Tool3000&lt;a class=&#34;headerlink&#34; href=&#34;#tool3000&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：轻量、100% 纯原生的 Windows 多合一桌面效率工具集 —— 基于 C++20 &amp;amp; Rust（GPUI 0.3 / Slint / Direct2D），零 Electron、零 WebView2。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/yuan278501381/Tools3000&#34;&gt;https://github.com/yuan278501381/Tools3000&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://tools3000.org/&#34;&gt;https://tools3000.org/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/fc/1b/fc1be1cdeb17afe3bf789bacf8a55381deeef96d45dcb09c2d2b3b31ac740217.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;ppdesk&#34;&gt;PPDesk&lt;a class=&#34;headerlink&#34; href=&#34;#ppdesk&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：UU 远程、向日葵的免费开源替代。&lt;/p&gt;
+&lt;p&gt;远程桌面协助工具：把本机的设备 ID 和验证码发给对方，对方输入后就能看到并操作你的电脑。画面点对点直连，服务器只转发连接信息、不经手画面，人在国外也能连；支持 Mac 和 Windows，免费、无广告、不用注册账号。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://prompt2app.cn/apps/ppdesk/&#34;&gt;https://prompt2app.cn/apps/ppdesk/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/e0/c7/e0c754424836c599fa2c59c5c62437f79e3cf99a6808f809691e04c76f4cef3a.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;_9&#34;&gt;香港像素志&lt;a class=&#34;headerlink&#34; href=&#34;#_9&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：全方面的香港地图&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://hk.427795.xyz/&#34;&gt;https://hk.427795.xyz/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/da/70/da70da8776d5a15c0ca553ca672d69d4d9befa6e8760ff6bbcb82428a5b59497.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;airspace-monitor&#34;&gt;Airspace Monitor&lt;a class=&#34;headerlink&#34; href=&#34;#airspace-monitor&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：业余空管台项目&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://flight.elfradio.net/&#34;&gt;https://flight.elfradio.net/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/b9/6e/b96ef1f2109a12f7eaf42a6ec6695136e57b17df8f9526ad93c6b9b2993f65a9.jpg&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;看着好专业啊，有没有国内版本的呀？&lt;/p&gt;
+&lt;h3 id=&#34;_10&#34;&gt;画一条鱼&lt;a class=&#34;headerlink&#34; href=&#34;#_10&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：用手指或鼠标画一条鱼，或上传涂鸦，放进共享的水下鱼缸。霓虹灯鱼、乌龟和章鱼慢慢游过，你的作品也会加入水流。&lt;/p&gt;
+&lt;p&gt;免费浏览器画鱼小游戏：在浏览器里作画，放进会动的共享水族馆，无需安装 App。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://drawafish.online/zh&#34;&gt;https://drawafish.online/zh&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/1e/2c/1e2cd93815f2d0e54aed77fa63fffcf6a4c5151027ba23dab938be1c0e232467.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;allo&#34;&gt;Allo&lt;a class=&#34;headerlink&#34; href=&#34;#allo&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：一款面向 UI 界面设计的友好温暖型可变无衬线字体，基于 Inter 4.1 重新绘制全部字形，保留界面易读性的同时增加柔和圆润气质，风格温暖但不幼稚、清晰又不会冰冷生硬，非常适合 APP、网页界面、标题、游戏 UI 场景。⚠️注意：不支持中文，仅支持拉丁、西里尔等 70 余种外文语言，可免费商用。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://allo.joshpuckett.me/&#34;&gt;https://allo.joshpuckett.me/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/72/bd/72bd2fead5cb9ade8a9fc4602675abd35125602c488a18d72e1f789207747634.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;google-ai-edge-foresight&#34;&gt;Google AI Edge Foresight&lt;a class=&#34;headerlink&#34; href=&#34;#google-ai-edge-foresight&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：一款面向 Mac 用户的 AI 会议助手，可以获取麦克风和系统音频，在本地完成会议转写、笔记增强，同时，还是个个人资料检索库（知识库）。有意思的是，Google 为这款产品配了离线模型 Gemma 4，核心 AI 处理可以完全在设备上运行，无须上云。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://developers.google.com/edge/foresight&#34;&gt;https://developers.google.com/edge/foresight&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/3f/a8/3fa80b0d9b00fe8740f2917262edcaf365df6a4e0bf5b35151ddd677dba19828.jpg&#34; /&gt;&lt;/p&gt;</description>
+      <link>https://swhl.github.io/latest/weekly/20261218-20261225-weekly/</link>
+      <pubDate>Fri, 25 Dec 2026 09:10:48 +0000</pubDate>
+      <source url="https://swhl.github.io/latest/feed_rss_updated.xml">SWHL</source>
+      
+      <guid isPermaLink="true">https://swhl.github.io/latest/weekly/20261218-20261225-weekly/</guid>
+      
+    </item>
     
     <item>
       <title>20261211-20261218 周刊</title>
@@ -2704,68 +2811,6 @@ API 上传。已有的 PicGo 或 vs-picgo 设置需要在 GitPaste 中重新配�
       <source url="https://swhl.github.io/latest/feed_rss_updated.xml">SWHL</source>
       
       <guid isPermaLink="true">https://swhl.github.io/latest/blog/raycast-with-obsidian/</guid>
-      
-    </item>
-    
-    <item>
-      <title>常用的 Windows 软件推荐</title>
-      
-      
-        
-      <author>SWHL</author>
-        
-      
-      
-      
-      <description>&lt;p&gt;推荐自己在 Windows 上常用的小软件&lt;/p&gt;
-&lt;!-- more --&gt;
-
-&lt;p&gt;以下这些软件，是我经过长期使用和多方比对后筛选出的平替优选，每一款都堪称同类中的佼佼者。更重要的是——它们全部免费！&lt;/p&gt;
-&lt;table&gt;
-&lt;thead&gt;
-&lt;tr&gt;
-&lt;th&gt;软件名称&lt;/th&gt;
-&lt;th&gt;功能简介&lt;/th&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;td&gt;坚果云&lt;/td&gt;
-&lt;td&gt;国内知名的云同步网盘，支持文件自动同步、备份与跨设备共享。&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;Pixpin&lt;/td&gt;
-&lt;td&gt;截图与录屏工具，支持滚动截图、标注、OCR 识别及 GIF 录制等功能。&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;Geek&lt;/td&gt;
-&lt;td&gt;应用卸载工具，可彻底删除应用程序及其关联的配置、缓存等残留文件。&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;PDFgear&lt;/td&gt;
-&lt;td&gt;免费 PDF 工具套件，支持阅读、编辑、注释、转换、OCR 等功能。&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;Everything&lt;/td&gt;
-&lt;td&gt;快速搜索文件&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;7-Zip&lt;/td&gt;
-&lt;td&gt;小巧免费简洁干净的解压软件&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;Potplayer&lt;/td&gt;
-&lt;td&gt;无广，支持几乎所有常见的音视频格式，包括高清和 4K 视频，界面简洁清爽，运行流畅。&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
-&lt;h2 id=&#34;_1&#34;&gt;小技巧&lt;a class=&#34;headerlink&#34; href=&#34;#_1&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;开启自带剪贴板功能：Win + V 即可。&lt;/p&gt;</description>
-      <link>https://swhl.github.io/latest/blog/best-windows-apps/</link>
-      <pubDate>Fri, 11 Dec 2026 03:07:16 +0000</pubDate>
-      <source url="https://swhl.github.io/latest/feed_rss_updated.xml">SWHL</source>
-      
-      <guid isPermaLink="true">https://swhl.github.io/latest/blog/best-windows-apps/</guid>
       
     </item>
     
