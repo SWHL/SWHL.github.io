@@ -4,6 +4,17 @@
     <meta charset="UTF-8" />
     <title>404 - 页面未找到</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+        // mike 版本化站点：根路径下缺失的页面自动补 latest 前缀（如 /weekly/ -> /latest/weekly/）
+        (function () {
+            var path = location.pathname;
+            // 已带版本前缀，不跳转，避免 /latest/xxx 404 时循环重定向
+            if (/^\/(?:latest|main|v?\d+\.\d+(?:\.\d+)?)(?:\/|$)/.test(path)) return;
+            // 静态资源不跳转
+            if (/\.(?:txt|xml|json|ico|png|jpe?g|gif|svg|webp|css|js|woff2?|map)$/i.test(path)) return;
+            location.replace('/latest' + path + location.search + location.hash);
+        })();
+    </script>
     <style>
         :root {
             --md-primary-fg-color: #518FC1;
