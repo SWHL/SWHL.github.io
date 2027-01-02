@@ -13,8 +13,8 @@
     <language>zh</language>
 
     
-    <pubDate>Thu, 31 Dec 2026 14:39:32 -0000</pubDate>
-    <lastBuildDate>Thu, 31 Dec 2026 14:39:32 -0000</lastBuildDate>
+    <pubDate>Sat, 02 Jan 2027 09:01:58 -0000</pubDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:01:58 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -30,6 +30,120 @@
     
 
     
+    
+    <item>
+      <title>20261226-20270102 周刊</title>
+      
+      
+        
+      <author>SWHL</author>
+        
+      
+      
+      
+      <description>&lt;!-- more --&gt;
+
+&lt;h2 id=&#34;_1&#34;&gt;封面图&lt;a class=&#34;headerlink&#34; href=&#34;#_1&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;figure&gt;
+  &lt;img alt=&#34;电影《八仙！》&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/94/46/94467010089a77e66d2c9a2364872501191f85bcab484ed8727796bade41d207.jpg&#34; /&gt;
+&lt;br /&gt;
+&lt;figcaption&gt;电影《八仙！》&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;欢迎投稿：&lt;a href=&#34;https://github.com/SWHL/SWHL.github.io/issues&#34;&gt;https://github.com/SWHL/SWHL.github.io/issues&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id=&#34;_2&#34;&gt;本周动态&lt;a class=&#34;headerlink&#34; href=&#34;#_2&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;发布 2026 个人年度盘点：&lt;a href=&#34;https://swhl.github.io/latest/life/annual/2026/&#34;&gt;https://swhl.github.io/latest/life/annual/2026/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;发布 RapidOCR 的年度盘点：&lt;a href=&#34;https://rapidai.github.io/RapidOCRDocs/latest/blog/2026/12/31/rapidocr-2026-from-able-to-run-to-being-relied-on/&#34;&gt;https://rapidai.github.io/RapidOCRDocs/latest/blog/2026/12/31/rapidocr-2026-from-able-to-run-to-being-relied-on/&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;_3&#34;&gt;摘录&lt;a class=&#34;headerlink&#34; href=&#34;#_3&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;h3 id=&#34;_4&#34;&gt;一些话语&lt;a class=&#34;headerlink&#34; href=&#34;#_4&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;特努斯：“我们不想为了做 AI 而推出 AI。如果我们做得好，用户不会去思考这个功能到底是 AI 实现的，还是传统软件实现的。重点在于，我们是否打造出用户真正喜爱的产品。我觉得这才是事情的本质，从产品出发，而不是有了 AI，必须找个地方来承载 AI。这样必然有些蹩脚。&lt;/li&gt;
+&lt;li&gt;假期、人少、景美，中国人旅游的“不可能三角”。每次假期我都是这么想的。&lt;/li&gt;
+&lt;li&gt;自由是生活在一个普通人仍然可以行动的世界里。Freedom is living in a world ordinary people can still act upon.&lt;/li&gt;
+&lt;li&gt;传奇橄榄球教练比尔·贝利奇克（Bill Belichick）曾说：顶级球队的球员不是为了钱在打球，而是为了“身边的那个人”。这正是 OpenAI 的状态。没有人为了更好的待遇或职位离开，这就是真正的“钻石时刻”——在极端压力下，团队凝聚成了最坚硬的整体。为了身边那个人，让人振聋发聩。做一件事，并不仅仅是为了钱。&lt;/li&gt;
+&lt;li&gt;成为经典，意味着你必须无视当下的流行，不能盲目追随大众眼中的「酷」。--- 劳斯莱斯定制跑车：夜莺。&lt;/li&gt;
+&lt;li&gt;投资圈有句老话：“在共识沸腾时追问风险。”。一人公司 Medvi 从 AI 奇迹到 AI 骗局。&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;AI 带来的职业压力和倦怠日益严重。但我们不得不承认，AI 也被创造出一些温暖的用例。让大家在点开播放键的瞬间，也短暂地释怀了那些意难平。欲买桂花同载酒，终不似，少年游。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;乐迷将周董《太阳之子》新歌用 AI 重新涂上周杰伦 2004 年的声线&lt;/li&gt;
+&lt;li&gt;杰克逊用 AI 技术将披头士乐队成员列侬生前最后一首歌做了分离。1977 年一首歌在 2023 年正式发行。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;AI 有没有感情，从技术上来看，AI 只是冰冷的数字。但是人类可以用它创造出温暖的用例。
+8. 网站开发有一条规则：客户端的每一个请求都不可信任，必须假定是恶意请求。以后，现实生活恐怕也是这样：每一个陌生人都不可信任，必须假定是恶意骗局。
+9. I have a feeling that everyone likes using AI tools to try doing someone else’s profession. They’re much less keen when someone else uses it for their profession. (我有种感觉，人人都喜欢用 AI 工具去尝试别人的职业。但当别人用它来从事自己的职业时，就没什么兴趣了。) —— Giles Turnbull, AI and the human voice&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3 id=&#34;_5&#34;&gt;指差确认法&lt;a class=&#34;headerlink&#34; href=&#34;#_5&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;源自日本铁路安全方法，现在国内地铁、普速铁路普遍采用：眼睛盯住目标、手臂伸直指向确认对象、同时出声口述确认内容，做到 &lt;strong&gt;眼到、手到、口到、心到&lt;/strong&gt;，用多重感官避免走神、误判，防止夹人夹物、误发车等风险。&lt;/p&gt;
+&lt;p&gt;一站里常见流程（各线路口令略有差别）&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;停稳、开门：手指车门 / 站台门、指示灯，口呼 “双门开启”，监护乘客上下；&lt;/li&gt;
+&lt;li&gt;乘客乘降完毕，按下关门；&lt;/li&gt;
+&lt;li&gt;门关好后，手指门缝、关门指示灯，口呼类似：&lt;strong&gt;车门关好、站台门关好、空隙安全&lt;/strong&gt;；&lt;/li&gt;
+&lt;li&gt;返回司机室，再指信号、速度码、进路，确认具备发车条件，再启动列车。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3 id=&#34;_6&#34;&gt;&lt;a href=&#34;https://www.huxiu.com/article/4919074.html?f=rss&#34;&gt;新能源汽车的管理难点是残值&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#_6&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;评价一辆新能源汽车是否便宜，最容易看的是新车成交价，最容易忽略的，是几年后还能卖多少钱。&lt;/p&gt;
+&lt;p&gt;这造成了一个看似矛盾的结果：消费者今天以更低价格买到更好的新车，老车主却发现自己的车辆正在加速贬值。车企越积极降价、推出续航更长和充电更快的新车型，二手车市场承受的技术替代压力就可能越大。&lt;/p&gt;
+&lt;p&gt;新能源车是最容易背刺老车主的车型了。印象中，极氪就干过这种事。&lt;/p&gt;
+&lt;h3 id=&#34;issue&#34;&gt;&lt;a href=&#34;https://www.oschina.net/news/504555&#34;&gt;攻击者针对 issue 报错细节定制「修复方案」，诱导开发者执行恶意命令&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#issue&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;攻击者针对 issue 报错细节定制「修复方案」，诱导开发者执行恶意命令。&lt;/p&gt;
+&lt;p&gt;这种问题在当下环境很容易中招，我自己就会先让 Agent 本地执行一遍，之后再决定是否采纳。&lt;/p&gt;
+&lt;h3 id=&#34;_7&#34;&gt;&lt;a href=&#34;https://www.huxiu.com/article/4853943.html?f=rss&#34;&gt;很多中年的转型成功，不见得是去创新，而是回到确定性&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#_7&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;“人到中年，就不要总想着自己不擅长的创新了。稳妥一点，找找自己的优势，把别人已经跑通的路径稍微改一改，跟上时代。从自己熟悉的地方做小做实，回报肯定不会那么大，也不轻松，但干什么容易呢？”&lt;/p&gt;
+&lt;p&gt;是啊，自己也快到了这个年纪。上有老，下有小的时候。&lt;/p&gt;
+&lt;p&gt;比较有感触的：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;不做自己看不懂的决策，不承担自己承受不起的风险；&lt;/li&gt;
+&lt;li&gt;但却懂得发挥自己的优势，懂得在自己相对熟悉的路径上走最适合自己的路。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;_8&#34;&gt;值得关注的产品 / 工具&lt;a class=&#34;headerlink&#34; href=&#34;#_8&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
+&lt;h3 id=&#34;tinyasr&#34;&gt;TinyASR&lt;a class=&#34;headerlink&#34; href=&#34;#tinyasr&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：一个轻量级语音识别库，并包含一组量化 INT4 Zipformer 模型，可在极小的下载体积（每个模型约 30–38 MiB）下，为 75 种语言带来具有竞争力的多语言 ASR 准确率，并可在移动设备、桌面端和浏览器（WebAssembly）等任何设备上运行。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/dkaraush/tinyasr&#34;&gt;https://github.com/dkaraush/tinyasr&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/ae/78/ae7860e21d53f453c4fca98fdaae500aeea8d0b3dce189607cec3644f77c9bd0.png&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;等着有空把 RapidASR 也更新一下。&lt;/p&gt;
+&lt;h3 id=&#34;_9&#34;&gt;破框&lt;a class=&#34;headerlink&#34; href=&#34;#_9&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：照片本地自动抠像与破框网格编辑器&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/holynova/photo-breakout&#34;&gt;https://github.com/holynova/photo-breakout&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://xiaosang.cc/photo-breakout/&#34;&gt;https://xiaosang.cc/photo-breakout/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/f4/11/f411b81652accbdf30a19dcff6333cd6e625b83ea29710b14a0098cfcebb6abd.jpg&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;这个看起来不错呀！&lt;/p&gt;
+&lt;h3 id=&#34;_10&#34;&gt;雪地写字模拟器&lt;a class=&#34;headerlink&#34; href=&#34;#_10&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：模拟在真实雪地上写字的体验，还有各种造型的雪夹子。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://ooak-records.com/&#34;&gt;https://ooak-records.com/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/6c/26/6c260eabb63bda351697d0caf25f6da63d7620764e62b1c14db9954f4a06b95a.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;markcard-studio&#34;&gt;MarkCard Studio&lt;a class=&#34;headerlink&#34; href=&#34;#markcard-studio&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：把 Markdown 变成精美、可直接发布的社交媒体卡片。专为内容创作者与知识分享者打造。使用 Markdown 写作，智能自动分页排版。内置 16 套独具特色的设计级主题，支持小红书、抖音、微博及通用方形，全格式高清导出，所有数据 100% 留存在本地设备。&lt;/p&gt;
+&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/pangxiaobin/MarkCardStudio&#34;&gt;https://github.com/pangxiaobin/MarkCardStudio&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://markcard.woollypix.cn/&#34;&gt;https://markcard.woollypix.cn/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/59/3b/593b7cb6e2aa29611075e3c0d354059d6c398151abf6f5da812632b7576809ec.png&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;_11&#34;&gt;虫子看画&lt;a class=&#34;headerlink&#34; href=&#34;#_11&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：收集了中国、欧美、日、俄的国家各个时代的名家名画。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://art.halfbvg.com/#/catalog/western?scope=category:western&#34;&gt;https://art.halfbvg.com/#/catalog/western?scope=category:western&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/fe/50/fe50b46d4d3b67b104b08c1aa38ece3e52223a29953018dfc1c2515ad699089b.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;_12&#34;&gt;泡泡字母表&lt;a class=&#34;headerlink&#34; href=&#34;#_12&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：下载并打印免费的泡泡字母，用于手工、课堂和派对标识，也可以使用下方泡泡字母生成器自定义颜色和样式。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://www.bubbleletteralphabet.com/zh/&#34;&gt;https://www.bubbleletteralphabet.com/zh/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/5f/31/5f313642b03ef1a4b082de49c5a756205a827f1f675e0edc54d878d62a5737a5.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;_13&#34;&gt;天游观&lt;a class=&#34;headerlink&#34; href=&#34;#_13&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：3D 的在线道观，可以上香行礼，祈福求签。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://online-taoist-temple.windman038154.workers.dev/&#34;&gt;https://online-taoist-temple.windman038154.workers.dev/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/e6/7e/e67ea48462c176436a8841e5ba1c5c9026047dd4d21fd886686c7762c31d9540.jpg&#34; /&gt;&lt;/p&gt;
+&lt;h3 id=&#34;_14&#34;&gt;在线排座位表&lt;a class=&#34;headerlink&#34; href=&#34;#_14&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;简介：免登录、本地运行的在线排座工具，适合婚礼、宴会、课堂。可导入名单、自动分配座位，基础功能免费，一次性付费解锁高清导出，数据不上传服务器。&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&#34;https://seatingchartly.com/&#34;&gt;https://seatingchartly.com/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/e7/54/e75442fa89a2c2da97c00f18c12071c5e79c5632d2dea96ec0bc8346dbc4f5f6.jpg&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;如果有中文版本的，就更好了。&lt;/p&gt;</description>
+      <link>https://swhl.github.io/latest/weekly/20261226-20270102-weekly/</link>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <source url="https://swhl.github.io/latest/feed_rss_created.xml">SWHL</source>
+      
+      <guid isPermaLink="true">https://swhl.github.io/latest/weekly/20261226-20270102-weekly/</guid>
+      
+    </item>
     
     <item>
       <title>20261218-20261225 周刊</title>
@@ -1994,99 +2108,6 @@
       <source url="https://swhl.github.io/latest/feed_rss_created.xml">SWHL</source>
       
       <guid isPermaLink="true">https://swhl.github.io/latest/weekly/20260912-20260919-weekly/</guid>
-      
-    </item>
-    
-    <item>
-      <title>20260905-20260911 周刊</title>
-      
-      
-        
-      <author>SWHL</author>
-        
-      
-      
-      
-      <description>&lt;!-- more --&gt;
-
-&lt;h2 id=&#34;_1&#34;&gt;封面图&lt;a class=&#34;headerlink&#34; href=&#34;#_1&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
-&lt;figure&gt;
-  &lt;img alt=&#34;电影《我，许可》&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-09_16-36-34-723bd98b.png&#34; /&gt;
-&lt;br /&gt;
-&lt;figcaption&gt; 电影《我，许可》&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;h2 id=&#34;_2&#34;&gt;本周动态&lt;a class=&#34;headerlink&#34; href=&#34;#_2&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;发布 &lt;a href=&#34;https://github.com/SWHL/GitPaste&#34;&gt;GitPaste&lt;/a&gt; 三个版本（v0.5.0, v0.6.0 和 v0.6.1），主要是优化上传过程的交互和增加右击删除已插入图像功能。（更新日志：&lt;a href=&#34;https://github.com/SWHL/GitPaste/blob/main/CHANGELOG.md&#34;&gt;changelog&lt;/a&gt;）&lt;/li&gt;
-&lt;li&gt;发布 &lt;a href=&#34;https://github.com/SWHL/markdown-auto-space&#34;&gt;markdown-auto-space&lt;/a&gt; v0.0.9 版本，修复 MAS009 问题诊断未能及时清除的问题。（更新日志：&lt;a href=&#34;https://github.com/SWHL/markdown-auto-space/releases/tag/v0.0.9&#34;&gt;changelog&lt;/a&gt;）&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id=&#34;_3&#34;&gt;摘录&lt;a class=&#34;headerlink&#34; href=&#34;#_3&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
-&lt;h3 id=&#34;_4&#34;&gt;受助者恶意&lt;a class=&#34;headerlink&#34; href=&#34;#_4&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;心理学上有个说法，叫做受助者恶意。从惯性思维讲，我们总认为，越是帮助一个人，这个人越会对帮助者感恩戴德，但事实上并非如此，如果给予一个人过多的帮助，对方不仅不会更加珍惜，反而会在潜意识中生发出恶意，演变出对帮助者的轻视、冷淡，甚至攻击。&lt;/p&gt;
-&lt;p&gt;升米恩，斗米仇，异曲同工。&lt;/p&gt;
-&lt;h3 id=&#34;codex-spec-10&#34;&gt;&lt;a href=&#34;https://baoyu.io/blog/2026-04-06/how-openais-codex-team-builds-with-codex&#34;&gt;访谈｜Codex 团队如何用自己的产品构建产品——整个 Spec 只有 10 个要点&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#codex-spec-10&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;产品规划不再是人类先想清楚再写文档，而是人和 AI Agent 一起在代码层面探索可能性。&lt;/p&gt;
-&lt;p&gt;很多时候，和 Agent 探索过程中，就更加清楚了。人的认知毕竟是有限的，而 Agent 则是接入了海量知识的超级大脑。&lt;/p&gt;
-&lt;p&gt;现在可以快速做出 MVP（Minimum Viable Product，最小可行产品），有了这个，之前想不清的事情都可以清楚了，我们也可以快速做出抉择。&lt;/p&gt;
-&lt;h3 id=&#34;protect-your-shed&#34;&gt;&lt;a href=&#34;https://dylanbutler.dev/blog/protect-your-shed/&#34;&gt;Protect Your Shed&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#protect-your-shed&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;The enterprise work taught me how to engineer at scale, but it was the personal projects that kept me an engineer.&lt;/p&gt;
-&lt;p&gt;企业教会了我如何大规模工程，但真正让我一直做工程师的是个人项目。&lt;/p&gt;
-&lt;p&gt;自己就有很多个人项目，很多项目都是 AI 大模型效果很好之前做的。自己很享受做的过程，因此我和他人说的我的爱好是编程，确切来说是打造自己的个人项目。&lt;/p&gt;
-&lt;hr /&gt;
-&lt;p&gt;Personal projects are where you go to remember that building software is actually fun.&lt;/p&gt;
-&lt;p&gt;个人项目，能让你重新想起：写软件这件事本身其实充满乐趣。&lt;/p&gt;
-&lt;p&gt;其实，这个不仅限于程序员的个人项目。任何个人项目都能让你发现事情本身的乐趣。&lt;/p&gt;
-&lt;h3 id=&#34;17-5-985&#34;&gt;&lt;a href=&#34;https://www.guokr.com/article/468797/&#34;&gt;“17 岁工龄 5 年”，提前上班的“超级中学生”快把 985 研究生卷懵了&lt;/a&gt;&lt;a class=&#34;headerlink&#34; href=&#34;#17-5-985&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;2014 年是一个关键的时间节点。经济学者江小涓在博鳌亚洲论坛上指出：“2014 年之前，全球最前沿的大模型约 60% 来自高校；而 2014 年之后，这一比例反转。90% 的前沿大模型由平台大企业提出。”&lt;/p&gt;
-&lt;p&gt;知识生产的中心从大学转移到企业，人才筛选的入口也随之改变。企业开始不再等待大学“生产”人才，而是直接去找人。&lt;/p&gt;
-&lt;p&gt;2025 年，美国数据分析巨头 Palantir 直接面向全球招聘顶尖高中生，并在转正后给出约 119 万元人民币的年薪。&lt;/p&gt;
-&lt;p&gt;真不知是好事，还是坏事。我就担心后续大家还有耐心做一些不那么热门的，但是需要长期投入的研究吗？&lt;/p&gt;
-&lt;h3 id=&#34;ai-slop-ai&#34;&gt;AI Slop (AI 泔水)&lt;a class=&#34;headerlink&#34; href=&#34;#ai-slop-ai&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;在寄希望于借助 AI 致富的人群中，纯粹的创作者少之又少，绝大多数是奔着赚钱来的，所以他们自然就缺乏耐心。而这类人则是“AI slop”（AI 泔水）的主要贡献者，同时也是微信公众号打击的对象，正儿八经的 AI 创作者只能算是池鱼之殃。&lt;/p&gt;
-&lt;p&gt;AI Slop 这个词用得好。一心致富的人是不太可能静下心来打磨作品的。大概率他们自己都不太会看。&lt;/p&gt;
-&lt;h2 id=&#34;_5&#34;&gt;值得关注的产品 / 工具&lt;a class=&#34;headerlink&#34; href=&#34;#_5&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;
-&lt;h3 id=&#34;wapic&#34;&gt;Wapic&lt;a class=&#34;headerlink&#34; href=&#34;#wapic&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;简介：是对 Wapiti 的 C++17 重构实现，面向序列标注任务提供线性链 CRF，SGD-L1 与 L-BFGS/OWL-QN 训练、BMES 解码、批量推理和 Python API。本仓库带有一个中文分词 CRF 模型。&lt;/p&gt;
-&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/Ismantic/Wapic&#34;&gt;https://github.com/Ismantic/Wapic&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-10_16-54-50-e9aa252b.jpg&#34; /&gt;&lt;/p&gt;
-&lt;h3 id=&#34;_6&#34;&gt;汉字编码器&lt;a class=&#34;headerlink&#34; href=&#34;#_6&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;简介：任意文字转换为神秘汉字，随时完整还原。所有处理都在你的浏览器中完成。&lt;/p&gt;
-&lt;p&gt;官网：&lt;a href=&#34;https://6e2b180d.pinme.dev/&#34;&gt;https://6e2b180d.pinme.dev/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-10_16-47-33-95da315a.jpg&#34; /&gt;&lt;/p&gt;
-&lt;p&gt;让我想起学生时代，有些同学会搞一个独特的字典，加密彼此的通信。&lt;/p&gt;
-&lt;h3 id=&#34;maigret&#34;&gt;Maigret&lt;a class=&#34;headerlink&#34; href=&#34;#maigret&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;简介：仅凭一个用户名，就能在大量站点上查找其账号，并从网页中收集所有可获取的公开信息，为目标人物生成一份档案。无需任何 API 密钥。&lt;/p&gt;
-&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/soxoj/maigret&#34;&gt;https://github.com/soxoj/maigret&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;官网：&lt;a href=&#34;https://maigret.app/gh&#34;&gt;https://maigret.app/gh&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-10_16-45-00-f0eac2fc.jpg&#34; /&gt;&lt;/p&gt;
-&lt;h3 id=&#34;c1&#34;&gt;半挂车倒车模拟器 C1&lt;a class=&#34;headerlink&#34; href=&#34;#c1&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;项目地址: &lt;a href=&#34;https://semi-trailer-parking.tankxu.com/&#34;&gt;https://semi-trailer-parking.tankxu.com/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;官网：&lt;a href=&#34;https://semi-trailer-parking.tankxu.com/&#34;&gt;https://semi-trailer-parking.tankxu.com/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-10_16-39-37-654ca120.png&#34; /&gt;&lt;/p&gt;
-&lt;h3 id=&#34;codesucker&#34;&gt;CodeSucker&lt;a class=&#34;headerlink&#34; href=&#34;#codesucker&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;简介：软著代码整理器。特点：一键生成软著代码审核材料，全程离线、代码不出本机、规范内置、导出前自动校验。&lt;/p&gt;
-&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/littleben803/CodeSucker&#34;&gt;https://github.com/littleben803/CodeSucker&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-10_16-37-24-18e74bc1.png&#34; /&gt;&lt;/p&gt;
-&lt;h3 id=&#34;ipaste&#34;&gt;iPaste&lt;a class=&#34;headerlink&#34; href=&#34;#ipaste&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;简介：定期导出密码管理器的密钥加密备份，发送到邮箱。所有操作在浏览器本地进行，无服务器参与。&lt;/p&gt;
-&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/Lorem3/webecc&#34;&gt;https://github.com/Lorem3/webecc&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;官网：&lt;a href=&#34;https://ipaste.pages.dev/&#34;&gt;https://ipaste.pages.dev/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-10_15-15-46-163e6f69.jpg&#34; /&gt;&lt;/p&gt;
-&lt;h3 id=&#34;swiftlist&#34;&gt;SwiftList&lt;a class=&#34;headerlink&#34; href=&#34;#swiftlist&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;简介：一款基于 .NET 10 (WPF) 打造的超轻量、极速、高度可扩展的 Windows 全局搜索与效率启动工具，是 Everything 和 Listary 的现代化开源替代——通过读取 NTFS USN 日志与 MFT 直接索引本地磁盘，实现毫秒级、低资源占用的检索体验。&lt;/p&gt;
-&lt;p&gt;项目地址: &lt;a href=&#34;https://github.com/SwiftList/SwiftList&#34;&gt;https://github.com/SwiftList/SwiftList&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;官网：&lt;a href=&#34;https://swiftlist.github.io/&#34;&gt;https://swiftlist.github.io/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-10_15-12-47-3afe10a9.jpg&#34; /&gt;&lt;/p&gt;
-&lt;h3 id=&#34;pdf&#34;&gt;让 PDF 变成扫描件的效果&lt;a class=&#34;headerlink&#34; href=&#34;#pdf&#34; title=&#34;Permanent link&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;简介：直接在浏览器中将 PDF 变成逼真的扫描件。无需真实的物理扫描仪，即可一键添加轻微倾斜、纸张色调、模糊、颗粒噪点、边缘阴影等效果，并导出为基于图像的 PDF。&lt;/p&gt;
-&lt;p&gt;官网：&lt;a href=&#34;https://makelookscanned.com/zh&#34;&gt;https://makelookscanned.com/zh&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&#34;配图&#34; src=&#34;https://raw.githubusercontent.com/SWHL/SWHL.github.io-Assets/main/images/2026/2026-09-10_15-09-51-32c190ef.jpg&#34; /&gt;&lt;/p&gt;
-&lt;p&gt;生活中的确有一些场景要用到扫描件。我一般都是用手机拍摄的照片放到 PDF 中，充当扫描件。有几次对方就和我说，你这不是扫描件，需要重新扫描。话说到底是什么场景一定要用扫描件呢？&lt;/p&gt;</description>
-      <link>https://swhl.github.io/latest/weekly/20260905-20260911-weekly/</link>
-      <pubDate>Fri, 11 Sep 2026 00:00:00 +0000</pubDate>
-      <source url="https://swhl.github.io/latest/feed_rss_created.xml">SWHL</source>
-      
-      <guid isPermaLink="true">https://swhl.github.io/latest/weekly/20260905-20260911-weekly/</guid>
       
     </item>
     
